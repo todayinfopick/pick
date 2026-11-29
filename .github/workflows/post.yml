@@ -178,8 +178,8 @@ jobs:
       - name: 시트·사진 받기
         if: inputs.mode != '게시 기록' && (env.CHECK != 'true' || steps.check.outputs.any == '1' || steps.when.outputs.refresh == '1')
         env:
-          # 직접 쓴 글만: 그 글 상품 사진만 / 예약 회차: 다음 차례 상품 사진만 (전부 받으면 10분 넘게 걸림) / 그 밖: 전부
-          PULL_PHOTOS: ${{ (inputs.mode == '직접 쓴 글 게시' || (steps.check.outputs.mdue == '1' && steps.check.outputs.due != '1' && steps.check.outputs.gdue != '1' && steps.when.outputs.refresh != '1')) && 'manual' || (env.CHECK == 'true' && 'slot' || 'all') }}
+          # 영상 다시 만들기: 줄 선 상품 사진만 (사용자 11/29) / 직접 쓴 글만: 그 글 상품 사진만 / 예약 회차: 다음 차례 상품 사진만 (전부 받으면 10분 넘게 걸림) / 그 밖: 전부
+          PULL_PHOTOS: ${{ inputs.mode == '쇼츠 다시 만들기' && 'remake' || (inputs.mode == '직접 쓴 글 게시' || (steps.check.outputs.mdue == '1' && steps.check.outputs.due != '1' && steps.check.outputs.gdue != '1' && steps.when.outputs.refresh != '1')) && 'manual' || (env.CHECK == 'true' && 'slot' || 'all') }}
         run: python cloud_sync.py pull
 
       - name: 토큰 연장
