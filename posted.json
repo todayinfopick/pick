@@ -11471,6 +11471,39 @@
       "kind": "carousel",
       "manual": true,
       "at": "2026-11-30T01:21:09"
+    },
+    "shorts": {
+      "at": "2026-11-30T01:21:59",
+      "file": "shorts_2026-11-30_i230t0TfTo.mp4",
+      "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i230t0TfTo.mp4",
+      "title": "에어프라이어로 겉바속촉 이자카야 치킨가라아게 만들기 #shorts",
+      "desc": "이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n냉동실에 이거 없으면 손해예요.\n부드러운 닭다리 순살이라 진짜 촉촉해요.\n에어프라이어에 쏙 넣고 돌리기만 하면 끝이에요.\n근데 진짜는 HACCP 인증받아 안심하고 먹는다는 거예요.\n\n🛒 구매 링크: 채널 프로필 링크 → 뷰티템 113번\n\n#사세 #치킨가라아게 #냉동치킨 #에어프라이어 #간식 #쿠팡추천 #살림템",
+      "sec": 24.7,
+      "voice": "gemini",
+      "ai": [
+        {
+          "img": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i230t0TfTo_ai1.jpg",
+          "file": "shorts_2026-11-30_i230t0TfTo_ai1.jpg",
+          "view": "정면",
+          "prompt": "A vertical 5-second shopping short featuring the exact SASE chicken karaage frozen product bag and plate setup from the image placed on a bright kitchen counter in a modern Korean home. A person's hands reach into the frame, picking up a golden-brown chicken piece from the white plate to enjoy. The camera slowly pushes in on the crispy chicken pieces on the plate under bright natural light with no on-screen text."
+        }
+      ],
+      "lines": [
+        "냉동실에 이거 없으면 손해예요.",
+        "부드러운 닭다리 순살이라 진짜 촉촉해요.",
+        "에어프라이어에 쏙 넣고 돌리기만 하면 끝이에요.",
+        "근데 진짜는 HACCP 인증받아 안심하고 먹는다는 거예요.",
+        "오늘 저녁 안주로 딱이니 프로필 링크를 확인해 보세요."
+      ],
+      "dub": {
+        "file": "shorts_2026-11-30_i230t0TfTo_dub.mp4",
+        "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i230t0TfTo_dub.mp4"
+      },
+      "thumb": {
+        "file": "shorts_2026-11-30_i230t0TfTo_thumb.jpg",
+        "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i230t0TfTo_thumb.jpg"
+      },
+      "thumb_v": 3
     }
   }
 }
