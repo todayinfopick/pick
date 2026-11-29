@@ -10830,7 +10830,14 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-29_i23fM1T0nI_094926_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "threads": {
+      "id": "17957325876299926",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-11-29T19:15:53"
+    },
+    "account": 1
   },
   "상품:곰곰새우볶음밥(냉동),300g,6개": {
     "name": "곰곰 새우 볶음밥 (냉동), 300g, 6개",
