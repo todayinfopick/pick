@@ -10759,7 +10759,14 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-29_i220P0o9IG_093243_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "threads": {
+      "id": "18126860111472509",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-11-29T17:15:55"
+    },
+    "account": 1
   },
   "상품:삼립호빵발효미종단팥6p+달콤꿀고구마6p세트": {
     "name": "삼립 호빵 발효미종 단팥 6p + 달콤 꿀 고구마 6p 세트",
