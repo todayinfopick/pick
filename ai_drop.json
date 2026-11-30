@@ -3882,5 +3882,72 @@
    "a384a215da6b4b3e703b392ad7b15aae"
   ],
   "drop": []
+ },
+ "샤워메이트 바디워시 클린코튼": {
+  "seen": [
+   "a4fd8b17b1cce2b49e291a38209c69d6",
+   "4aa7fbeae00390ef79a83ec184795455",
+   "b465c0e6c8ee60167f9cca78f44d316e",
+   "d838e0fab228a132f2b613db0cde7fd8",
+   "cc2e4a303d7f973d4f9fbfcc8212cdbf"
+  ],
+  "drop": [
+   "d838e0fab228a132f2b613db0cde7fd8"
+  ]
+ },
+ "부케가르니 에코 주방세제 레몬향": {
+  "seen": [
+   "bb7852cc5eb1e9f1a6f79057a0b2a31a",
+   "39a1ba40f3a858af7cf0ceb0115cf917",
+   "310e4d6d854bcee85fc9f79dee1ff63b",
+   "3a300d38f2e104837223427cd3cfb03c",
+   "5423fe27caf83d47aa031b98030df27a",
+   "d229fc2290e7195894cf31081bf75843"
+  ],
+  "drop": []
+ },
+ "어메이징오트 언스위트": {
+  "seen": [
+   "a6e563c839a0be8e8741a7d29d5d3ac2",
+   "9dda367626cb5f9cff7daa9db9dc7d65",
+   "93c420a7ca1bef0046fa8c3fdfe9b425",
+   "0dd4bdd70238b83b9d4493b3e70780da",
+   "d9a7f2db2ce7b13a0bb6c65612f66305",
+   "ee14c70b24da44087ed651d39c893eed",
+   "79c888ced127ca9c8e1815ab6f109b26"
+  ],
+  "drop": []
+ },
+ "얼라이브 원스데일리 포 맨 멀티비타민": {
+  "seen": [
+   "d1612574d67706ad011b7d6129e4fb65",
+   "b58b49d00205cfbd125c6f64d6248a0b",
+   "2f32816c7da9549aeccace4707bca146",
+   "f795cf38067a270b8df2eb13d27000e7",
+   "a2fc4d983859a779946b91a26f79d4e9"
+  ],
+  "drop": []
+ },
+ "티네코 물걸레청소기 Tineco Floor One S7 FOLD 접이식 청소기 가벼운 무선청소기 180도 평면청소": {
+  "seen": [
+   "3ce49789451d526c5c51526aaaf56137",
+   "4ae0f2e5731a877da5720a9e229e7c13",
+   "057cce5f665d768c8cd3dcd03aa027bd",
+   "a20f16a5ebcca0148484f16e596db8bc",
+   "88928f91612f28eed0b863297412a68d",
+   "8079af3f6e73930f5738a0ab583f7717",
+   "20e155f057453d44a077fdc817b771d8"
+  ],
+  "drop": []
+ },
+ "캐논 무한 잉크젯 복합기": {
+  "seen": [
+   "d8c3279ae2489e1a197709ed24264da2",
+   "cedd4941e953952cab817549c13809cf",
+   "ec0e06aa0631eaa2ed82a148b7d05e33",
+   "b10fd5febd60d90c96d071cf5f2926e2",
+   "db1f7a563c21df751797d50c3d0644ca"
+  ],
+  "drop": []
  }
 }
