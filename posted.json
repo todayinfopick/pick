@@ -13111,8 +13111,15 @@
       "at": "2026-12-01T04:50:20"
     },
     "name": "아메리카노 경량패딩",
-    "persona": "현실 공감형",
+    "persona": "무심한 추천형",
     "link": "https://link.coupang.com/a/i5KJgXPuGO",
-    "account": 2
+    "account": 2,
+    "no": 109,
+    "instagram": {
+      "id": "18137761996742763",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-01T04:52:16"
+    }
   }
 }
