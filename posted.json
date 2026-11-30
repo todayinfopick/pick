@@ -13102,5 +13102,17 @@
       "manual": true,
       "at": "2026-12-01T02:51:23"
     }
+  },
+  "상품:아메리카노경량패딩": {
+    "threads": {
+      "id": "17985050202136772",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-01T04:50:20"
+    },
+    "name": "아메리카노 경량패딩",
+    "persona": "현실 공감형",
+    "link": "https://link.coupang.com/a/i5KJgXPuGO",
+    "account": 2
   }
 }
