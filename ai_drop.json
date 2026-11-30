@@ -3798,5 +3798,76 @@
    "9c562e09e9bdf665209116df5f94e5dc"
   ],
   "drop": []
+ },
+ "밀크바오밥 샴푸 화이트머스크향": {
+  "seen": [
+   "0ba7da6a8fd8b5e5fd8c726bf6751a6f",
+   "b6129348a9b96ba0efc2bda812c48ddc",
+   "c0b217547f974e433628ced94ad3abc0",
+   "4e9b0b7fedc394177608e9cbc99010ce",
+   "d2d66c724feb7d097c2e2c3e183c58d2"
+  ],
+  "drop": []
+ },
+ "라네즈 립 슬리핑 마스크 베리 20g + 미니 3g x 2p 세트": {
+  "seen": [
+   "dfcc8ce2e947769a0104fd4b57dd2395",
+   "e7fc1f75e2c7601fe7b0cfb921588152",
+   "e59ff1558e56ec3abd7404a710a0ebcc",
+   "34cd0b5441a9737aa1fd52b805e2f903",
+   "92c45f9871ff9f4f535ab5724f387060"
+  ],
+  "drop": [
+   "34cd0b5441a9737aa1fd52b805e2f903",
+   "92c45f9871ff9f4f535ab5724f387060"
+  ]
+ },
+ "사이오스 올레오 새치커버 염모제": {
+  "seen": [
+   "76c01eb8cd1b4a893fa2ce752b8fb52c",
+   "8a938368eada3d191bb2209d5d053925",
+   "f9265fe2ab8cfafc454a072968d1dc7d",
+   "2711ec6f050d459d10edda5771746d70",
+   "6cd0a1aea08f52ef944b43b58b037260"
+  ],
+  "drop": [
+   "6cd0a1aea08f52ef944b43b58b037260"
+  ]
+ },
+ "일렉트로룩스 퓨어 C9 유선 진공청소기": {
+  "seen": [
+   "4b8f1bb2f95430ac651deeb759009c27",
+   "3b48026459590c67af5ebac0f132237a",
+   "9d5318512b8743415b9c6a455f5472b8",
+   "3c28300852f1e27f497eaa0484ef99e6",
+   "f7f8eff8cf9805f289f4a169595ec2dd"
+  ],
+  "drop": []
+ },
+ "굿데이 강아지 건강한 육포": {
+  "seen": [
+   "d53311cceb9829ed1b2940ad48197ae3",
+   "6fa3fe003ac62e3a322c1860e10c1d8a",
+   "b16e5acedc353f8e5ee7e736538a21bc",
+   "7f1f7cdac1425857eea471246e5c5c25",
+   "77cce1df8ea3334075c720bf5aa75c5c",
+   "5163b2be9a68f141998215b5e4474923"
+  ],
+  "drop": []
+ },
+ "EZn이지엔 슬라이드커팅 위생랩": {
+  "seen": [
+   "fffcab455ea7ba76ea945c19f581ff61",
+   "16f5bf269765719cd25140df9256696c",
+   "bbc94aa9edc658e74278e6b5e57ac888",
+   "8476b7b74b8ef544c4fbc491d2b48985",
+   "c92e3e263211cdd944915d986aea44c6",
+   "408cebb580545969fc2b98a4b3619fd8"
+  ],
+  "drop": [
+   "16f5bf269765719cd25140df9256696c",
+   "c92e3e263211cdd944915d986aea44c6",
+   "408cebb580545969fc2b98a4b3619fd8"
+  ]
  }
 }
