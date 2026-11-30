@@ -12125,10 +12125,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796073385/coupang-autopost/pxcwoekk51lpjhuk60kx.mp4",
         "account": 1,
         "at": "2026-12-01T06:16:27"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796073681/coupang-autopost/v7wzm6yzagmhmo2cxlst.mp4",
+        "account": 1,
+        "at": "2026-12-01T06:21:23"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261130-11301330113cc6-201513.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261130-11301330113cc6i-201745.mp4",
       "script": {
         "title": "해썹인증 파손보장 맥반석 찜질방 구운계란 대란 훈제란",
         "lines": [
@@ -12149,8 +12155,15 @@
       "manual": true,
       "at": "2026-12-01T06:20:27"
     },
-    "persona": "대상 직격형",
-    "account": 1
+    "persona": "생활 꿀팁형",
+    "account": 1,
+    "no": 119,
+    "instagram": {
+      "id": "18146341519611220",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-01T06:21:55"
+    }
   },
   "상품:밀크바오밥샴푸화이트머스크향,1l,1개": {
     "name": "밀크바오밥 샴푸 화이트머스크향, 1L, 1개",
