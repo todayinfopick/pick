@@ -11346,7 +11346,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-29_i28kvWScb6_102547_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796037773/coupang-autopost/dp4ldbp5amghwynfon1q.mp4",
+        "account": 1,
+        "at": "2026-11-30T20:22:54"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261130-1128230717dbee-201311.mp4",
+      "script": {
+        "title": "한스킨 클렌징 오일 & 블랙헤드 PHA TZ990066",
+        "lines": [
+          "블랙헤드가 신경 쓰여요?",
+          "한스킨 피에이치에이 클렌징 오일이에요.",
+          "메이크업을 지우면서 피지 관리도 챙겨요.",
+          "코 주변은 손끝으로 부드럽게 롤링해요.",
+          "이름처럼 피에이치에이 성분이 들어 있어요.",
+          "구성도 넉넉해서 눈여겨볼 만해요.",
+          "300ml짜리 오일이 2개 들어 있어요.",
+          "세안할 때 피지까지 관리하고 싶은 분께 좋아요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "17925342558532202",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-11-30T20:26:55"
+    },
+    "persona": "생활 꿀팁형",
+    "account": 1
   },
   "상품:카포드센트라린듀얼코어캡슐세제": {
     "name": "카포드 센트라린 듀얼코어 캡슐세제",
