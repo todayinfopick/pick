@@ -11746,10 +11746,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796075176/coupang-autopost/cmrjiehare1heyvirl0c.mp4",
         "account": 2,
         "at": "2026-12-01T06:46:17"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796075469/coupang-autopost/liocobylv8xwmxmeowqt.mp4",
+        "account": 2,
+        "at": "2026-12-01T06:51:10"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261130-1130130237e3ec-201921.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261130-1130130237e3eci-202116.mp4",
       "script": {
         "title": "대웅 스팀팟 포트형 가열식 스팀 살균 가습기",
         "lines": [
@@ -11770,8 +11776,15 @@
       "manual": true,
       "at": "2026-12-01T06:50:18"
     },
-    "persona": "초단문 직격형",
-    "account": 2
+    "persona": "생활 꿀팁형",
+    "account": 2,
+    "no": 110,
+    "instagram": {
+      "id": "18450276148176406",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-01T06:52:35"
+    }
   },
   "상품:miga전자파없는프리미엄스마트터치식온수매트무소음침대용바닥온수매트": {
     "name": "MIGA 전자파없는 프리미엄 스마트 터치식 온수매트 무소음 침대용 바닥 온수 매트",
