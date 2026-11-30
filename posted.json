@@ -11891,10 +11891,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796058975/coupang-autopost/w3diwtpcngn5eiyb07ir.mp4",
         "account": 1,
         "at": "2026-12-01T02:16:16"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796059277/coupang-autopost/ntmynwitsm6hqpnf2uot.mp4",
+        "account": 1,
+        "at": "2026-12-01T02:21:18"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261130-1130131159f01f-201417.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261130-1130131159f01fi-201651.mp4",
       "script": {
         "title": "양수면옥 한우 청국장 찌개 (냉동)",
         "lines": [
@@ -11915,8 +11921,15 @@
       "manual": true,
       "at": "2026-12-01T02:20:20"
     },
-    "persona": "식욕 폭발형",
-    "account": 1
+    "persona": "상황 몰입형",
+    "account": 1,
+    "no": 117,
+    "instagram": {
+      "id": "18102031991441066",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-01T02:21:52"
+    }
   },
   "상품:키루에대용량화장품정리함화장대정리함투명방진커버3단수납함": {
     "name": "키루에 대용량 화장품 정리함 화장대 정리함 투명 방진 커버 3단 수납함",
