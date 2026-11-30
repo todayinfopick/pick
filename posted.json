@@ -12029,7 +12029,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i5LTySbCDs_165054_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796066198/coupang-autopost/qw0mb3lol4fka7x9rad7.mp4",
+        "account": 1,
+        "at": "2026-12-01T04:16:39"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261130-11301316058819-201445.mp4",
+      "script": {
+        "title": "에이지투웨니스 샤이닝 드롭 에디션 뉴오리지널 에센스 커버 팩트 케이스 + 리필 12.5g x 3p",
+        "lines": [
+          "반짝이는 팩트 좋아해요?",
+          "에이지투웨니스 샤이닝 드롭 에디션이에요.",
+          "퍼플 글리터 디자인의 케이스가 눈에 띄어요.",
+          "21호 핑크라떼 색상으로 소개돼 있어요.",
+          "퍼프는 끝이 뾰족한 형태로 구성돼 있어요.",
+          "리필 구성도 눈여겨볼 부분이에요.",
+          "5g 리필이 3개 함께 들어 있어요.",
+          "디자인과 구성까지 챙기는 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "17900289444419488",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-01T04:20:38"
+    },
+    "persona": "가성비 발견형",
+    "account": 1
   },
   "상품:해썹인증파손보장맥반석찜질방구운계란대란훈제란": {
     "name": "해썹인증 파손보장 맥반석 찜질방 구운계란 대란 훈제란",
