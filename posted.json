@@ -12036,10 +12036,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796066198/coupang-autopost/qw0mb3lol4fka7x9rad7.mp4",
         "account": 1,
         "at": "2026-12-01T04:16:39"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796066567/coupang-autopost/itfxia1ziiq6jbhfdsjh.mp4",
+        "account": 1,
+        "at": "2026-12-01T04:22:48"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261130-11301316058819-201445.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261130-11301316058819i-201717.mp4",
       "script": {
         "title": "에이지투웨니스 샤이닝 드롭 에디션 뉴오리지널 에센스 커버 팩트 케이스 + 리필 12.5g x 3p",
         "lines": [
@@ -12060,8 +12066,15 @@
       "manual": true,
       "at": "2026-12-01T04:20:38"
     },
-    "persona": "가성비 발견형",
-    "account": 1
+    "persona": "취향 저격형",
+    "account": 1,
+    "no": 118,
+    "instagram": {
+      "id": "17924290218524632",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-01T04:23:21"
+    }
   },
   "상품:해썹인증파손보장맥반석찜질방구운계란대란훈제란": {
     "name": "해썹인증 파손보장 맥반석 찜질방 구운계란 대란 훈제란",
