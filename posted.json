@@ -11884,7 +11884,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i5LnC7jS8G_164447_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796058975/coupang-autopost/w3diwtpcngn5eiyb07ir.mp4",
+        "account": 1,
+        "at": "2026-12-01T02:16:16"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261130-1130131159f01f-201417.mp4",
+      "script": {
+        "title": "양수면옥 한우 청국장 찌개 (냉동)",
+        "lines": [
+          "오늘은 청국장 어때요?",
+          "양수면옥 한우 청국장 찌개예요.",
+          "냉동 제품이라 필요할 때 꺼내 쓰기 좋아요.",
+          "포장에 적힌 조리법대로 끓여 주세요.",
+          "뜨거운 밥 한 공기랑 곁들이면 좋겠죠.",
+          "한우와 청국장이 들어간 찌개로 소개돼 있어요.",
+          "저녁 국물 메뉴가 고민될 때 챙겨두기 좋아요.",
+          "구수한 찌개를 좋아하는 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18164245639507703",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-01T02:20:20"
+    },
+    "persona": "식욕 폭발형",
+    "account": 1
   },
   "상품:키루에대용량화장품정리함화장대정리함투명방진커버3단수납함": {
     "name": "키루에 대용량 화장품 정리함 화장대 정리함 투명 방진 커버 3단 수납함",
