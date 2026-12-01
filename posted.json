@@ -13051,10 +13051,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796119423/coupang-autopost/jma58najjwjdqo24c0dd.mp4",
         "account": 2,
         "at": "2026-12-01T19:03:44"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796119727/coupang-autopost/yl10ywsfarnuoo5wclqi.mp4",
+        "account": 2,
+        "at": "2026-12-01T19:08:48"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261201-1130220741bfdb-084732.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-1130220741bfdbi-084955.mp4",
       "script": {
         "title": "티네코 물걸레청소기 Tineco Floor One S7 FOLD 접이식 청소기 가벼운 무선청소기 180도 평면청소",
         "lines": [
@@ -13075,8 +13081,15 @@
       "manual": true,
       "at": "2026-12-01T19:07:40"
     },
-    "persona": "역작 감탄형",
-    "account": 2
+    "persona": "비교 선택형",
+    "account": 2,
+    "no": 114,
+    "instagram": {
+      "id": "17958349215341645",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-01T19:09:21"
+    }
   },
   "상품:캐논무한잉크젯복합기": {
     "name": "캐논 무한 잉크젯 복합기",
