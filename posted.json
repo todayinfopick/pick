@@ -12949,7 +12949,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i6nr0pbhOm_233516_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796118216/coupang-autopost/kobxeatkhbuos9ej3uvz.mp4",
+        "account": 1,
+        "at": "2026-12-01T18:43:37"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-113022035325d7-084325.mp4",
+      "script": {
+        "title": "얼라이브 원스데일리 포 맨 멀티비타민",
+        "lines": [
+          "영양제 챙기기 귀찮죠?",
+          "하루 1정으로 구성된 멀티비타민이 있어요.",
+          "얼라이브 원스데일리 포 맨인데요.",
+          "남성을 위한 멀티비타민 제품이에요.",
+          "비타민뿐 아니라 미네랄도 들어 있어요.",
+          "바쁜 아침에도 간편하게 섭취할 수 있겠죠.",
+          "매일 먹는 만큼 성분도 확인해 보세요.",
+          "복잡한 영양제 섭취가 번거로운 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18058653479589946",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-01T18:47:34"
+    },
+    "persona": "현실 공감형",
+    "account": 1
   },
   "상품:티네코물걸레청소기tinecofloorones7fold접이식청소기가벼운무선청소기180도평면청소": {
     "name": "티네코 물걸레청소기 Tineco Floor One S7 FOLD 접이식 청소기 가벼운 무선청소기 180도 평면청소",
