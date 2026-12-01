@@ -13458,7 +13458,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i6n5IZCOoS_235117_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796126650/coupang-autopost/v7obon6ebvjxksqs4bws.mp4",
+        "account": 2,
+        "at": "2026-12-01T21:04:11"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-113022104988e6-084803.mp4",
+      "script": {
+        "title": "마이디어 자동문열림 식기세척기 6인용",
+        "lines": [
+          "설거지 끝나면 문까지 열려요.",
+          "마이디어 6인용 식기세척기인데요.",
+          "세척이 끝나면 문이 자동으로 열려요.",
+          "내부에 남은 습기가 빠져나가기 좋겠죠.",
+          "식사하고 나온 그릇도 모아서 넣어보세요.",
+          "6인용이라 여러 식기를 함께 씻을 수 있어요.",
+          "매일 반복하는 설거지 부담을 덜기 좋겠죠.",
+          "주방 집안일을 줄이고 싶은 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "17867162880695419",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-01T21:08:08"
+    },
+    "persona": "소비 합리화형",
+    "account": 2
   },
   "상품:lg전자스타일러전용아로마향기시트자스민블루핑크로터스,20개입,1개": {
     "threads": {
