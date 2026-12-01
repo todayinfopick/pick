@@ -12586,10 +12586,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796091387/coupang-autopost/ao4awawmdx3xowhgvmyg.mp4",
         "account": 2,
         "at": "2026-12-01T11:16:29"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796091674/coupang-autopost/fgwgmr1eou8orjlfdgtd.mp4",
+        "account": 2,
+        "at": "2026-12-01T11:21:15"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261201-1130214022019f-084612.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-1130214022019fi-084832.mp4",
       "script": {
         "title": "베이비브레짜 신형 자동 분유제조기",
         "lines": [
@@ -12611,7 +12617,14 @@
       "at": "2026-12-01T11:20:25"
     },
     "persona": "현실 공감형",
-    "account": 2
+    "account": 2,
+    "no": 111,
+    "instagram": {
+      "id": "18080243165769371",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-01T11:22:42"
+    }
   },
   "상품:샤워메이트바디워시클린코튼,1.2kg,2개": {
     "name": "샤워메이트 바디워시 클린코튼, 1.2kg, 2개",
