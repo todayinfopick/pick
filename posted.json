@@ -12956,10 +12956,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796118216/coupang-autopost/kobxeatkhbuos9ej3uvz.mp4",
         "account": 1,
         "at": "2026-12-01T18:43:37"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796118517/coupang-autopost/umctvcupdbr3jtfxv56v.mp4",
+        "account": 1,
+        "at": "2026-12-01T18:48:38"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261201-113022035325d7-084325.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-113022035325d7i-084526.mp4",
       "script": {
         "title": "얼라이브 원스데일리 포 맨 멀티비타민",
         "lines": [
@@ -12980,8 +12986,15 @@
       "manual": true,
       "at": "2026-12-01T18:47:34"
     },
-    "persona": "현실 공감형",
-    "account": 1
+    "persona": "비교 선택형",
+    "account": 1,
+    "no": 123,
+    "instagram": {
+      "id": "18119210633333825",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-01T18:49:33"
+    }
   },
   "상품:티네코물걸레청소기tinecofloorones7fold접이식청소기가벼운무선청소기180도평면청소": {
     "name": "티네코 물걸레청소기 Tineco Floor One S7 FOLD 접이식 청소기 가벼운 무선청소기 180도 평면청소",
