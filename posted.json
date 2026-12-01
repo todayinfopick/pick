@@ -12630,10 +12630,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796089602/coupang-autopost/eu40l6p5iktazcvekpce.mp4",
         "account": 1,
         "at": "2026-12-01T10:46:43"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796089897/coupang-autopost/j37co1sljpcb8czcauf3.mp4",
+        "account": 1,
+        "at": "2026-12-01T10:51:38"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261201-1130214638f9d2-084212.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-1130214638f9d2i-084411.mp4",
       "script": {
         "title": "샤워메이트 바디워시 클린코튼",
         "lines": [
@@ -12654,8 +12660,15 @@
       "manual": true,
       "at": "2026-12-01T10:50:39"
     },
-    "persona": "취향 저격형",
-    "account": 1
+    "persona": "자기 보상형",
+    "account": 1,
+    "no": 120,
+    "instagram": {
+      "id": "18018535229993491",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-01T10:52:11"
+    }
   },
   "상품:부케가르니에코주방세제레몬향,1l,2개": {
     "name": "부케가르니 에코 주방세제 레몬향, 1L, 2개",
