@@ -13350,5 +13350,17 @@
       },
       "thumb_v": 3
     }
+  },
+  "상품:룸모스파게티면,1kg,2개": {
+    "threads": {
+      "id": "18093251849705440",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-01T12:50:32"
+    },
+    "name": "룸모 스파게티 면, 1kg, 2개",
+    "persona": "가성비 발견형",
+    "link": "https://link.coupang.com/a/i6m0B9P91o",
+    "account": 1
   }
 }
