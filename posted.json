@@ -12859,10 +12859,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796104000/coupang-autopost/dqugwiqzoptixovyihgx.mp4",
         "account": 1,
         "at": "2026-12-01T14:46:41"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796104295/coupang-autopost/dvmsylm9xyhqgit3qktr.mp4",
+        "account": 1,
+        "at": "2026-12-01T14:51:36"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261201-1130215920ef8f-084254.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-1130215920ef8fi-084454.mp4",
       "script": {
         "title": "어메이징오트 언스위트",
         "lines": [
@@ -12883,8 +12889,15 @@
       "manual": true,
       "at": "2026-12-01T14:50:40"
     },
-    "persona": "취향 저격형",
-    "account": 1
+    "persona": "상황 몰입형",
+    "account": 1,
+    "no": 122,
+    "instagram": {
+      "id": "17999243921840862",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-01T14:52:26"
+    }
   },
   "상품:얼라이브원스데일리포맨멀티비타민,60정,1개": {
     "name": "얼라이브 원스데일리 포 맨 멀티비타민, 60정, 1개",
