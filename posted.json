@@ -12763,7 +12763,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i6mFrkICIK_233122_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796098598/coupang-autopost/nmjtjyu5seb8nn2z7ru7.mp4",
+        "account": 2,
+        "at": "2026-12-01T13:16:39"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-11302149462bb8-084643.mp4",
+      "script": {
+        "title": "부케가르니 에코 주방세제 레몬향",
+        "lines": [
+          "과일 세척제 따로 쓰세요?",
+          "과일과 채소에도 쓸 수 있는 1종 세제예요.",
+          "부케가르니 에코 주방세제인데요.",
+          "평소 식기 설거지에도 활용하기 좋아요.",
+          "풍성한 거품으로 기름진 그릇을 씻어낼 수 있어요.",
+          "설거지할 때 향도 중요하잖아요.",
+          "은은한 레몬향이 산뜻한 느낌을 더해줘요.",
+          "두루 쓸 주방세제를 찾는 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18096197174204527",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-01T13:20:45"
+    },
+    "persona": "생활 꿀팁형",
+    "account": 2
   },
   "상품:어메이징오트언스위트,190ml,24개": {
     "name": "어메이징오트 언스위트, 190ml, 24개",
