@@ -4025,5 +4025,17 @@
    "6729b3a0ab37562aa791012112fbaa69"
   ],
   "drop": []
+ },
+ "룸모 스파게티 면": {
+  "seen": [
+   "de3ce562bb768d45febcd7d7ce3eedf2",
+   "9bbc4e4aea6d4f32e4f83434780eba07",
+   "2529103f2c75eafffbda9421c6863c0a",
+   "31eb4a474d299875e67ac4ef9f2cdca5",
+   "bce91036544b97883081fbcdc1b54ef6"
+  ],
+  "drop": [
+   "9bbc4e4aea6d4f32e4f83434780eba07"
+  ]
  }
 }
