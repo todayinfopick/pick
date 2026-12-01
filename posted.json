@@ -12579,7 +12579,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i6lUGcl1EG_232117_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796091387/coupang-autopost/ao4awawmdx3xowhgvmyg.mp4",
+        "account": 2,
+        "at": "2026-12-01T11:16:29"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-1130214022019f-084612.mp4",
+      "script": {
+        "title": "베이비브레짜 신형 자동 분유제조기",
+        "lines": [
+          "새벽에 분유 타기 힘드시죠?",
+          "버튼 하나로 분유를 만들어 주는 기계예요.",
+          "물 온도와 양도 미리 설정할 수 있어요.",
+          "디지털 화면으로 설정을 확인하기도 편해요.",
+          "졸린 새벽에는 이런 기능이 더 반갑죠.",
+          "분유통과 물탱크도 따로 분리할 수 있어요.",
+          "각각 분리되는 구조라 관리하기도 편해요.",
+          "새벽 수유 준비가 힘든 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18188023078441134",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-01T11:20:25"
+    },
+    "persona": "현실 공감형",
+    "account": 2
   },
   "상품:샤워메이트바디워시클린코튼,1.2kg,2개": {
     "name": "샤워메이트 바디워시 클린코튼, 1.2kg, 2개",
