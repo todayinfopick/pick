@@ -13465,10 +13465,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796126650/coupang-autopost/v7obon6ebvjxksqs4bws.mp4",
         "account": 2,
         "at": "2026-12-01T21:04:11"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796126980/coupang-autopost/wingold8ckjlu26rj4ao.mp4",
+        "account": 2,
+        "at": "2026-12-01T21:09:41"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261201-113022104988e6-084803.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-113022104988e6i-085027.mp4",
       "script": {
         "title": "마이디어 자동문열림 식기세척기 6인용",
         "lines": [
@@ -13489,8 +13495,15 @@
       "manual": true,
       "at": "2026-12-01T21:08:08"
     },
-    "persona": "소비 합리화형",
-    "account": 2
+    "persona": "비교 선택형",
+    "account": 2,
+    "no": 115,
+    "instagram": {
+      "id": "17882180616562437",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-01T21:10:16"
+    }
   },
   "상품:lg전자스타일러전용아로마향기시트자스민블루핑크로터스,20개입,1개": {
     "threads": {
