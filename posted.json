@@ -12623,7 +12623,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i6msO7e9ee_232900_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796089602/coupang-autopost/eu40l6p5iktazcvekpce.mp4",
+        "account": 1,
+        "at": "2026-12-01T10:46:43"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-1130214638f9d2-084212.mp4",
+      "script": {
+        "title": "샤워메이트 바디워시 클린코튼",
+        "lines": [
+          "코튼향 좋아하세요?",
+          "깨끗한 향을 담은 샤워메이트 바디워시예요.",
+          "코튼씨 추출물이 들어 있어요.",
+          "풍성하고 부드러운 거품으로 씻어낼 수 있어요.",
+          "약산성으로 만들어졌다는 점도 눈여겨볼 만해요.",
+          "매일 쓰는 만큼 향도 중요하잖아요.",
+          "샤워하면서 은은한 코튼향을 즐길 수 있어요.",
+          "깔끔한 향을 좋아하는 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "17968581504216425",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-01T10:50:39"
+    },
+    "persona": "취향 저격형",
+    "account": 1
   },
   "상품:부케가르니에코주방세제레몬향,1l,2개": {
     "name": "부케가르니 에코 주방세제 레몬향, 1L, 2개",
