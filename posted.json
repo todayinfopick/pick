@@ -13044,7 +13044,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-11-30_i6nPDgAwPk_233652_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796119423/coupang-autopost/jma58najjwjdqo24c0dd.mp4",
+        "account": 2,
+        "at": "2026-12-01T19:03:44"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-1130220741bfdb-084732.mp4",
+      "script": {
+        "title": "티네코 물걸레청소기 Tineco Floor One S7 FOLD 접이식 청소기 가벼운 무선청소기 180도 평면청소",
+        "lines": [
+          "소파 밑 청소 힘드시죠?",
+          "180도로 납작하게 눕히는 물걸레청소기예요.",
+          "티네코 플로어 원 에스세븐 폴드인데요.",
+          "낮은 소파 밑으로 밀어 넣기 좋은 구조예요.",
+          "침대 아래처럼 손이 잘 닿지 않는 곳도 있잖아요.",
+          "이런 공간의 바닥을 닦을 때 유용하겠죠.",
+          "무선이라 전선에 걸릴 걱정도 없어요.",
+          "가구 밑 청소가 번거로운 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18179939995475330",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-01T19:07:40"
+    },
+    "persona": "역작 감탄형",
+    "account": 2
   },
   "상품:캐논무한잉크젯복합기": {
     "name": "캐논 무한 잉크젯 복합기",
