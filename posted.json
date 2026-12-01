@@ -14080,5 +14080,61 @@
       },
       "thumb_v": 3
     }
+  },
+  "상품:호정가하루영양바20p": {
+    "name": "호정가 하루 영양바 20p",
+    "link": "https://link.coupang.com/a/i71c5wuZFs",
+    "shorts": {
+      "at": "2026-12-02T00:02:20",
+      "file": "shorts_2026-12-02_i71c5wuZFs_000220.mp4",
+      "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-02_i71c5wuZFs_000220.mp4",
+      "title": "영양바 이거 하나로 아침 간식 해결했어요 #shorts",
+      "desc": "이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n오후만 되면 출출하시죠?\n견과류 8종이 들어 있는 영양바예요\n통아몬드와 땅콩이 들어 있어요\n구기자분말 같은 건강분말도 담겼어요\n근데 진짜는 이거예요\n국내산 조청으로 맛을 냈어요\n하나씩 개별 포장이라 가방에 넣기 편해요\n\n🛒 구매 링크는 채널 프로필 링크에서 확인하세요.\n\n#호정가하루영양바 #견과류바 #영양간식 #쿠팡추천템 #직장인간식 #쿠팡추천 #살림템",
+      "sec": 26.8,
+      "voice": "gemini",
+      "remade": true,
+      "url_th": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-02_i71c5wuZFs_000220_th.mp4",
+      "file_th": "shorts_2026-12-02_i71c5wuZFs_000220_th.mp4",
+      "tag": "",
+      "ai": [
+        {
+          "img": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-02_i71c5wuZFs_000220_ai1.jpg",
+          "file": "shorts_2026-12-02_i71c5wuZFs_000220_ai1.jpg",
+          "view": "작동 중(원본)",
+          "prompt": "A vertical 5-second video shot in a bright Korean kitchen. A hand gently pulls a single wrapped nutrition bar smoothly out from the bottom dispenser opening of the product box on the table. The product remains unchanged in shape, color, and packaging with natural lighting and a steady camera."
+        },
+        {
+          "img": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-02_i71c5wuZFs_000220_ai2.jpg",
+          "file": "shorts_2026-12-02_i71c5wuZFs_000220_ai2.jpg",
+          "view": "정면",
+          "prompt": "A vertical 5-second clip set in a cozy modern apartment kitchen. A person's hands unwrap the sealed packaging of the nutrition bar to reveal the nut-filled snack inside. The product stays exactly the same as shown, with soft natural light and a gentle slow push-in camera."
+        },
+        {
+          "img": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-02_i71c5wuZFs_000220_ai3.jpg",
+          "file": "shorts_2026-12-02_i71c5wuZFs_000220_ai3.jpg",
+          "view": "비스듬히",
+          "prompt": "A vertical 5-second video inside a tidy Korean home. A person holds the individually wrapped nutrition bar up in their hand to display the front packaging clearly. The product remains identical in design and text, captured under bright natural light with a steady camera view."
+        }
+      ],
+      "lines": [
+        "오후만 되면 출출하시죠?",
+        "견과류 8종이 들어 있는 영양바예요",
+        "통아몬드와 땅콩이 들어 있어요",
+        "구기자분말 같은 건강분말도 담겼어요",
+        "근데 진짜는 이거예요",
+        "국내산 조청으로 맛을 냈어요",
+        "하나씩 개별 포장이라 가방에 넣기 편해요",
+        "출출할 때 간식 찾는 분께 딱이에요"
+      ],
+      "dub": {
+        "file": "shorts_2026-12-02_i71c5wuZFs_000220_dub.mp4",
+        "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-02_i71c5wuZFs_000220_dub.mp4"
+      },
+      "thumb": {
+        "file": "shorts_2026-12-02_i71c5wuZFs_000220_thumb.jpg",
+        "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-02_i71c5wuZFs_000220_thumb.jpg"
+      },
+      "thumb_v": 3
+    }
   }
 }
