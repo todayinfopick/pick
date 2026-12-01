@@ -12770,10 +12770,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796098598/coupang-autopost/nmjtjyu5seb8nn2z7ru7.mp4",
         "account": 2,
         "at": "2026-12-01T13:16:39"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796098904/coupang-autopost/bpmublm3ayz2pjr4twmn.mp4",
+        "account": 2,
+        "at": "2026-12-01T13:21:45"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261201-11302149462bb8-084643.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261201-11302149462bb8i-084903.mp4",
       "script": {
         "title": "부케가르니 에코 주방세제 레몬향",
         "lines": [
@@ -12794,8 +12800,15 @@
       "manual": true,
       "at": "2026-12-01T13:20:45"
     },
-    "persona": "생활 꿀팁형",
-    "account": 2
+    "persona": "비교 선택형",
+    "account": 2,
+    "no": 112,
+    "instagram": {
+      "id": "18134648260760897",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-01T13:22:30"
+    }
   },
   "상품:어메이징오트언스위트,190ml,24개": {
     "name": "어메이징오트 언스위트, 190ml, 24개",
