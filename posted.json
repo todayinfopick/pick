@@ -14018,10 +14018,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796188620/coupang-autopost/xa8qerdywdtkhndtgw1b.mp4",
         "account": 2,
         "at": "2026-12-02T14:17:01"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796188929/coupang-autopost/mhirkoa1lehlvmtnehhu.mp4",
+        "account": 2,
+        "at": "2026-12-02T14:22:10"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261202-1201211345c312-074908.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-1201211345c312i-075125.mp4",
       "script": {
         "title": "코멧 스포츠 파워 푸쉬업바 2p",
         "lines": [
@@ -14044,7 +14050,14 @@
       "at": "2026-12-02T14:20:57"
     },
     "persona": "초단문 직격형",
-    "account": 2
+    "account": 2,
+    "no": 118,
+    "instagram": {
+      "id": "18138396571758700",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-02T14:22:46"
+    }
   },
   "상품:홈플래닛에어프라이어3.5l": {
     "name": "홈플래닛 에어프라이어 3.5L",
