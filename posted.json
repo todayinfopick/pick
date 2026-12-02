@@ -14011,7 +14011,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-01_i7Y0DG2G5c_235243_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796188620/coupang-autopost/xa8qerdywdtkhndtgw1b.mp4",
+        "account": 2,
+        "at": "2026-12-02T14:17:01"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-1201211345c312-074908.mp4",
+      "script": {
+        "title": "코멧 스포츠 파워 푸쉬업바 2p",
+        "lines": [
+          "푸시업 할 때 손목 불편하세요?",
+          "손잡이를 잡고 운동하는 푸시업바예요.",
+          "손목이 과하게 꺾이는 부담을 덜어줘요.",
+          "스펀지 손잡이라 편하게 잡을 수 있어요.",
+          "바닥에는 미끄럼 방지 지지대도 있어요.",
+          "여기서 눈여겨볼 건 운동 범위예요.",
+          "맨바닥보다 몸을 깊게 내릴 수 있거든요.",
+          "가슴 운동할 때 자극을 더하기 좋아요.",
+          "집에서 상체 운동하는 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18143932861622214",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-02T14:20:57"
+    },
+    "persona": "초단문 직격형",
+    "account": 2
   },
   "상품:홈플래닛에어프라이어3.5l": {
     "name": "홈플래닛 에어프라이어 3.5L",
