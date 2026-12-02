@@ -14311,10 +14311,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796194007/coupang-autopost/x1ar75sgmetfrcfxwunw.mp4",
         "account": 1,
         "at": "2026-12-02T15:46:48"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796194305/coupang-autopost/kaysph4lmbdw8eyjnaqp.mp4",
+        "account": 1,
+        "at": "2026-12-02T15:51:45"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261202-120121402219b8-074458.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-120121402219b8i-074714.mp4",
       "script": {
         "title": "아브카 아토 저자극 시카 가려움 케어 로션",
         "lines": [
@@ -14336,7 +14342,14 @@
       "at": "2026-12-02T15:50:44"
     },
     "persona": "소비 합리화형",
-    "account": 1
+    "account": 1,
+    "no": 128,
+    "instagram": {
+      "id": "18160766287517226",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-02T15:52:19"
+    }
   },
   "상품:호정가하루영양바20p": {
     "name": "호정가 하루 영양바 20p",
