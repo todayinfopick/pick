@@ -13738,7 +13738,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-01_i7YvsycHXU_232144_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796174203/coupang-autopost/wc1kbnmarbxkme2detse.mp4",
+        "account": 2,
+        "at": "2026-12-02T10:16:44"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-1201210657e388-074813.mp4",
+      "script": {
+        "title": "산리오 케이스 문구세트",
+        "lines": [
+          "마이멜로디 좋아하세요?",
+          "귀여운 케이스 하나에 문구가 알차게 들어 있어요",
+          "연필이랑 15cm 자가 들어 있어요",
+          "6색볼펜까지 함께 구성돼 있어요",
+          "연필보호캡이랑 연필깎이도 있어요",
+          "지우개도 같이 들어 있어요",
+          "근데 진짜는 이거예요",
+          "다 쓰고 나면 케이스가 다용도 보관함이 돼요",
+          "마이멜로디 좋아한다면 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "18157229500532795",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-02T10:20:42"
+    },
+    "persona": "취향 저격형",
+    "account": 2
   },
   "상품:fully포어펩타이드피지멜팅크림투오일필링크림,1개,50ml": {
     "name": "FULLY 포어 펩타이드 피지 멜팅 크림 투 오일 필링 크림, 1개, 50ml",
