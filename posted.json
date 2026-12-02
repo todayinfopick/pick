@@ -14451,7 +14451,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-02_i71c5wuZFs_000220_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796201223/coupang-autopost/gsb8gpazgzuuy42mdhpk.mp4",
+        "account": 1,
+        "at": "2026-12-02T17:47:05"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-1201214516f9fe-074525.mp4",
+      "script": {
+        "title": "호정가 하루 영양바 20p",
+        "lines": [
+          "오후만 되면 출출하시죠?",
+          "견과류 8종이 들어 있는 영양바예요",
+          "통아몬드와 땅콩이 들어 있어요",
+          "구기자분말 같은 건강분말도 담겼어요",
+          "근데 진짜는 이거예요",
+          "국내산 조청으로 맛을 냈어요",
+          "하나씩 개별 포장이라 가방에 넣기 편해요",
+          "출출할 때 간식 찾는 분께 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "18126338971728963",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-02T17:51:08"
+    },
+    "persona": "감성 한마디형",
+    "account": 1
   },
   "상품:뷰티레시피네버우드펩타이드앤시카리페어크림,50ml,1개": {
     "name": "뷰티레시피 네버우드 펩타이드 앤 시카 리페어 크림, 50ml, 1개",
