@@ -13789,7 +13789,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-01_i7YESGHw4G_234201_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796172398/coupang-autopost/azw6okerrpyzmb32lcoy.mp4",
+        "account": 1,
+        "at": "2026-12-02T09:46:42"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-1201210940334e-074340.mp4",
+      "script": {
+        "title": "FULLY 포어 펩타이드 피지 멜팅 크림 투 오일 필링 크림",
+        "lines": [
+          "오후만 되면 올라오는 피지",
+          "크림이 오일로 변하는 제형이에요",
+          "모공과 피지를 부드럽게 정돈해 줘요",
+          "부드럽게 롤링하며 쓰기 좋아요",
+          "LHA 성분이 들어 있어요",
+          "글리콜릭애시드 성분도 들어 있어요",
+          "근데 진짜는 이거예요",
+          "피부 결 가꾸기에 쓰는 필링 크림이에요",
+          "피부 결이 고민이라면 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "18125613043820634",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-02T09:50:54"
+    },
+    "persona": "현실 공감형",
+    "account": 1
   },
   "상품:락앤락바로한끼간편조리용기1.5l,네이비,1개": {
     "name": "락앤락 바로한끼 간편조리 용기 1.5L, 네이비, 1개",
