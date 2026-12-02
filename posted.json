@@ -14304,7 +14304,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-02_i70NuiFd6G_000101_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796194007/coupang-autopost/x1ar75sgmetfrcfxwunw.mp4",
+        "account": 1,
+        "at": "2026-12-02T15:46:48"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-120121402219b8-074458.mp4",
+      "script": {
+        "title": "아브카 아토 저자극 시카 가려움 케어 로션",
+        "lines": [
+          "자꾸 긁게 되는 건조함",
+          "시카 가려움 케어 로션이에요",
+          "시어버터와 에코세라마이드가 들어 있어요",
+          "유채와 달맞이꽃 추출물이 함께 담겼어요",
+          "올리브스쿠알란도 들어 있어요",
+          "근데 진짜는 이거예요",
+          "저자극을 내세운 아토 로션이에요",
+          "건조해서 고민인 분께 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "18029784797938869",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-02T15:50:44"
+    },
+    "persona": "소비 합리화형",
+    "account": 1
   },
   "상품:호정가하루영양바20p": {
     "name": "호정가 하루 영양바 20p",
