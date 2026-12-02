@@ -14108,7 +14108,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-01_i7Y83HW0sK_235619_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796195817/coupang-autopost/u06sj4giejnbqwvgp9fv.mp4",
+        "account": 2,
+        "at": "2026-12-02T16:16:58"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-1201211602fad1-074937.mp4",
+      "script": {
+        "title": "홈플래닛 에어프라이어 3.5L",
+        "lines": [
+          "요리하기 귀찮은 날 있죠?",
+          "다이얼로 조작하는 에어프라이어예요.",
+          "원하는 온도에 맞춰 돌려주면 돼요.",
+          "조리 시간도 다이얼로 설정할 수 있어요.",
+          "5리터라 간단한 요리에 활용하기 좋아요.",
+          "뜨거운 공기가 순환하면서 재료를 익혀줘요.",
+          "복잡한 조작을 할 필요가 없다는 게 매력이에요.",
+          "냉동식품이나 간식을 준비할 때도 편하겠죠.",
+          "자취생이나 요리 초보 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18153178369486194",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-02T16:20:55"
+    },
+    "persona": "무심한 추천형",
+    "account": 2
   },
   "상품:재원전자버디쿡에어프라이어3.9l": {
     "name": "재원전자 버디쿡 에어프라이어 3.9L",
