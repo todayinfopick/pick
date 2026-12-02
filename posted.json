@@ -13914,7 +13914,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-01_i7YQrbD6Z2_234712_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796181414/coupang-autopost/seutlikcot1ajt4ypbdr.mp4",
+        "account": 2,
+        "at": "2026-12-02T12:16:56"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-12012112136694-074844.mp4",
+      "script": {
+        "title": "락앤락 바로한끼 간편조리 용기 1.5L",
+        "lines": [
+          "남은 음식 보관 귀찮죠?",
+          "음식을 데우고 조리하는 용기예요",
+          "용량은 1.5L로 넉넉해요",
+          "내용물을 받쳐주는 전용 트레이가 들어 있어요",
+          "전자레인지에 넣어서 바로 조리할 수 있어요",
+          "데우는 것도 간편해요",
+          "근데 진짜는 이거예요",
+          "보관할 때 신선하게 유지하기 좋아요",
+          "남은 음식 챙기는 분께 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "17935144110167546",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-02T12:20:52"
+    },
+    "persona": "현실 공감형",
+    "account": 2
   },
   "상품:코멧스포츠파워푸쉬업바2p": {
     "name": "코멧 스포츠 파워 푸쉬업바 2p",
