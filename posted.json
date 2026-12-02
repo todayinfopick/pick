@@ -14458,10 +14458,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796201223/coupang-autopost/gsb8gpazgzuuy42mdhpk.mp4",
         "account": 1,
         "at": "2026-12-02T17:47:05"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796201548/coupang-autopost/tzj0px8aafb9f5jwktu3.mp4",
+        "account": 1,
+        "at": "2026-12-02T17:52:29"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261202-1201214516f9fe-074525.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-1201214516f9fei-074740.mp4",
       "script": {
         "title": "호정가 하루 영양바 20p",
         "lines": [
@@ -14483,7 +14489,14 @@
       "at": "2026-12-02T17:51:08"
     },
     "persona": "감성 한마디형",
-    "account": 1
+    "account": 1,
+    "no": 129,
+    "instagram": {
+      "id": "18045056840736930",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-02T17:53:02"
+    }
   },
   "상품:뷰티레시피네버우드펩타이드앤시카리페어크림,50ml,1개": {
     "name": "뷰티레시피 네버우드 펩타이드 앤 시카 리페어 크림, 50ml, 1개",
