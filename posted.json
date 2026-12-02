@@ -14157,7 +14157,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-01_i70FdX3URM_235923_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796186816/coupang-autopost/urlqeh89ev0g0adusyhl.mp4",
+        "account": 1,
+        "at": "2026-12-02T13:46:57"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-120121365450f7-074432.mp4",
+      "script": {
+        "title": "사은품헤라 블랙 쿠션 파운데이션 듀오 본품 15g + 리필 15g 세트",
+        "lines": [
+          "쿠션 하나 더 필요하셨죠?",
+          "본품 15g에 리필 15g이 한 세트예요",
+          "밀착력 있게 피부에 착 붙는 타입이에요",
+          "블랙 쿠션 파운데이션이에요",
+          "근데 진짜는 이거예요",
+          "UV 톤업 라벤더도 함께 챙겨 줘요",
+          "리필이 있어서 두고두고 쓰기 좋아요",
+          "쿠션 쓰는 분께 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "17987472641900836",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-02T13:50:56"
+    },
+    "persona": "가성비 발견형",
+    "account": 1
   },
   "상품:아브카아토저자극시카가려움케어로션": {
     "name": "아브카 아토 저자극 시카 가려움 케어 로션",
