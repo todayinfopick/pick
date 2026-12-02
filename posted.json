@@ -14115,10 +14115,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796195817/coupang-autopost/u06sj4giejnbqwvgp9fv.mp4",
         "account": 2,
         "at": "2026-12-02T16:16:58"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796196127/coupang-autopost/rt8radpprcl44y16zomh.mp4",
+        "account": 2,
+        "at": "2026-12-02T16:22:08"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261202-1201211602fad1-074937.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-1201211602fad1i-075154.mp4",
       "script": {
         "title": "홈플래닛 에어프라이어 3.5L",
         "lines": [
@@ -14141,7 +14147,14 @@
       "at": "2026-12-02T16:20:55"
     },
     "persona": "무심한 추천형",
-    "account": 2
+    "account": 2,
+    "no": 119,
+    "instagram": {
+      "id": "18394139320224971",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-02T16:22:41"
+    }
   },
   "상품:재원전자버디쿡에어프라이어3.9l": {
     "name": "재원전자 버디쿡 에어프라이어 3.9L",
