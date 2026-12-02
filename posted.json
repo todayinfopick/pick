@@ -13921,10 +13921,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796181414/coupang-autopost/seutlikcot1ajt4ypbdr.mp4",
         "account": 2,
         "at": "2026-12-02T12:16:56"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796181722/coupang-autopost/zi3t1kvtntfuqbiwrclc.mp4",
+        "account": 2,
+        "at": "2026-12-02T12:22:03"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261202-12012112136694-074844.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261202-12012112136694i-075101.mp4",
       "script": {
         "title": "락앤락 바로한끼 간편조리 용기 1.5L",
         "lines": [
@@ -13947,7 +13953,14 @@
       "at": "2026-12-02T12:20:52"
     },
     "persona": "현실 공감형",
-    "account": 2
+    "account": 2,
+    "no": 117,
+    "instagram": {
+      "id": "18149212249600444",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-02T12:22:57"
+    }
   },
   "상품:코멧스포츠파워푸쉬업바2p": {
     "name": "코멧 스포츠 파워 푸쉬업바 2p",
