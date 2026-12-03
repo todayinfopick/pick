@@ -14863,10 +14863,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796290810/coupang-autopost/i6lbo75bjtum7scm20rl.mp4",
         "account": 1,
         "at": "2026-12-03T18:40:12"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796291208/coupang-autopost/oh0eq58u9tldlqzuircf.mp4",
+        "account": 1,
+        "at": "2026-12-03T18:46:49"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261203-1203161736852c-183156.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261203-1203161736852ci-183344.mp4",
       "script": {
         "title": "로로벨 와와치약",
         "lines": [
@@ -14889,7 +14895,13 @@
     },
     "persona": "현실 공감형",
     "account": 1,
-    "no": 131
+    "no": 131,
+    "instagram": {
+      "id": "17999052845840736",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-03T18:47:22"
+    }
   },
   "상품:피지오겔데일리모이스쳐테라피하이드로시카수딩크림,70ml,2개": {
     "name": "피지오겔 데일리 모이스쳐 테라피 하이드로 시카 수딩 크림, 70ml, 2개",
