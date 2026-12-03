@@ -15723,6 +15723,12 @@
     "persona": "식욕 폭발형",
     "link": "https://link.coupang.com/a/jaXNK6yGOW",
     "account": 1,
-    "no": 132
+    "no": 132,
+    "instagram": {
+      "id": "18019646474986804",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-03T20:43:08"
+    }
   }
 }
