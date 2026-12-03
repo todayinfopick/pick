@@ -2745,24 +2745,12 @@
  "부케가르니 핸드크림 4종 케어세트": {
   "seen": [
    "3e350a27aae040b3089f26d708854cdd",
-   "ee441889719dbc886e875b846e847749",
+   "9173da833322b145c5588df4557c7089",
    "8d0b8b65a97cce1df7b6ef76ccb0dc1c",
-   "248aef19fdcb0663ff8311e9f6ae8e24",
    "b94c986b14333c29c3c52dd18f244af0",
-   "e482deeecf694ddc5213fc0aef1339f1",
-   "dae794ec4298e8d96fabcd5155f95453",
-   "aa8d1ae7d25ddefb29d6ece3428370b3",
-   "06b92eb9572092edfd41f35d2d5acafa",
-   "8ca81b8195d5c11442ca9f070fd35acb",
-   "dbb779001e040f496cb677db2923a587",
-   "a5474b10d831a4246b0a369ae201b21e",
-   "bd59bbc9a39eb58fbee26a06780791bc"
+   "1ba43146d286be7209e8f60501558158"
   ],
-  "drop": [
-   "e482deeecf694ddc5213fc0aef1339f1",
-   "dae794ec4298e8d96fabcd5155f95453",
-   "06b92eb9572092edfd41f35d2d5acafa"
-  ]
+  "drop": []
  },
  "prepara 브루클린 트라이탄 밀폐용기 베이지 17p 세트": {
   "seen": [
@@ -4207,6 +4195,60 @@
    "4b80a838a3a21740896cc2049f3b268a",
    "2399e71195db7f949c86440c4a4f4df8",
    "748e3667380c75d3dbc62d36150dbb70"
+  ],
+  "drop": []
+ },
+ "피지오겔 데일리 모이스쳐 테라피 하이드로 시카 수딩 크림": {
+  "seen": [
+   "9cc04f442860c6a400407e70b7d8ae52",
+   "2b91a454086c6257eb598eacd9ad83b9",
+   "a0276292dae96f07cd26aa740f06eb73",
+   "abfe9984457789955eeeef6b279755ac",
+   "cf98674d65e557131e5158e78ebc4105"
+  ],
+  "drop": []
+ },
+ "크리넥스 빨아쓰는 위생행주 블루": {
+  "seen": [
+   "570d5d30087ee4f11276eab78bfc0576",
+   "10de5b9391018213011a4bbc2dfe72a3",
+   "5f9fadc9c19fb4dab93035fdee5d9ab5",
+   "ab59378ac1904b139f25ba3e099007cc",
+   "67a13a02d526bec9afb72132c3c69fba",
+   "959d5763b3374c2ae82f2ddb9dbd21b4"
+  ],
+  "drop": [
+   "959d5763b3374c2ae82f2ddb9dbd21b4"
+  ]
+ },
+ "지티스 올스텐 FOLD 접이식 프리볼트 여행용 전기포트": {
+  "seen": [
+   "a01d221d4cdc3d43a93d0cac96f3511f",
+   "461ef7a712b3c71e90ad2fc8ac9083e1",
+   "ec3aa2baeb939336b1db43391aad1fd3",
+   "b0bc96d4829810906c9e716128cc50a6",
+   "7c1b020c098beadb0236021efce63633",
+   "598bad54bca2ec4bc7368d8aef5159ef"
+  ],
+  "drop": []
+ },
+ "출시하자마자 1위 퓨어그램 콜라겐 촉촉 탱탱 퍼밍 딥클렌징폼 폼클렌징": {
+  "seen": [
+   "4ebb6da60acf280647e24353deb3a2b0",
+   "96b627771482dc6c7241aa49ca700ea4",
+   "6732d192abc53e90dd14b71adf553de7",
+   "586d2bd5b5af8d5b4c49469e309c191c",
+   "7deaf866e43da5cb77887e067e2c3ea8"
+  ],
+  "drop": []
+ },
+ "보아르 아가 맘마 보틀워머 분유 젖병 중탕 살균기": {
+  "seen": [
+   "2f16b2508eac69a28ae487c116202f24",
+   "f113a90d515d122bdea84429edc21cfd",
+   "1e4bc145f5d0e5a490d6c06b06a8dbec",
+   "f586615bc15d59fef47f9274a4e6615d",
+   "1dd74cb33aef3324b528496c27c641a6"
   ],
   "drop": []
  }
