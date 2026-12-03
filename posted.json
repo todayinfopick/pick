@@ -15704,6 +15704,12 @@
     "persona": "궁금증 독백형",
     "link": "https://link.coupang.com/a/jaXAZEaMh2",
     "account": 2,
-    "no": 121
+    "no": 121,
+    "instagram": {
+      "id": "18127000463318172",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-03T19:03:03"
+    }
   }
 }
