@@ -14856,7 +14856,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-03_jaXEcIc5UO_165517_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796290810/coupang-autopost/i6lbo75bjtum7scm20rl.mp4",
+        "account": 1,
+        "at": "2026-12-03T18:40:12"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261203-1203161736852c-183156.mp4",
+      "script": {
+        "title": "로로벨 와와치약",
+        "lines": [
+          "가까이 말하기 신경 쓰여요?",
+          "로로벨 와와치약이에요.",
+          "식품의약품안전처 허가를 받은 의약외품이에요.",
+          "구취 케어에 도움을 주는 치약이에요.",
+          "근데 진짜는 이거예요.",
+          "5개 구성이라 넉넉해요.",
+          "매일 쓰는 치약이라 여유 있게 쓰기 좋아요.",
+          "구취 케어 치약 찾는 분께 딱이에요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "17999117126841407",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-03T18:44:08"
+    },
+    "persona": "현실 공감형",
+    "account": 1
   },
   "상품:피지오겔데일리모이스쳐테라피하이드로시카수딩크림,70ml,2개": {
     "name": "피지오겔 데일리 모이스쳐 테라피 하이드로 시카 수딩 크림, 70ml, 2개",
