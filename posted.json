@@ -14972,10 +14972,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796311932/coupang-autopost/qhuftkzcvv7jg1eearoi.mp4",
         "account": 1,
         "at": "2026-12-04T00:32:13"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796312823/coupang-autopost/r6frg5y5ghh1lrads52c.mp4",
+        "account": 1,
+        "at": "2026-12-04T00:47:04"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261203-12031621413d64-183233.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261203-12031621413d64i-183426.mp4",
       "script": {
         "title": "피지오겔 데일리 모이스쳐 테라피 하이드로 시카 수딩 크림",
         "lines": [
@@ -14998,7 +15004,13 @@
     },
     "persona": "역작 감탄형",
     "account": 1,
-    "no": 133
+    "no": 133,
+    "instagram": {
+      "id": "18291904684293805",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-04T00:48:24"
+    }
   },
   "상품:크리넥스빨아쓰는위생행주블루,72매,6개": {
     "name": "크리넥스 빨아쓰는 위생행주 블루, 72매, 6개",
