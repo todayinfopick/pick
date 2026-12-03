@@ -15894,5 +15894,17 @@
       },
       "thumb_v": 3
     }
+  },
+  "상품:샤오미h50로봇청소기": {
+    "threads": {
+      "id": "17912405142327197",
+      "kind": "image",
+      "manual": true,
+      "at": "2026-12-04T03:05:52"
+    },
+    "name": "샤오미 H50 로봇청소기",
+    "persona": "비교 선택형",
+    "link": "https://link.coupang.com/a/jaYpLlKWoS",
+    "account": 2
   }
 }
