@@ -15160,10 +15160,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796319111/coupang-autopost/gqo9o40qr0pzfowlwce2.mp4",
         "account": 1,
         "at": "2026-12-04T02:31:52"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796320060/coupang-autopost/ob8ocepe9qk7qrd4m4l9.mp4",
+        "account": 1,
+        "at": "2026-12-04T02:47:41"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261203-1203162906e149-183300.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261203-1203162906e149i-183453.mp4",
       "script": {
         "title": "출시하자마자 1위 퓨어그램 콜라겐 촉촉 탱탱 퍼밍 딥클렌징폼 폼클렌징",
         "lines": [
@@ -15186,7 +15192,13 @@
     },
     "persona": "상황 몰입형",
     "account": 1,
-    "no": 134
+    "no": 134,
+    "instagram": {
+      "id": "18119671427114108",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-04T02:48:13"
+    }
   },
   "상품:부케가르니핸드크림4종케어세트,1세트": {
     "name": "부케가르니 핸드크림 4종 케어세트, 1세트",
