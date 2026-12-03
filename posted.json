@@ -15300,7 +15300,37 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-03_jamPDS8bNk_170844_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796328181/coupang-autopost/lkm96x70hf3jbozzifzy.mp4",
+        "account": 2,
+        "at": "2026-12-04T05:03:02"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261203-12030748539cca-183651.mp4",
+      "script": {
+        "title": "보아르 아가 맘마 보틀워머 분유 젖병 중탕 살균기",
+        "lines": [
+          "새벽 육아 멘탈 지켜주는 꿀템이에요.",
+          "버튼 하나로 분유 타기 딱 좋은 온도로 맞춰줘요.",
+          "모유 해동이랑 이유식 중탕까지 한 번에 해결돼요.",
+          "근데 진짜는 이거예요, 2구 디자인이라 젖병을 두 개나 넣을 수 있어요.",
+          "LED 디스플레이로 남은 온도까지 바로 보여서 정말 편해요.",
+          "밤중 수유 자주 하는 육아맘이라면 꼭 써보세요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18118539551130150",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-04T05:06:56"
+    },
+    "persona": "가격 궁금증형",
+    "account": 2
   },
   "상품:산리오캐릭터즈케이스문구세트,시나모롤,2세트": {
     "name": "산리오캐릭터즈 케이스 문구세트, 시나모롤, 2세트",
