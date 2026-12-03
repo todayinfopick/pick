@@ -15439,7 +15439,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-03_jaU6QAiq6u_171751_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796326328/coupang-autopost/lompxqeaovu1elfrl0oq.mp4",
+        "account": 1,
+        "at": "2026-12-04T04:32:09"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261203-120316515982a0-183326.mp4",
+      "script": {
+        "title": "에스트라 테라크네 365 수딩 액티브 모이스처 라이저",
+        "lines": [
+          "수딩 케어 찾으세요?",
+          "에스트라 테라크네 365 제품이에요.",
+          "수딩 액티브 모이스처 라이저예요.",
+          "튜브형 제품이에요.",
+          "짜서 쓰기 편해 보여요.",
+          "근데 진짜는 이거예요.",
+          "모든 피부용으로 나왔어요.",
+          "수딩 케어 제품 찾는 분께 딱이에요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "17890291803500937",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-04T04:36:07"
+    },
+    "persona": "무심한 추천형",
+    "account": 1
   },
   "상품:엘린베베아기턱받이선물세트신생아백일돌출산": {
     "name": "엘린베베 아기 턱받이 선물 세트 신생아 백일 돌 출산",
