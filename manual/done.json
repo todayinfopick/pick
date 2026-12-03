@@ -1819,5 +1819,11 @@
   "instagram": {
    "id": "18019646474986804"
   }
+ },
+ "20261203-12031620082e31": {
+  "at": "2026-12-03T20:52:43",
+  "threads": {
+   "error": "쓰레드 게시물 준비 실패 (400): {\"error\":{\"message\":\"An unknown error occurred\",\"code\":1,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"The media could not be fetched from this URI: https:\\/\\/res.cloudinary.com\\/jka7y06m\\/image\\/upload\\/v1796298766\\/coupang-autopost\\/kuv"
+  }
  }
 }
