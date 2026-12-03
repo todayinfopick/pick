@@ -15153,7 +15153,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-03_jaYrswHPy0_170643_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796319111/coupang-autopost/gqo9o40qr0pzfowlwce2.mp4",
+        "account": 1,
+        "at": "2026-12-04T02:31:52"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261203-1203162906e149-183300.mp4",
+      "script": {
+        "title": "출시하자마자 1위 퓨어그램 콜라겐 촉촉 탱탱 퍼밍 딥클렌징폼 폼클렌징",
+        "lines": [
+          "세안 후 당김 싫으세요?",
+          "퓨어그램 콜라겐 딥클렌징폼이에요.",
+          "식물성 비건 콜라겐이 들어 있어요.",
+          "쫀쫀하고 부드러운 버블폼이에요.",
+          "저자극으로 순하게 씻기 좋아요.",
+          "근데 진짜는 이거예요.",
+          "구아바 열매 추출물도 담겼어요.",
+          "촉촉한 폼클렌징 찾는 분께 딱이에요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "17992613331088263",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-04T02:35:47"
+    },
+    "persona": "상황 몰입형",
+    "account": 1
   },
   "상품:부케가르니핸드크림4종케어세트,1세트": {
     "name": "부케가르니 핸드크림 4종 케어세트, 1세트",
