@@ -8,7 +8,7 @@
    "platform": "naver",
    "category": "여행·축제",
    "title": "\"군산시 드림스타트 가족 뮤지컬\" 호두까기인형 공연 관람 겨울 문화 나들이 지원 방법",
-   "chars": 1602,
+   "chars": 1607,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
@@ -24,7 +24,10 @@
     "docs": null,
     "level": "높음"
    },
-   "needImages": 2
+   "needImages": 2,
+   "photoVer": "2026-12-05T08:26:50",
+   "reviewed": "2026-12-05T08:26:50",
+   "reviewFixes": 1
   },
   {
    "id": "2026-12-05/naver3-1",
