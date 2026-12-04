@@ -393,7 +393,7 @@
    "platform": "naver",
    "category": "요리·제철",
    "title": "고기 냉동·해동 제대로 하기, 맛과 식감을 살리는 완벽한 기술 4가지",
-   "chars": 1518,
+   "chars": 1585,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
@@ -405,7 +405,10 @@
    ],
    "createdAt": "2026-12-04T05:43:11",
    "needImages": 1,
-   "aiFill": "12-05 05:34"
+   "aiFill": "12-05 05:34",
+   "photoVer": "2026-12-05T08:41:35",
+   "reviewed": "2026-12-05T08:41:35",
+   "reviewFixes": 6
   },
   {
    "id": "2026-12-04/naver2-2",
