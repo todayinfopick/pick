@@ -428,7 +428,7 @@
    "platform": "naver",
    "category": "스포츠",
    "title": "\"요미우리 간다?\" 삼성라이온즈 페덱·디아즈 재계약 난항 3가지 이유와 전망",
-   "chars": 1752,
+   "chars": 1771,
    "writer": "제미나이",
    "urgent": true,
    "until": "2026-12-15",
@@ -445,7 +445,10 @@
     "level": "낮음"
    },
    "needImages": 1,
-   "aiFill": "12-05 05:34"
+   "aiFill": "12-05 05:34",
+   "photoVer": "2026-12-05T08:03:58",
+   "reviewed": "2026-12-05T08:03:58",
+   "reviewFixes": 0
   },
   {
    "id": "2026-12-04/tistory_job-1",
