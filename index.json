@@ -305,16 +305,20 @@
    "platform": "tistory",
    "category": "세금·연말정산",
    "title": "종합소득세신고 대상, 프리랜서와 부업 소득자 기준 완벽 정리",
-   "chars": 1891,
+   "chars": 1879,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
    "files": [
     "content.json",
-    "01-cover.jpg"
+    "01-cover.jpg",
+    "e-gen-need2-mx9mrooo.png"
    ],
    "createdAt": "2026-12-05T05:34:08",
-   "needImages": 2
+   "needImages": 1,
+   "photoVer": "2026-12-05T08:44:28",
+   "reviewed": "2026-12-05T08:44:28",
+   "reviewFixes": 4
   },
   {
    "id": "2026-12-05/tistory-2",

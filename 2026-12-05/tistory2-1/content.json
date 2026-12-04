@@ -22,7 +22,8 @@
   {
    "id": "b002",
    "type": "H2",
-   "text": "종합소득세신고 대상, 직장인 부업과 프리랜서 소득은 어디까지 포함될까"
+   "text": "종합소득세신고 대상, 직장인 부업과 프리랜서 소득은 어디까지 포함될까",
+   "align": "center"
   },
   {
    "id": "b003",
@@ -68,7 +69,8 @@
   {
    "id": "b007",
    "type": "H2",
-   "text": "복잡한 종합소득세세율 구조와 실질적인 소득세계산법 파헤치기"
+   "text": "복잡한 종합소득세세율 구조와 실질적인 소득세계산법 파헤치기",
+   "align": "center"
   },
   {
    "id": "b008",
@@ -93,7 +95,8 @@
   {
    "id": "b012",
    "type": "H2",
-   "text": "세금 폭탄을 부르는 흔한 실수와 슬기롭게 대처하는 순서"
+   "text": "세금 폭탄을 부르는 흔한 실수와 슬기롭게 대처하는 순서",
+   "align": "center"
   },
   {
    "id": "b013",
@@ -133,6 +136,13 @@
    "file": "01-cover.jpg",
    "alt": "종합소득세신고 대상, 프리랜서와 부업 소득자 기준 완벽 정리",
    "role": "COVER"
+  },
+  {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx9mrooo.png",
+   "anchorBlockId": "b008",
+   "position": "after_block",
+   "provenance": "AI"
   }
  ],
  "imageNeeds": [
@@ -147,19 +157,6 @@
    "v": 2,
    "subject": "노트북 화면에 띄워진 소득 내역과 서류",
    "en": "A white document folder is open on a bright office desk next to a silver laptop displaying a tax service webpage. Warm afternoon sunlight from May streams through a window, illuminating the desk surface. A clear glass water cup and a single black ballpoint pen sit neatly side by side. The photo is taken from a top-down angled perspective overlooking the desk."
-  },
-  {
-   "id": "need2",
-   "anchorBlockId": "b008",
-   "position": "after_block",
-   "heading": "복잡한 종합소득세세율 구조와 실질적인 소득세계산법 파헤치기",
-   "near": "내야 할 세금이 얼마인지 감을 잡으려면 종합소득세세율 체계와 기본적인 소득세계산법 흐름을 가늠해 볼 필요가 있습니다. 종합소득세는 소득이 많을수록 높은 세율이 적용되는 누진세 구조를 띠고 있어서, 연간 벌어들인 총수",
-   "alt": "세금 계산 서류와 계산기",
-   "ko": "연필로 정교하게 그려진 세밀한 스케치로, 줄 노트 위에 '총수입금액 - 필요경비 = 종합소득금액'이라는 수식이 적혀 있다. 노트 옆에는 깎아 놓은 연필 한 자루가 가로로 놓여 있고, 그 주변에 지우개 가루가 몇 개 흩어져 있다. 종이의 질감과 연필 선의 명암이 또렷하게 살아 있는 흑백 연필 드로잉이다. 위에서 수직으로 내려다본 구도로 종이와 필기구만이 화면 중앙에 꽉 차게 담겼다.",
-   "v": 2,
-   "subject": "세금 계산 공식이 적힌 노트와 연필",
-   "style": "스케치",
-   "en": "A detailed pencil sketch showing a lined notebook with a handwritten tax calculation formula reading total income minus expenses equals comprehensive income. A sharpened wooden pencil lies horizontally beside the notebook, with a few eraser crumbs scattered nearby. The textured paper and contrasting pencil strokes are clearly visible in this monochrome drawing. The composition is a direct top-down view centered on the paper and writing tools."
   }
  ]
 }
