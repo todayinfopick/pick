@@ -5,13 +5,13 @@
  "category": "온라인 부업",
  "title": "크몽 전자책 등록 반려 피하는 법: 최소 분량 20페이지와 목차 작성 기준",
  "tags": [
-  "크몽 전자책 등록",
-  "크몽 승인 거절",
-  "전자책 분량",
-  "PDF 전자책 작성법",
-  "온라인 부업",
-  "크몽 부업",
-  "전자책 목차"
+  "크몽전자책등록",
+  "크몽승인거절",
+  "전자책분량",
+  "PDF전자책작성법",
+  "온라인부업",
+  "크몽부업",
+  "전자책목차"
  ],
  "blocks": [
   {
@@ -27,7 +27,8 @@
   {
    "id": "n003",
    "type": "H2",
-   "text": "'20페이지면 되겠지' 하다가 반려 폭탄 맞는 이유"
+   "text": "'20페이지면 되겠지' 하다가 반려 폭탄 맞는 이유",
+   "align": "center"
   },
   {
    "id": "n004",
@@ -42,7 +43,8 @@
   {
    "id": "n006",
    "type": "H2",
-   "text": "목차만 보고도 전문성을 알아채는 핵심 포함 항목"
+   "text": "목차만 보고도 전문성을 알아채는 핵심 포함 항목",
+   "align": "center"
   },
   {
    "id": "n007",
@@ -57,7 +59,8 @@
   {
    "id": "n009",
    "type": "H2",
-   "text": "초보자가 가장 많이 틀리는 치명적인 서식 실수들"
+   "text": "초보자가 가장 많이 틀리는 치명적인 서식 실수들",
+   "align": "center"
   },
   {
    "id": "n010",
@@ -94,6 +97,13 @@
    "role": "COVER"
   },
   {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx9mfk2u.png",
+   "anchorBlockId": "n007",
+   "position": "after_block",
+   "provenance": "AI"
+  },
+  {
    "id": "img2",
    "file": "02-card.png",
    "alt": "전자책 등록 필수 항목",
@@ -113,19 +123,6 @@
    "v": 2,
    "subject": "세로 A4 규격의 워터마크 없는 흰색 문서 양식",
    "en": "A vertical A4-sized white document layout sits on a desk, with black body text in 12pt font size and 1.5 line spacing occupying the center of the frame. Natural afternoon sunlight at 2 PM enters through a window in a bright Korean indoor study, illuminating the paper surface. Next to the document, a pair of silver metal-rimmed glasses and a single blue ballpoint pen are placed side by side. The overall atmosphere is clean and organized, capturing the moment of reviewing document formatting."
-  },
-  {
-   "id": "need2",
-   "anchorBlockId": "n007",
-   "position": "after_block",
-   "heading": "목차만 보고도 전문성을 알아채는 핵심 포함 항목",
-   "near": "목차를 대충 적당히 짜깁기해서 올리면 독자의 신뢰를 얻지 못할 뿐만 아니라 승인 심사에서도 불이익을 받기 쉽습니다. 머리부터 발끝까지 무엇을 다루는지 한눈에 들어오는 구체적인 목차가 들어가야 하죠. 서론에서 문제의식",
-   "alt": "체크리스트와 목차 구성 검토",
-   "ko": "상세한 목차와 저작권 보호 문구가 적힌 문서의 세밀한 연필 스케치이며, 종이 위에 정교하게 그려진 장별 소제목과 하단의 저작권 안내 문구가 화면 중앙을 채우고 있습니다. 연필 선의 질감이 살아 있는 흑백 드로잉으로, 한국의 아늑한 작업실 책상 위에서 오전 10시의 부드러운 측면광을 받고 있습니다. 스케치 옆에는 나무 손잡이가 달린 연필 한 자루와 지우개 하나가 놓여 있습니다. 차분하고 전문적인 분위기 속에서 원고의 구조를 검토하는 수작업 스케치입니다.",
-   "v": 2,
-   "subject": "상세한 목차와 저작권 문구가 적힌 문서의 세밀한 연필 스케치",
-   "style": "스케치",
-   "en": "A detailed pencil sketch of a document featuring a detailed table of contents and copyright protection notices, with finely drawn chapter subtitles and bottom copyright text filling the center of the frame. This is a black-and-white drawing with visible pencil line textures, lit by soft side light at 10 AM on a cozy studio desk in Korea. Next to the sketch, a pencil with a wooden handle and a single eraser are placed. It is a hand-drawn sketch reviewing the manuscript's structure in a calm and professional atmosphere."
   }
  ]
 }

@@ -92,14 +92,15 @@
    "platform": "naver",
    "category": "온라인 부업",
    "title": "크몽 전자책 등록 반려 피하는 법: 최소 분량 20페이지와 목차 작성 기준",
-   "chars": 1530,
+   "chars": 1478,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
    "files": [
     "content.json",
     "01-cover.jpg",
-    "02-card.png"
+    "02-card.png",
+    "e-gen-need2-mx9mfk2u.png"
    ],
    "createdAt": "2026-12-05T05:34:08",
    "keyword": {
@@ -108,7 +109,10 @@
     "docs": null,
     "level": "보통"
    },
-   "needImages": 2
+   "needImages": 1,
+   "photoVer": "2026-12-05T08:35:02",
+   "reviewed": "2026-12-05T08:35:02",
+   "reviewFixes": 3
   },
   {
    "id": "2026-12-05/naver1-1",
