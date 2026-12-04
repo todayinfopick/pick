@@ -22,7 +22,8 @@
   {
    "id": "b002",
    "type": "H2",
-   "text": "챗GPT 대화 기록 삭제 및 개별 내역 지우는 실전 순서"
+   "text": "챗GPT 대화 기록 삭제 및 개별 내역 지우는 실전 순서",
+   "align": "center"
   },
   {
    "id": "b003",
@@ -57,7 +58,8 @@
   {
    "id": "b009",
    "type": "H2",
-   "text": "모델 학습에 내 정보가 쓰이지 않도록 데이터 제어 옵션 끄기"
+   "text": "모델 학습에 내 정보가 쓰이지 않도록 데이터 제어 옵션 끄기",
+   "align": "center"
   },
   {
    "id": "b010",
@@ -101,7 +103,8 @@
   {
    "id": "b014",
    "type": "H2",
-   "text": "기록을 남기고 싶지 않을 때 유용한 임시 채팅 활용하기"
+   "text": "기록을 남기고 싶지 않을 때 유용한 임시 채팅 활용하기",
+   "align": "center"
   },
   {
    "id": "b015",
@@ -128,6 +131,13 @@
    "role": "COVER"
   },
   {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx9mtqfh.png",
+   "anchorBlockId": "b010",
+   "position": "after_block",
+   "provenance": "AI"
+  },
+  {
    "id": "img2",
    "file": "02-card.png",
    "alt": "보안 설정 관리 화면",
@@ -147,18 +157,6 @@
    "v": 2,
    "subject": "챗GPT 대화 기록 삭제 중인 스마트폰 화면",
    "en": "In a bright modern living room near a window in Korea, a Korean user's hand holding a sleek black-cased smartphone is long-pressing a chat list item on the screen. The smartphone's vertical screen clearly displays a three-dot menu next to a chat title and a delete popup option. Nearby, a neatly organized wooden desk with soft natural light and a single ceramic mug are visible. The scene is shot from a slightly high angle directly facing the smartphone, with the device and hand filling the center of the frame."
-  },
-  {
-   "id": "need2",
-   "anchorBlockId": "b010",
-   "position": "after_block",
-   "heading": "모델 학습에 내 정보가 쓰이지 않도록 데이터 제어 옵션 끄기",
-   "near": "기본 설정 상태에서는 사용자가 입력한 프롬프트가 서비스 개선을 위한 AI 학습 데이터로 쓰이도록 허용되어 있습니다. 업무상 비밀이나 개인적인 일상을 자주 묻는 분들이라면 이 옵션을 반드시 꺼두는 것이 현명합니다. 다",
-   "alt": "데이터 제어 및 모델 학습 차단 설정 화면",
-   "ko": "정돈된 한국의 아늑한 서재 책상 위에서, 은색 메탈 재질의 14인치 노트북 컴퓨터 화면이 환하게 켜져 있습니다. 노트북 화면에는 챗GPT 설정 메뉴의 '데이터 제어' 항목과 꺼져 있는 모델 학습 허용 토글 스위치가 정중앙에 선명하게 나타납니다. 책상 위에는 다이어리 한 권과 검은색 볼펜 한 자루가 나란히 놓여 있으며, 오후의 따뜻한 실내 조명이 책상 위를 부드럽게 비추고 있습니다. 카메라는 노트북 화면과 키보드가 정면으로 보이도록 45도 각도에서 선명하게 접사 촬영하였습니다.",
-   "v": 2,
-   "subject": "챗GPT 데이터 제어 설정 화면이 띄워진 노트북 컴퓨터",
-   "en": "On a tidy desk in a cozy study room in Korea, a silver metallic 14-inch laptop computer screen is brightly illuminated. The laptop screen centrally displays the 'Data Controls' section of the settings menu with the model training toggle switch turned off clearly. A single planner diary and a black ballpoint pen lie neatly side by side on the desk, while warm indoor afternoon lighting softly illuminates the workspace. The camera captures a clear close-up shot from a 45-degree angle facing the laptop screen and keyboard directly."
   }
  ]
 }

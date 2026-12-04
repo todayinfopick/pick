@@ -328,14 +328,15 @@
    "platform": "tistory",
    "category": "AI 도구",
    "title": "챗GPT 대화 기록 삭제 및 프라이버시 설정 관리법 완벽 가이드",
-   "chars": 1898,
+   "chars": 1897,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
    "files": [
     "content.json",
     "01-cover.jpg",
-    "02-card.png"
+    "02-card.png",
+    "e-gen-need2-mx9mtqfh.png"
    ],
    "createdAt": "2026-12-05T05:34:08",
    "keyword": {
@@ -344,7 +345,10 @@
     "docs": null,
     "level": "낮음"
    },
-   "needImages": 2
+   "needImages": 1,
+   "photoVer": "2026-12-05T08:46:03",
+   "reviewed": "2026-12-05T08:46:03",
+   "reviewFixes": 4
   },
   {
    "id": "2026-12-05/tistory-1",
