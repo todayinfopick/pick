@@ -370,13 +370,14 @@
    "platform": "naver",
    "category": "여행·축제",
    "title": "금오산 하늘다리 형곡전망대 등산 코스 소요 시간 완벽 정리",
-   "chars": 1713,
+   "chars": 1710,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
    "files": [
     "content.json",
-    "01-cover.jpg"
+    "01-cover.jpg",
+    "e-gen-need2-mx9mr5mm.png"
    ],
    "createdAt": "2026-12-04T05:43:11",
    "keyword": {
@@ -385,8 +386,11 @@
     "docs": null,
     "level": "보통"
    },
-   "needImages": 2,
-   "aiFill": "12-05 05:34"
+   "needImages": 1,
+   "aiFill": "12-05 05:34",
+   "photoVer": "2026-12-05T08:44:03",
+   "reviewed": "2026-12-05T08:44:03",
+   "reviewFixes": 0
   },
   {
    "id": "2026-12-04/naver3-1",
