@@ -37,7 +37,8 @@
   {
    "id": "b005",
    "type": "H2",
-   "text": "처음 교재를 펴자마자 기출문제부터 보지 않아야 하는 이유"
+   "text": "처음 교재를 펴자마자 기출문제부터 보지 않아야 하는 이유",
+   "align": "center"
   },
   {
    "id": "b006",
@@ -110,7 +111,8 @@
   {
    "id": "b014",
    "type": "H2",
-   "text": "과년도 문제 풀이에 가속도를 붙이는 3단계 순환 회독법"
+   "text": "과년도 문제 풀이에 가속도를 붙이는 3단계 순환 회독법",
+   "align": "center"
   },
   {
    "id": "b015",
@@ -153,7 +155,8 @@
   {
    "id": "b022",
    "type": "H2",
-   "text": "합격점 코앞에서 발목 잡히는 자주 하는 실수와 탈출 전략"
+   "text": "합격점 코앞에서 발목 잡히는 자주 하는 실수와 탈출 전략",
+   "align": "center"
   },
   {
    "id": "b023",
@@ -214,6 +217,13 @@
    "role": "COVER"
   },
   {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx9mkg42.png",
+   "anchorBlockId": "b014",
+   "position": "after_block",
+   "provenance": "AI"
+  },
+  {
    "id": "img2",
    "file": "02-card.png",
    "alt": "책상 위 수험서와 형광펜",
@@ -234,18 +244,6 @@
    "subject": "펼쳐진 수험서의 목차 페이지와 연필",
    "style": "스케치",
    "en": "A detailed pencil sketch of a textbook table of contents page drawn with a black pencil on white paper. The left page of the book lists chapter titles, and the right-hand margin features underlines and star marks drawn in pencil. A sharpened wooden pencil is placed diagonally across the center of the frame. Under soft desk lighting, the texture of the paper is clearly visible in a realistic pencil drawing style. 3:2 horizontal ratio, all letters and numbers inside the image are replaced with meaningless lines and symbols."
-  },
-  {
-   "id": "need2",
-   "anchorBlockId": "b014",
-   "position": "after_block",
-   "heading": "과년도 문제 풀이에 가속도를 붙이는 3단계 순환 회독법",
-   "near": "과년도 문제 풀이에 가속도를 붙이는 3단계 순환 회독법",
-   "alt": "형광펜으로 기출문제를 분석하며 오답 노트를 정리하는 수험생의 손길",
-   "ko": "한국의 밝은 독서실 책상 위에서 촬영한 펼쳐진 기출문제집의 근접 사진입니다. 문제집 페이지에는 흑백 인쇄된 객관식 문제들과 함께, 빨간색 볼펜으로 정답 선지에 동그라미가 쳐져 있고 여백에 짧은 메모가 적혀 있습니다. 문제집 옆에는 반쯤 쓴 빨간색 볼펜 한 자루가 놓여 있습니다. 오후의 은은한 자연광이 책상 위를 비추며 종이의 질감을 살려줍니다. 3:2 가로 비율, 사진 속의 모든 글자와 숫자는 알아볼 수 없는 추상적인 기호로 처리되어 있습니다.",
-   "v": 2,
-   "subject": "빨간색 볼펜으로 선지가 표시된 기출문제집 페이지",
-   "en": "A close-up photograph of an open past-exam question book on a bright study room desk in South Korea. The textbook pages show black-and-white printed multiple-choice questions, with correct answer options circled in red ballpoint pen and brief notes written in the margins. A half-used red pen lies beside the workbook. Soft afternoon natural light illuminates the desk, highlighting the texture of the paper. 3:2 horizontal ratio, all letters and numbers in the photo are rendered as unrecognizable abstract symbols."
   }
  ]
 }

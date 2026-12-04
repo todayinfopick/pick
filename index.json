@@ -486,18 +486,22 @@
    "platform": "tistory",
    "category": "국가자격증",
    "title": "필기 공부법 기출문제만 파고들면 떨어지는 이유와 3단계 합격 전략",
-   "chars": 1551,
+   "chars": 1547,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
    "files": [
     "content.json",
     "01-cover.jpg",
-    "02-card.png"
+    "02-card.png",
+    "e-gen-need2-mx9mkg42.png"
    ],
    "createdAt": "2026-12-04T05:43:11",
-   "needImages": 2,
-   "aiFill": "12-05 05:34"
+   "needImages": 1,
+   "aiFill": "12-05 05:34",
+   "photoVer": "2026-12-05T08:38:50",
+   "reviewed": "2026-12-05T08:38:50",
+   "reviewFixes": 0
   },
   {
    "id": "2026-12-04/tistory_car-1",
