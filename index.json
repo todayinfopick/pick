@@ -358,17 +358,21 @@
    "platform": "tistory",
    "category": "생산성 • 자동화",
    "title": "한글 워드 쪽 번호와 머리말 꼬리말 넣는 법 및 실수 해결 3가지",
-   "chars": 1563,
+   "chars": 1560,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
    "files": [
     "content.json",
     "01-cover.jpg",
-    "02-card.png"
+    "02-card.png",
+    "e-gen-need2-mx9muaw7.png"
    ],
    "createdAt": "2026-12-05T05:34:08",
-   "needImages": 2
+   "needImages": 1,
+   "photoVer": "2026-12-05T08:46:30",
+   "reviewed": "2026-12-05T08:46:30",
+   "reviewFixes": 7
   },
   {
    "id": "2026-12-04/naver3-2",

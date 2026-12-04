@@ -22,7 +22,8 @@
   {
    "id": "b002",
    "type": "H2",
-   "text": "첫 페이지 표지에는 번호가 안 나오게 숨기는 구체적인 순서"
+   "text": "첫 페이지 표지에는 번호가 안 나오게 숨기는 구체적인 순서",
+   "align": "center"
   },
   {
    "id": "b003",
@@ -47,7 +48,8 @@
   {
    "id": "b007",
    "type": "H2",
-   "text": "문서 전체에 통일감을 주는 머리말과 꼬리말 편집 요령"
+   "text": "문서 전체에 통일감을 주는 머리말과 꼬리말 편집 요령",
+   "align": "center"
   },
   {
    "id": "b008",
@@ -98,7 +100,8 @@
   {
    "id": "b013",
    "type": "H2",
-   "text": "대칭과 연결을 끊어먹는 초보자들이 자주 하는 실수 세 가지"
+   "text": "대칭과 연결을 끊어먹는 초보자들이 자주 하는 실수 세 가지",
+   "align": "center"
   },
   {
    "id": "b014",
@@ -137,6 +140,13 @@
    "role": "COVER"
   },
   {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx9muaw7.png",
+   "anchorBlockId": "b010",
+   "position": "after_block",
+   "provenance": "AI"
+  },
+  {
    "id": "img2",
    "file": "02-card.png",
    "alt": "문서 검토 화면",
@@ -156,18 +166,6 @@
    "v": 2,
    "subject": "한글 워드 쪽 번호 설정 메뉴 창",
    "en": "On a bright office desk with a running word processor, a computer monitor displays a page numbering dialog box where a mouse cursor is clicking the 'hide on first page' checkbox. Next to the monitor sits a white lined notebook and a single silver ballpoint pen. Soft noon daylight streams through a window, illuminating the desk in a clean and calm atmosphere. The camera is positioned at a 50cm distance directly in front of the monitor, angled slightly downward."
-  },
-  {
-   "id": "need2",
-   "anchorBlockId": "b010",
-   "position": "after_block",
-   "heading": "문서 전체에 통일감을 주는 머리말과 꼬리말 편집 요령",
-   "near": "머리말에 들어가는 문서 제목은 본문 글자 크기보다 1~2포인트 작게 설정해야 가독성이 높아진다.",
-   "alt": "문서 상단 머리말을 편집하는 화면",
-   "ko": "정돈된 한국의 서재 책상 위에서, 스프링이 달린 두툼한 보고서 출력물의 상단 머리말 영역을 검은색 만년필을 쥔 손이 가리키고 있는 모습. 보고서 페이지 상단에는 작은 글씨로 된 머리말 제목이 깔끔하게 인쇄되어 있고, 옆에는 따뜻한 아메리카노가 담긴 흰색 머그잔 하나가 놓여 있음. 오후의 따스한 햇살이 책상 위를 비추어 차분하고 전문적인 분위기를 자아냄. 카메라 위치는 보고서 페이지 바로 위 40cm 거리에서 비스듬하게 내려다보는 각도임.",
-   "v": 2,
-   "subject": "머리말이 편집된 보고서 문서",
-   "en": "On a tidy study desk in Korea, a hand holding a black fountain pen points to the top header area of a thick printed report. A clean header title in small font is printed at the top of the report page, alongside a white mug filled with warm Americano. Warm afternoon sunlight shines across the desk, creating a calm and professional atmosphere. The camera angle is positioned 40cm directly above the report page, looking down at a slight angle."
   }
  ]
 }
