@@ -22,7 +22,8 @@
   {
    "id": "b002",
    "type": "H2",
-   "text": "조건부 서식 고급 활용의 핵심, 수식으로 서식 지정하는 방법의 모든 것"
+   "text": "조건부 서식 고급 활용의 핵심, 수식으로 서식 지정하는 방법의 모든 것",
+   "align": "center"
   },
   {
    "id": "b003",
@@ -76,7 +77,8 @@
   {
    "id": "b008",
    "type": "H2",
-   "text": "초보자들이 가장 많이 헷갈리고 실수하는 포인트 짚어보기"
+   "text": "초보자들이 가장 많이 헷갈리고 실수하는 포인트 짚어보기",
+   "align": "center"
   },
   {
    "id": "b009",
@@ -96,7 +98,8 @@
   {
    "id": "b012",
    "type": "H2",
-   "text": "함수와 결합해 실전 문제 정복하기, 출제 유형 파악하기"
+   "text": "함수와 결합해 실전 문제 정복하기, 출제 유형 파악하기",
+   "align": "center"
   },
   {
    "id": "b013",
@@ -132,6 +135,13 @@
    "role": "COVER"
   },
   {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx9mk3vy.png",
+   "anchorBlockId": "b009",
+   "position": "after_block",
+   "provenance": "AI"
+  },
+  {
    "id": "img2",
    "file": "02-card.png",
    "alt": "엑셀 시트 화면",
@@ -153,18 +163,6 @@
    "style": "화면",
    "en": "One photorealistic scene, 3:2 landscape, set in Korea, no text, no letters, no logos, not a collage, illustrating: 조건부 서식 고급 활용의 핵심, 수식으로 서식 지정하는 방법의 모든 것",
    "warn": "프로그램으로 돌려 보니 글과 다름: E2: 글에는 True, 프로그램 계산은 TRUE; E3: 글에는 False, 프로그램 계산은 FALSE; E4: 글에는 True, 프로그램 계산은 TRUE; E5: 글에는 False, 프로그램 계산은 FALSE; E6: 글에는 True, 프로그램 계산은 TRUE"
-  },
-  {
-   "id": "need2",
-   "anchorBlockId": "b009",
-   "position": "after_block",
-   "heading": "초보자들이 가장 많이 헷갈리고 실수하는 포인트 짚어보기",
-   "near": "수식을 다루다 보면 분명히 식을 똑같이 적었는데도 원하는 곳에 색이 안 들어오거나 전체가 다 물들어버리는 난감한 상황을 마주하게 됩니다. 이때 의심해 봐야 할 첫 번째 원인은 역시나 $ 기호의 위치입니다. 행 전체에",
-   "alt": "엑셀 데이터 시트와 수식 입력 화면",
-   "ko": "한국의 한 깔끔한 서재 책상 위에 놓인 은색 노트북 컴퓨터의 키보드와 화면 근접 촬영. 화면에는 데이터가 빽빽하게 적힌 엑셀 스프레드시트 표가 보이며, 특정 행 전체에 연한 초록색 배경색이 칠해져 있음. 노트북 키보드 옆에는 검은색 무선 마우스가 놓여 있고, 화면을 향해 뻗은 한국인 사용자의 손가락이 터치패드 위에 가볍게 올려져 있음. 창밖에서 은은한 오후 햇살이 들어와 책상 위를 따뜻하게 비추고 있으며, 전체적으로 차분하고 집중하기 좋은 분위기임.",
-   "v": 2,
-   "subject": "책상 위에 놓인 노트북 키보드와 엑셀 스프레드시트 화면",
-   "en": "A close-up photograph of a silver laptop keyboard and spreadsheet screen placed on a clean study desk in Korea. The screen displays an Excel spreadsheet filled with dense data, where specific rows are highlighted with a light green background color. A black wireless mouse sits beside the laptop keyboard, and a Korean user's finger rests lightly on the touchpad facing the screen. Soft afternoon sunlight streams in through the window, warmly illuminating the desk, creating a calm and focused atmosphere overall."
   }
  ]
 }

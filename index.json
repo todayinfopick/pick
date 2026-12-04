@@ -146,17 +146,21 @@
    "platform": "tistory",
    "category": "IT·디지털 자격증",
    "title": "엑셀 조건부 서식 고급 수식 지정법! 원하는 행만 색칠하는 방법",
-   "chars": 1596,
+   "chars": 1593,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
    "files": [
     "content.json",
     "01-cover.jpg",
-    "02-card.png"
+    "02-card.png",
+    "e-gen-need2-mx9mk3vy.png"
    ],
    "createdAt": "2026-12-05T05:34:08",
-   "needImages": 2
+   "needImages": 1,
+   "photoVer": "2026-12-05T08:38:34",
+   "reviewed": "2026-12-05T08:38:34",
+   "reviewFixes": 0
   },
   {
    "id": "2026-12-05/tistory_car-1",
