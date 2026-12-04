@@ -499,7 +499,7 @@
    "platform": "tistory",
    "category": "신차·출시",
    "title": "\"기름값 아끼려다 호구 잡힌다?\" 연료 고르기 기준 총정리 4가지",
-   "chars": 1625,
+   "chars": 1651,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
@@ -511,7 +511,10 @@
    ],
    "createdAt": "2026-12-04T05:43:11",
    "needImages": 1,
-   "aiFill": "12-05 05:34"
+   "aiFill": "12-05 05:34",
+   "photoVer": "2026-12-05T08:36:42",
+   "reviewed": "2026-12-05T08:36:42",
+   "reviewFixes": 0
   },
   {
    "id": "2026-12-04/tistory_shop-2",
