@@ -170,7 +170,7 @@
    "platform": "tistory",
    "category": "유지·정비",
    "title": "\"내 차 냉각수 부족하면 물 넣어도 될까?\" 5분 만에 끝내는 부동액 점검 및 보충 방법",
-   "chars": 1709,
+   "chars": 1755,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
@@ -181,7 +181,10 @@
     "03-card.png"
    ],
    "createdAt": "2026-12-05T05:34:08",
-   "needImages": 1
+   "needImages": 1,
+   "photoVer": "2026-12-05T08:39:26",
+   "reviewed": "2026-12-05T08:39:26",
+   "reviewFixes": 3
   },
   {
    "id": "2026-12-05/tistory_shop-2",
