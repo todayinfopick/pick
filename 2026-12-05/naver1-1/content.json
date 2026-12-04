@@ -5,13 +5,13 @@
  "category": "온라인 부업",
  "title": "\"내 글은 왜 안 읽힐까?\".. 읽히는 글 구조로 블로그 부수입 잡는 3단계 방법",
  "tags": [
-  "읽히는 글 구조",
-  "블로그 부수입",
-  "글쓰기 팁",
-  "블로그 수익화",
-  "온라인 부업",
-  "글 구조 짜기",
-  "블로그 노하우"
+  "읽히는글구조",
+  "블로그부수입",
+  "글쓰기팁",
+  "블로그수익화",
+  "온라인부업",
+  "글구조짜기",
+  "블로그노하우"
  ],
  "blocks": [
   {
@@ -32,7 +32,8 @@
   {
    "id": "n004",
    "type": "H2",
-   "text": "\"어디서부터 읽어야 하지?\".. 첫 문단과 소제목으로 시선 붙잡는 법"
+   "text": "\"어디서부터 읽어야 하지?\".. 첫 문단과 소제목으로 시선 붙잡는 법",
+   "align": "center"
   },
   {
    "id": "n005",
@@ -88,7 +89,8 @@
   {
    "id": "n011",
    "type": "H2",
-   "text": "표와 문단 나누기로 가독성을 극대화하는 구체적인 순서"
+   "text": "표와 문단 나누기로 가독성을 극대화하는 구체적인 순서",
+   "align": "center"
   },
   {
    "id": "n012",
@@ -113,7 +115,8 @@
   {
    "id": "n016",
    "type": "H2",
-   "text": "\"이대로만 쓰면 되는지 궁금하시죠?\".. 자주 하는 실수와 해결책"
+   "text": "\"이대로만 쓰면 되는지 궁금하시죠?\".. 자주 하는 실수와 해결책",
+   "align": "center"
   },
   {
    "id": "n017",
@@ -165,6 +168,13 @@
    "role": "COVER"
   },
   {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx9mhxdp.png",
+   "anchorBlockId": "n013",
+   "position": "after_block",
+   "provenance": "AI"
+  },
+  {
    "id": "img2",
    "file": "02-card.png",
    "alt": "모니터 화면에 정리된 블로그 글 레이아웃",
@@ -184,18 +194,6 @@
    "v": 2,
    "subject": "스마트폰 화면을 내려다보는 한국인 초보 블로거의 손",
    "en": "A close-up of a Korean beginner blogger's hand holding a black smartphone on a bright indoor desk. The smartphone screen displays the first paragraph of a blog post with a clear, direct conclusion in the top line. A single white ceramic mug and a pair of silver-rimmed glasses are neatly placed nearby on the wooden desk. Soft afternoon natural light streams through a window, casting a warm glow over the scene. The camera is positioned 40 centimeters above the smartphone, looking straight down at the screen."
-  },
-  {
-   "id": "need2",
-   "anchorBlockId": "n013",
-   "position": "after_block",
-   "heading": "표와 문단 나누기로 가독성을 극대화하는 구체적인 순서",
-   "near": "먼저 문단은 한 줄이나 두 줄마다 엔터키를 쳐서 호흡을 짧게 가져가야 합니다. 스마트폰 화면 기준으로 세 줄 이상 넘어가는 텍스트 덩어리는 독자의 눈을 피로하게 만들거든요.",
-   "alt": "스마트폰 화면을 보며 스크롤을 내리는 손의 모습",
-   "ko": "우드톤의 깔끔한 식탁 위에 펼쳐진 회색 태블릿 PC 화면에 블로그 포스팅 내용이 떠 있다. 화면에는 한두 줄마다 엔터가 쳐진 짧은 문단들과 데이터를 정리한 깔끔한 흰색 표 하나가 나란히 배치되어 있다. 태블릿 화면 옆에는 검은색 무선 키보드 하나가 놓여 있다. 실내조명과 은은한 스탠드 불빛이 태블릿 화면을 선명하게 비추고 있다. 카메라 위치는 태블릿 정면에서 50cm 거리의 눈높이 정면 샷이다.",
-   "v": 2,
-   "subject": "간격이 짧은 짧은 문단과 깔끔한 표가 보이는 태블릿 PC 화면",
-   "en": "A grey tablet PC placed on a clean wooden dining table displaying a blog post on its screen. The screen shows short paragraphs separated by frequent line breaks and a clean white comparison table arranged neatly. A black wireless keyboard is placed beside the tablet. Indoor lighting and a subtle desk lamp softly illuminate the tablet screen. The camera is positioned at eye level, 50 centimeters away directly in front of the tablet."
   }
  ]
 }

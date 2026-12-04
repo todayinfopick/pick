@@ -122,17 +122,21 @@
    "platform": "naver",
    "category": "온라인 부업",
    "title": "\"내 글은 왜 안 읽힐까?\".. 읽히는 글 구조로 블로그 부수입 잡는 3단계 방법",
-   "chars": 1556,
+   "chars": 1547,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
    "files": [
     "content.json",
     "01-cover.jpg",
-    "02-card.png"
+    "02-card.png",
+    "e-gen-need2-mx9mhxdp.png"
    ],
    "createdAt": "2026-12-05T05:34:08",
-   "needImages": 2
+   "needImages": 1,
+   "photoVer": "2026-12-05T08:36:53",
+   "reviewed": "2026-12-05T08:36:53",
+   "reviewFixes": 0
   },
   {
    "id": "2026-12-05/tistory_job-1",
