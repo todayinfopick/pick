@@ -631,7 +631,7 @@
    "platform": "tistory",
    "category": "생산성 • 자동화",
    "title": "엑셀 SUM AVERAGE MAX MIN 함수 합계 평균 구하기",
-   "chars": 1686,
+   "chars": 1683,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
@@ -642,7 +642,10 @@
     "02-card.png"
    ],
    "createdAt": "2026-12-04T05:43:11",
-   "needImages": 1
+   "needImages": 1,
+   "photoVer": "2026-12-05T08:15:23",
+   "reviewed": "2026-12-05T08:15:23",
+   "reviewFixes": 0
   },
   {
    "id": "2026-12-03/tistory_job-2",

@@ -22,7 +22,8 @@
   {
    "id": "b002",
    "type": "H2",
-   "text": "엑셀 SUM AVERAGE MAX MIN 함수 기본 구조와 첫 계산 시작하기"
+   "text": "엑셀 SUM AVERAGE MAX MIN 함수 기본 구조와 첫 계산 시작하기",
+   "align": "center"
   },
   {
    "id": "b003",
@@ -73,7 +74,8 @@
   {
    "id": "b006",
    "type": "H2",
-   "text": "엑셀 SUM AVERAGE MAX MIN 함수로 최댓값과 최솟값까지 한 번에 찾는 요령"
+   "text": "엑셀 SUM AVERAGE MAX MIN 함수로 최댓값과 최솟값까지 한 번에 찾는 요령",
+   "align": "center"
   },
   {
    "id": "b007",
@@ -93,7 +95,8 @@
   {
    "id": "b009",
    "type": "H2",
-   "text": "엑셀 SUM AVERAGE MAX MIN 함수를 쓰다가 흔히 저지르는 실수 피하기"
+   "text": "엑셀 SUM AVERAGE MAX MIN 함수를 쓰다가 흔히 저지르는 실수 피하기",
+   "align": "center"
   },
   {
    "id": "b010",
