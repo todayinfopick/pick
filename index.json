@@ -55,13 +55,14 @@
    "platform": "naver",
    "category": "혜택·지원",
    "title": "노인일자리 신청 조건 130만 개 역대 최대 규모 대상자 및 기초연금 일정",
-   "chars": 1973,
+   "chars": 1961,
    "writer": "제미나이",
    "urgent": true,
    "until": "2026-12-31",
    "files": [
     "content.json",
-    "01-cover.jpg"
+    "01-cover.jpg",
+    "e-gen-need2-mx9lh4gp.png"
    ],
    "createdAt": "2026-12-05T05:34:08",
    "keyword": {
@@ -70,7 +71,10 @@
     "docs": null,
     "level": "보통"
    },
-   "needImages": 2
+   "needImages": 1,
+   "photoVer": "2026-12-05T08:08:16",
+   "reviewed": "2026-12-05T08:08:16",
+   "reviewFixes": 0
   },
   {
    "id": "2026-12-05/naver1-2",
