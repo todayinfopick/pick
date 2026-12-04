@@ -21,7 +21,8 @@
   {
    "id": "b002",
    "type": "H2",
-   "text": "매달 내는 돈은 편하지만 이자가 가장 아쉬운 원리금균등상환의 속사정"
+   "text": "매달 내는 돈은 편하지만 이자가 가장 아쉬운 원리금균등상환의 속사정",
+   "align": "center"
   },
   {
    "id": "b003",
@@ -43,7 +44,8 @@
   {
    "id": "b005",
    "type": "H2",
-   "text": "초반의 고통을 견디면 이자가 가장 저렴해지는 원금균등상환의 매력"
+   "text": "초반의 고통을 견디면 이자가 가장 저렴해지는 원금균등상환의 매력",
+   "align": "center"
   },
   {
    "id": "b006",
@@ -105,7 +107,8 @@
   {
    "id": "b011",
    "type": "H2",
-   "text": "매달 숨통은 트이지만 마지막 장벽이 버티고 있는 만기일시상환의 함정"
+   "text": "매달 숨통은 트이지만 마지막 장벽이 버티고 있는 만기일시상환의 함정",
+   "align": "center"
   },
   {
    "id": "b012",
@@ -143,6 +146,13 @@
    "role": "COVER"
   },
   {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx9mdtzb.png",
+   "anchorBlockId": "b008",
+   "position": "after_block",
+   "provenance": "AI"
+  },
+  {
    "id": "img2",
    "file": "02-card.png",
    "alt": "대출 상환 요약",
@@ -162,18 +172,6 @@
    "v": 2,
    "subject": "화이트 색상 스마트폰 화면에 고정된 월 납부액과 대출 상환 그래프가 뜬 모습",
    "en": "A white smartphone rests on a neat wooden dining table, displaying a loan repayment graph with consistent monthly amounts on its screen. Soft natural light from a window illuminates the smartphone screen indoors during bright daytime. Next to it, a black fountain pen lies neatly. The graph and table on the screen show evenly maintained figures."
-  },
-  {
-   "id": "need2",
-   "anchorBlockId": "b008",
-   "position": "after_block",
-   "heading": "초반의 고통을 견디면 이자가 가장 저렴해지는 원금균등상환의 매력",
-   "near": "원금이 매달 칼같이 줄어들기 때문에 이자를 매기는 기준인 대출 잔액도 빠르게 깎이지요. 따라서 시간이 지날수록 매달 내야 하는 총 금액이 점점 줄어드는 마법을 경험하게 됩니다. 다만 첫 달이나 두 달 차에는 원금과 ",
-   "alt": "대출 상환 계획 문서를 살펴보며 고민하는 모습",
-   "ko": "밝은 조명이 비추는 한국의 깔끔한 서재 책상 위에 펼쳐진 종이 가계부 장부와 은색 소형 계산기가 놓여 있습니다. 장부 페이지에는 첫 달부터 금액이 계단식으로 줄어드는 숫자들이 깔끔하게 적혀 있습니다. 책상 위에는 따뜻한 아메리카노가 담긴 흰색 도자기 머그잔 한 개가 함께 놓여 있습니다. 오후의 차분한 햇살이 책상 위를 비추며 안정적인 분위기를 자아냅니다.",
-   "v": 2,
-   "subject": "점차 금액이 줄어드는 가계부 장부와 계산기가 놓인 책상",
-   "en": "An open paper household ledger with numbers decreasing step by step from the first month and a small silver calculator are placed on a neat study desk in Korea under bright lighting. On the desk, one white ceramic mug filled with warm Americano is placed together. Calm afternoon sunlight shines across the desk, creating a stable atmosphere."
   }
  ]
 }
