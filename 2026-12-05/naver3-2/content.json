@@ -114,6 +114,13 @@
    "role": "COVER"
   },
   {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx9m6p7w.png",
+   "anchorBlockId": "n012",
+   "position": "after_block",
+   "provenance": "AI"
+  },
+  {
    "id": "img2",
    "file": "02-card.png",
    "alt": "따뜻한 연말 문화생활 팁",
@@ -133,18 +140,6 @@
    "v": 2,
    "subject": "공연장 객석에 모여 앉은 한국인 가족",
    "en": "A rear view of a Korean family sitting side by side on red velvet seats in a dark, cozy indoor theater. On the massive stage ahead, a fantastic winter fairy tale musical set is softly illuminated in the distance. The parents and child wearing thick winter coats are sitting together and looking forward. Soft stage lighting and ambient indoor light blend together to create a warm and emotional atmosphere."
-  },
-  {
-   "id": "need2",
-   "anchorBlockId": "n012",
-   "position": "after_block",
-   "heading": "겨울철 실속 있는 문화 나들이 정보와 활용 팁",
-   "near": "무료 혹은 지원 사업 공연은 신청 기간이 짧고 선착순 마감되는 경우가 많으니 평소 관심 있는 기관의 소식을 자주 확인하는 것이 유리해요. 또한 예매를 마친 뒤에는 공연 관람일과 장소를 다시 한번 확인하고, 현장 도착",
-   "alt": "겨울 공연장 내부 전경",
-   "ko": "겨울 오후, 한국의 현대적인 공공 문화예술회관 1층 로비의 밝은 공간. 정면에 깔끔한 흰색 안내 데스크가 있고, 그 위에는 공연 리플릿이 꽂힌 아크릴꽂이가 단정하게 놓여 있음. 데스크 옆에는 겨울 외투를 입은 한국인 관람객이 스마트폰을 보며 줄서서 기다리는 모습이 작게 보임. 통유리 창밖으로는 겨울의 차가운 낮 햇살이 부드럽게 들어와 로비 전체를 환하고 따뜻하게 비춤.",
-   "v": 2,
-   "subject": "문화예술회관 로비의 안내 데스크",
-   "en": "A bright space in the lobby of a modern public arts center in Korea on a winter afternoon. A clean white information desk stands in the front, neatly holding an acrylic stand filled with performance leaflets. Next to the desk, a small view of a Korean visitor in a winter coat waiting in line while looking at a smartphone. Soft daylight from winter streams through large glass windows, illuminating the lobby brightly and warmly."
   }
  ]
 }

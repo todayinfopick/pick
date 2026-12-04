@@ -15,7 +15,8 @@
    "files": [
     "content.json",
     "01-cover.jpg",
-    "02-card.png"
+    "02-card.png",
+    "e-gen-need2-mx9m6p7w.png"
    ],
    "createdAt": "2026-12-05T05:34:08",
    "keyword": {
@@ -24,9 +25,9 @@
     "docs": null,
     "level": "높음"
    },
-   "needImages": 2,
-   "photoVer": "2026-12-05T08:26:50",
-   "reviewed": "2026-12-05T08:26:50",
+   "needImages": 1,
+   "photoVer": "2026-12-05T08:28:09",
+   "reviewed": "2026-12-05T08:28:09",
    "reviewFixes": 1
   },
   {
