@@ -686,7 +686,7 @@
    "files": [
     "content.json",
     "01-cover.jpg",
-    "e-gen-need2-mx9lopzl.png"
+    "e-gen-need2-mx9lp27z.png"
    ],
    "createdAt": "2026-12-03T20:40:50",
    "keyword": {
@@ -698,9 +698,9 @@
    "needImages": 1,
    "ai": "Claude",
    "aiFill": "12-03 20:40",
-   "photoVer": "2026-12-05T08:14:10",
-   "reviewed": "2026-12-05T08:14:10",
-   "reviewFixes": 2
+   "photoVer": "2026-12-05T08:14:26",
+   "reviewed": "2026-12-05T08:14:26",
+   "reviewFixes": 1
   },
   {
    "id": "2026-12-03/naver3-2",
