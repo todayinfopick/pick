@@ -679,13 +679,14 @@
    "platform": "tistory",
    "category": "신차·출시",
    "title": "현대차 울산 EV공장 준공, 세액공제 혜택 소비자에게 돌려준다는 말 앞으로 차값은 어떻게 될까",
-   "chars": 1615,
+   "chars": 1624,
    "writer": "채팅",
    "urgent": false,
    "until": "",
    "files": [
     "content.json",
-    "01-cover.jpg"
+    "01-cover.jpg",
+    "e-gen-need2-mx9lopzl.png"
    ],
    "createdAt": "2026-12-03T20:40:50",
    "keyword": {
@@ -694,9 +695,12 @@
     "docs": null,
     "level": "낮음"
    },
-   "needImages": 2,
+   "needImages": 1,
    "ai": "Claude",
-   "aiFill": "12-03 20:40"
+   "aiFill": "12-03 20:40",
+   "photoVer": "2026-12-05T08:14:10",
+   "reviewed": "2026-12-05T08:14:10",
+   "reviewFixes": 2
   },
   {
    "id": "2026-12-03/naver3-2",

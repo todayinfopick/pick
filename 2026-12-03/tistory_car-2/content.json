@@ -25,7 +25,8 @@
   {
    "id": "b002",
    "type": "H2",
-   "text": "울산 EV공장은 어떤 공장인가"
+   "text": "울산 EV공장은 어떤 공장인가",
+   "align": "center"
   },
   {
    "id": "b003",
@@ -60,7 +61,8 @@
   {
    "id": "b009",
    "type": "H2",
-   "text": "울산 공장이 중요한 이유"
+   "text": "울산 공장이 중요한 이유",
+   "align": "center"
   },
   {
    "id": "b010",
@@ -70,7 +72,8 @@
   {
    "id": "b011",
    "type": "H2",
-   "text": "자동화는 어디까지 갔나"
+   "text": "자동화는 어디까지 갔나",
+   "align": "center"
   },
   {
    "id": "b012",
@@ -80,7 +83,8 @@
   {
    "id": "b013",
    "type": "H2",
-   "text": "세액공제 혜택을 소비자에게, 무슨 뜻인가"
+   "text": "세액공제 혜택을 소비자에게, 무슨 뜻인가",
+   "align": "center"
   },
   {
    "id": "b014",
@@ -90,7 +94,8 @@
   {
    "id": "b015",
    "type": "H2",
-   "text": "아직 정해지지 않은 것"
+   "text": "아직 정해지지 않은 것",
+   "align": "center"
   },
   {
    "id": "b016",
@@ -115,7 +120,8 @@
   {
    "id": "b020",
    "type": "H2",
-   "text": "왜 가격을 낮추겠다고 했을까"
+   "text": "왜 가격을 낮추겠다고 했을까",
+   "align": "center"
   },
   {
    "id": "b021",
@@ -125,7 +131,8 @@
   {
    "id": "b022",
    "type": "H2",
-   "text": "자율주행 이야기도 나왔어요"
+   "text": "자율주행 이야기도 나왔어요",
+   "align": "center"
   },
   {
    "id": "b023",
@@ -135,7 +142,8 @@
   {
    "id": "b024",
    "type": "H2",
-   "text": "자주 나오는 질문"
+   "text": "자주 나오는 질문",
+   "align": "center"
   },
   {
    "id": "b025",
@@ -164,7 +172,8 @@
   {
    "id": "b028",
    "type": "H2",
-   "text": "전기차를 사려는 분이 지금 할 일"
+   "text": "전기차를 사려는 분이 지금 할 일",
+   "align": "center"
   },
   {
    "id": "b029",
@@ -193,6 +202,13 @@
    "file": "01-cover.jpg",
    "alt": "현대차 울산 EV공장 준공, 세액공제 혜택 소비자에게 돌려준다는 말 앞으로 차값은 어떻게 될까",
    "role": "COVER"
+  },
+  {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx9lopzl.png",
+   "anchorBlockId": "b032",
+   "position": "after_block",
+   "provenance": "AI"
   }
  ],
  "imageNeeds": [
@@ -207,18 +223,6 @@
    "v": 2,
    "subject": "현대차 울산 EV공장 건물 외관과 주차장",
    "en": "A silver Genesis GV90 electric vehicle is parked in the wide asphalt parking lot of Hyundai Motor's Ulsan EV plant. In the background, a massive gray steel-structured factory building with a modern design, completed on December 3, 2026, is visible. A few winter trees stand around, and bright, cold winter daylight illuminates the exterior walls of the factory. The camera position is a horizontal view from a distance of 15 meters in the factory yard, with the massive scale of the building occupying more than half of the screen."
-  },
-  {
-   "id": "need2",
-   "anchorBlockId": "b032",
-   "position": "after_block",
-   "heading": "전기차를 사려는 분이 지금 할 일",
-   "near": "4. 연말 구매를 계획한다면 할인 조건과 출고 시기를 비교해 보세요.",
-   "alt": "전기차를 사려는 분이 지금 할 일",
-   "ko": "한국의 한 아파트 지하 주차장에서 흰색 전기차 충전기가 벽면에 부착되어 있고, 그 아래에 충전 케이블이 깔끔하게 정리되어 있다. 주변은 어두운 콘크리트 기둥과 밝은 형광등 불빛이 비치는 깨끗한 주차 공간이며, 계절은 12월 겨울을 나타내는 차분한 분위기이다. 카메라 위치는 충전기 정면 1.5미터 거리에서 눈높이로 촬영하여 충전기 본체가 화면 중앙에 뚜렷하게 보인다.",
-   "v": 2,
-   "subject": "전기차 충전기가 설치된 국내 아파트 단지 주차장",
-   "en": "In an underground parking lot of a Korean apartment complex, a white electric charging unit is attached to the wall, with the charging cable neatly organized below it. The surrounding area is a clean parking space illuminated by dark concrete pillars and bright fluorescent lighting, with a calm atmosphere indicating December winter. The camera position is at eye level from a distance of 1.5 meters directly in front of the charger, making the charger body clearly visible in the center of the screen."
   }
  ]
 }
