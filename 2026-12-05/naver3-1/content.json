@@ -5,12 +5,12 @@
  "category": "살림·인테리어",
  "title": "빨래 냄새 없애는 건조법.. 꿉꿉한 퀴퀴함을 날리는 핵심 요령 3가지",
  "tags": [
-  "빨래 냄새 없애는 건조법",
+  "빨래냄새없애는건조법",
   "빨래건조",
   "살림팁",
-  "빨래 냄새 제거",
-  "빨래 빨리 마르게 하는 법",
-  "실내 건조 냄새",
+  "빨래냄새제거",
+  "빨래빨리마르게하는법",
+  "실내건조냄새",
   "집안살림기본기"
  ],
  "blocks": [
@@ -22,7 +22,8 @@
   {
    "id": "n002",
    "type": "H2",
-   "text": "실내 건조를 해도 퀴퀴한 냄새가 나지 않는 세 가지 기준"
+   "text": "실내 건조를 해도 퀴퀴한 냄새가 나지 않는 세 가지 기준",
+   "align": "center"
   },
   {
    "id": "n003",
@@ -35,7 +36,8 @@
   {
    "id": "n004",
    "type": "H2",
-   "text": "장마철이나 겨울철에 바짝 마르게 도와주는 보조 도구 활용법"
+   "text": "장마철이나 겨울철에 바짝 마르게 도와주는 보조 도구 활용법",
+   "align": "center"
   },
   {
    "id": "n005",
@@ -53,7 +55,8 @@
   {
    "id": "n007",
    "type": "H2",
-   "text": "흔히 저지르는 실수와 건조 끝난 즉시 해야 할 일"
+   "text": "흔히 저지르는 실수와 건조 끝난 즉시 해야 할 일",
+   "align": "center"
   },
   {
    "id": "n008",
@@ -96,6 +99,13 @@
    "caption": "보송한 마무리 / 간격 10cm 이상 / 공기 순환 필수"
   },
   {
+   "id": "gen-need1",
+   "file": "e-gen-need1-mx9mdkkg.png",
+   "anchorBlockId": "n003",
+   "position": "after_block",
+   "provenance": "AI"
+  },
+  {
    "id": "img3",
    "file": "03-card.png",
    "alt": "빨래 건조대 배치 모습",
@@ -103,18 +113,5 @@
    "position": "after_block"
   }
  ],
- "imageNeeds": [
-  {
-   "id": "need1",
-   "anchorBlockId": "n003",
-   "position": "after_block",
-   "heading": "실내 건조를 해도 퀴퀴한 냄새가 나지 않는 세 가지 기준",
-   "near": "집안 살림 기본기 4편에서 가장 먼저 짚어봐야 할 부분은 바로 공기의 흐름입니다. 빨래에서 냄새가 나는 이유는 마르는 시간이 길어지면서 세균이 번식하기 때문이지요. 햇볕이 잘 들지 않거나 바람이 통하지 않는 곳에 촘",
-   "alt": "제습기를 켜고 빨래를 말리는 풍경",
-   "ko": "한국 아파트 거실 중앙에 놓인 은색 스테인리스 X자형 빨래건조대의 정면에서 1.5미터 거리의 모습이다. 건조대에는 긴 회색 성인 바지와 짧은 흰색 반팔 티셔츠가 10cm 이상의 간격을 두고 번갈아 가며 지그재그로 걸려 있다. 빨래 아래 거실 바닥에는 전원이 켜진 하얀색 원형 선풍기가 놓여 있고, 오후의 부드러운 자연광이 창문을 통해 들어와 방 안 전체를 밝히고 있다. 전체적으로 깨끗하고 정돈된 실내 건조 현장의 분위기를 보여준다.",
-   "v": 2,
-   "subject": "X자형 스테인리스 빨래건조대",
-   "en": "A straight-on view from 1.5 meters away of a silver stainless steel X-shaped laundry drying rack placed in the center of a living room in a modern Korean apartment. On the rack, long gray adult trousers and short white t-shirts are hung alternately in a zigzag pattern with gaps of more than 10cm between each item. A white circular electric fan with its power on is placed on the living room floor beneath the rack, and soft afternoon natural light streams through the window, illuminating the entire room cleanly."
-  }
- ]
+ "imageNeeds": []
 }

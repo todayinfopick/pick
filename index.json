@@ -46,10 +46,14 @@
     "content.json",
     "01-cover.jpg",
     "02-photo.jpg",
-    "03-card.png"
+    "03-card.png",
+    "e-gen-need1-mx9mdkkg.png"
    ],
    "createdAt": "2026-12-05T05:34:08",
-   "needImages": 1
+   "needImages": 0,
+   "photoVer": "2026-12-05T08:33:29",
+   "reviewed": "2026-12-05T08:33:29",
+   "reviewFixes": 0
   },
   {
    "id": "2026-12-05/naver2-2",
