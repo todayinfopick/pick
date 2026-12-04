@@ -276,7 +276,7 @@
    "platform": "tistory",
    "category": "청약·부동산 제도",
    "title": "청년안심주택 일반분양 허용, '서초 롯데캐슬 아트팰리스' 분양 조건과 자격",
-   "chars": 1501,
+   "chars": 1599,
    "writer": "제미나이",
    "urgent": false,
    "until": "",
@@ -292,7 +292,10 @@
     "keyword": "청년안심주택",
     "volume": 55100,
     "level": "낮음"
-   }
+   },
+   "photoVer": "2026-12-05T08:42:28",
+   "reviewed": "2026-12-05T08:42:28",
+   "reviewFixes": 0
   },
   {
    "id": "2026-12-05/tistory2-1",
