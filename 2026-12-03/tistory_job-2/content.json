@@ -25,7 +25,8 @@
   {
    "id": "b002",
    "type": "H2",
-   "text": "선발 인원과 일정 한눈에"
+   "text": "선발 인원과 일정 한눈에",
+   "align": "center"
   },
   {
    "id": "b003",
@@ -65,7 +66,8 @@
   {
    "id": "b010",
    "type": "H2",
-   "text": "응시자격에서 먼저 볼 것"
+   "text": "응시자격에서 먼저 볼 것",
+   "align": "center"
   },
   {
    "id": "b011",
@@ -75,7 +77,8 @@
   {
    "id": "b012",
    "type": "H2",
-   "text": "영어: 토익 700점이 지원 기준"
+   "text": "영어: 토익 700점이 지원 기준",
+   "align": "center"
   },
   {
    "id": "b013",
@@ -90,7 +93,8 @@
   {
    "id": "b015",
    "type": "H2",
-   "text": "필기시험은 어떻게 나오나"
+   "text": "필기시험은 어떻게 나오나",
+   "align": "center"
   },
   {
    "id": "b016",
@@ -115,7 +119,8 @@
   {
    "id": "b020",
    "type": "H2",
-   "text": "체력시험과 면접"
+   "text": "체력시험과 면접",
+   "align": "center"
   },
   {
    "id": "b021",
@@ -125,7 +130,8 @@
   {
    "id": "b022",
    "type": "H2",
-   "text": "합격 후 일정도 미리 보면"
+   "text": "합격 후 일정도 미리 보면",
+   "align": "center"
   },
   {
    "id": "b023",
@@ -135,7 +141,8 @@
   {
    "id": "b024",
    "type": "H2",
-   "text": "접수 전에 챙길 순서"
+   "text": "접수 전에 챙길 순서",
+   "align": "center"
   },
   {
    "id": "b025",
@@ -165,7 +172,8 @@
   {
    "id": "b030",
    "type": "H2",
-   "text": "자주 나오는 질문"
+   "text": "자주 나오는 질문",
+   "align": "center"
   },
   {
    "id": "b031",
@@ -194,7 +202,8 @@
   {
    "id": "b034",
    "type": "H2",
-   "text": "준비 일정을 거꾸로 짜 보면"
+   "text": "준비 일정을 거꾸로 짜 보면",
+   "align": "center"
   },
   {
    "id": "b035",
@@ -208,6 +217,13 @@
    "file": "01-cover.jpg",
    "alt": "제33기 소방간부후보생 12월 7일 접수, 토익 700점 마지막 기회는 13일·27일 시험",
    "role": "COVER"
+  },
+  {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx9mbht0.png",
+   "anchorBlockId": "b035",
+   "position": "after_block",
+   "provenance": "AI"
   }
  ],
  "imageNeeds": [
@@ -222,18 +238,6 @@
    "v": 2,
    "subject": "벽에 걸린 2026년 12월 달력",
    "en": "In a neat study room in South Korea, a desk calendar for December 2026 hanging on a white wall shows red circles clearly drawn around the date boxes from the 7th to the 11th. Textbooks and writing tools are neatly arranged on the desk, and a soft orange desk lamp illuminates the calendar. The camera is positioned at eye level, one meter away from the front of the calendar. Calm indoor lighting of a winter afternoon gently envelops the calendar and the desk."
-  },
-  {
-   "id": "need2",
-   "anchorBlockId": "b035",
-   "position": "after_block",
-   "heading": "준비 일정을 거꾸로 짜 보면",
-   "near": "필기가 1월 16일이라서 접수와 토익 일정을 빼면 공부할 시간이 길지 않아요. 헌법과 행정법은 필수라 먼저 시작하고, 선택 과목은 접수 때 정해야 하니 미리 정해 두세요. 체력시험도 2월 11일이라 필기와 병행해서 ",
-   "alt": "준비 일정을 거꾸로 짜 보면",
-   "ko": "한국의 밝은 독서실 책상 위에 펼쳐진 두꺼운 법학 수험서와 일정을 적는 다이어리가 놓여 있다. 다이어리 페이지에는 헌법과 행정법 공부 계획이 검은색 펜으로 빽빽하게 적혀 있고, 그 옆에는 파란색 형광펜으로 칠해진 줄들이 보인다. 카메라 위치는 책상 위 50센티미터 상공에서 아래를 내려다보는 각도로 촬영했다. 낮 시간 창문으로 들어오는 자연스러운 주간 햇살이 책과 공책의 질감을 선명하게 보여준다.",
-   "v": 2,
-   "subject": "펼쳐진 수험서와 플래너",
-   "en": "A thick law study book and a planner are open on a bright study room desk in South Korea. On the planner page, study plans for constitutional law and administrative law are densely written in black pen, with lines highlighted in blue marker visible next to them. The camera is positioned at an angle looking down from 50 centimeters above the desk. Natural daytime sunlight coming through a window clearly shows the texture of the books and notebooks."
   }
  ]
 }
