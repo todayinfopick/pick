@@ -606,13 +606,14 @@
    "platform": "tistory",
    "category": "AI 도구",
    "title": "오픈AI '닷츠' 플러스 요금제 확대, 국내 8개사 연동으로 달라진 점 3가지",
-   "chars": 1722,
+   "chars": 1710,
    "writer": "제미나이",
    "urgent": true,
    "until": "2026-12-31",
    "files": [
     "content.json",
-    "01-cover.jpg"
+    "01-cover.jpg",
+    "e-gen-need2-mx9lvfaw.png"
    ],
    "createdAt": "2026-12-04T05:43:11",
    "keyword": {
@@ -621,7 +622,10 @@
     "docs": null,
     "level": "높음"
    },
-   "needImages": 2
+   "needImages": 1,
+   "photoVer": "2026-12-05T08:19:23",
+   "reviewed": "2026-12-05T08:19:23",
+   "reviewFixes": 0
   },
   {
    "id": "2026-12-04/tistory-1",
