@@ -386,13 +386,14 @@
    "platform": "naver",
    "category": "생활경제",
    "title": "금융 포용 130만 명 빚 조정·신용사면과 민생지킴대출 신청 조건",
-   "chars": 1594,
+   "chars": 1589,
    "writer": "제미나이",
    "urgent": true,
    "until": "2026-12-31",
    "files": [
     "content.json",
-    "01-cover.jpg"
+    "01-cover.jpg",
+    "e-gen-need2-mx9llugq.png"
    ],
    "createdAt": "2026-12-04T05:43:11",
    "keyword": {
@@ -400,8 +401,11 @@
     "volume": 15,
     "level": "보통"
    },
-   "needImages": 2,
-   "aiFill": "12-05 05:34"
+   "needImages": 1,
+   "aiFill": "12-05 05:34",
+   "photoVer": "2026-12-05T08:11:56",
+   "reviewed": "2026-12-05T08:11:56",
+   "reviewFixes": 14
   },
   {
    "id": "2026-12-04/naver2-1",
