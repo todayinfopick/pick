@@ -2087,41 +2087,6 @@
    "reviewed": "2026-12-01T20:05:34"
   },
   {
-   "id": "2026-12-01/naver1-3",
-   "date": "2026-12-01",
-   "blogKey": "naver1",
-   "blogName": "남다른 오늘",
-   "platform": "naver",
-   "category": "쇼핑 추천",
-   "title": "설화수탄력크림 종류 비교, 탄력영양크림 EX 기획세트 고르는 기준",
-   "chars": 1482,
-   "writer": "제미나이",
-   "urgent": false,
-   "until": "",
-   "files": [
-    "content.json",
-    "01-cover.jpg",
-    "02-photo.jpg",
-    "03-photo.jpg",
-    "04-card.png"
-   ],
-   "createdAt": "2026-12-01T19:19:28",
-   "keyword": {
-    "keyword": "설화수탄력크림",
-    "volume": 15200
-   },
-   "warn": [
-    "이미 쓴 글과 겹쳐요: 설화수탄력크림 EX 75ml 건조한 피부 보습 기준과 선택 방법"
-   ],
-   "kind": "쇼핑",
-   "link": "https://naver.me/xPYqPbrE",
-   "source": "",
-   "product": "설화수 탄력영양크림 EX 기획세트",
-   "photoVer": "2026-12-01T20:03:28",
-   "reviewFixes": 4,
-   "reviewed": "2026-12-01T20:03:28"
-  },
-  {
    "id": "2026-12-01/naver3-2",
    "date": "2026-12-01",
    "blogKey": "naver3",
