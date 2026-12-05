@@ -2471,43 +2471,6 @@
    "aiFill": "12-01 19:19"
   },
   {
-   "id": "2026-11-30/naver1-5",
-   "date": "2026-11-30",
-   "blogKey": "naver1",
-   "blogName": "남다른 오늘",
-   "platform": "naver",
-   "category": "쇼핑 추천",
-   "title": "이니스프리 유채꿀 립밤 초보습 타입이 입술 각질과 건조함에 좋은 이유",
-   "chars": 1520,
-   "writer": "제미나이",
-   "urgent": false,
-   "until": "",
-   "files": [
-    "content.json",
-    "01-cover.jpg",
-    "02-photo.jpg",
-    "03-photo.jpg",
-    "04-photo.jpg",
-    "05-card.png"
-   ],
-   "createdAt": "2026-11-30T08:52:52",
-   "keyword": {
-    "keyword": "이니스프리 유채꿀 립밤",
-    "volume": 1810
-   },
-   "kind": "쇼핑",
-   "link": "https://naver.me/59lyAE9W",
-   "source": "",
-   "product": "이니스프리 유채꿀 립밤 (초보습) 3.5g, 2개",
-   "videos": [
-    "video.mp4",
-    "video_vertical.mp4"
-   ],
-   "photoVer": "2026-11-30T09:06:43",
-   "reviewed": "2026-11-30T09:06:43",
-   "reviewFixes": 0
-  },
-  {
    "id": "2026-11-30/naver1-3",
    "date": "2026-11-30",
    "blogKey": "naver1",
