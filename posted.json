@@ -16059,5 +16059,17 @@
       "manual": true,
       "at": "2026-12-06T16:03:02"
     }
+  },
+  "상품:반찬단지오징어젓": {
+    "threads": {
+      "id": "18140974819736065",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-06T17:50:33"
+    },
+    "name": "반찬단지 오징어젓",
+    "persona": "취향 저격형",
+    "link": "https://link.coupang.com/a/jbcQdvjPa0",
+    "account": 1
   }
 }
