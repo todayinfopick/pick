@@ -2744,13 +2744,24 @@
  },
  "부케가르니 핸드크림 4종 케어세트": {
   "seen": [
-   "3e350a27aae040b3089f26d708854cdd",
-   "9173da833322b145c5588df4557c7089",
-   "8d0b8b65a97cce1df7b6ef76ccb0dc1c",
-   "b94c986b14333c29c3c52dd18f244af0",
-   "1ba43146d286be7209e8f60501558158"
+   "800597eda87c4186b0881f36f012450d",
+   "097bba3a8e4f8be1fe77ca073d1f2046",
+   "8352e799e9bad13c0c8a8d47fe9b23a9",
+   "f14b8b1282adefdbe6ff23de21ab429e",
+   "06334e51bca4b05461ab91898a9a3dcd",
+   "dae794ec4298e8d96fabcd5155f95453",
+   "aa8d1ae7d25ddefb29d6ece3428370b3",
+   "06b92eb9572092edfd41f35d2d5acafa",
+   "8ca81b8195d5c11442ca9f070fd35acb",
+   "dbb779001e040f496cb677db2923a587",
+   "a5474b10d831a4246b0a369ae201b21e",
+   "bd59bbc9a39eb58fbee26a06780791bc",
+   "ff759bb3220fd8aaa239541961a76886"
   ],
-  "drop": []
+  "drop": [
+   "dae794ec4298e8d96fabcd5155f95453",
+   "06b92eb9572092edfd41f35d2d5acafa"
+  ]
  },
  "prepara 브루클린 트라이탄 밀폐용기 베이지 17p 세트": {
   "seen": [
@@ -4258,9 +4269,22 @@
    "032b540bd39a79a39e69794a5dd0bd15",
    "5d7f3672c5e5221ee8dcec64363a9f36",
    "1e59cbed09b43fc80ecee2b929be746c",
-   "2eb93761f56eb65b251e2b9c6c8f189f"
+   "2eb93761f56eb65b251e2b9c6c8f189f",
+   "ec67ee6421953792b67cfadc59f4d13a",
+   "70c750545443b0d55181b22aba08f7d9",
+   "49aa83d01b37fc2c5727f267c1e4af65",
+   "f73d23def2fd324a3bd6510f7077a736",
+   "61ddc8af1db17ee79833020212fbb7f8",
+   "38108dd75dc110f623685205f792a6a0",
+   "dbfd8c456b72c949e6a8028993bd56ed",
+   "ebdec6bcd59fcdc7078cf83f54084e01"
   ],
-  "drop": []
+  "drop": [
+   "ec67ee6421953792b67cfadc59f4d13a",
+   "61ddc8af1db17ee79833020212fbb7f8",
+   "dbfd8c456b72c949e6a8028993bd56ed",
+   "ebdec6bcd59fcdc7078cf83f54084e01"
+  ]
  },
  "달숨 피그먼트 순면 수유쿠션": {
   "seen": [
@@ -4268,9 +4292,19 @@
    "c0ab4ad43387e2dbb6fad6ea4f614de4",
    "4dbbcd89a2cd719aee6482405b2db1c7",
    "6b89d9de4dc958a6852e3b23eca65048",
-   "cd87a684e9b7ce3247d3b109588588f8"
+   "cd87a684e9b7ce3247d3b109588588f8",
+   "c8f4e97d0e959e7db0271fd79595d954",
+   "c10c69efe048d75a4c1ce6bb0feacead",
+   "b7eb5e93e976b9cd4475710652dde0fe",
+   "a74578ffed96791c2e95830c0c05443d",
+   "ad49d0e156454dd25688259bb50c759e",
+   "9414dbadff946a8c1c66d7e0592c4b04",
+   "e4e03e21292943a0103fcd851ff53e40",
+   "129f56e82da2fdf96959183d1dd25e08"
   ],
-  "drop": []
+  "drop": [
+   "c8f4e97d0e959e7db0271fd79595d954"
+  ]
  },
  "에스트라 테라크네 365 수딩 액티브 모이스처 라이저": {
   "seen": [
@@ -4290,9 +4324,19 @@
    "590c17c82ccfe87b1ec0361fbab05259",
    "1c16ce7837c08c32e67503572be22233",
    "02fbff8812901281b77fa21b53cce340",
-   "3e42316d3757adffad300aa92c46afd9"
+   "3e42316d3757adffad300aa92c46afd9",
+   "b579fb1264300723e2bc9190655d6707",
+   "3368d7a37d57a2c17e1510c0f1f0369d",
+   "fa88ca070fcb06e592165d927d00ab6e",
+   "6249d89c6cafba3041813b8e83e229fd",
+   "b4e948cc687f4be6bbcadcd214efb1a8",
+   "30f16ceffaedd1c65f71c10326d72923",
+   "a5fc6c8a34948531df0dbe43b0b585d0"
   ],
-  "drop": []
+  "drop": [
+   "6249d89c6cafba3041813b8e83e229fd",
+   "b4e948cc687f4be6bbcadcd214efb1a8"
+  ]
  },
  "아토팜 엠엘이 로션 + 탑투토 워시 기획세트": {
   "seen": [
@@ -4370,5 +4414,42 @@
    "c73b9c3fac8172085a6109b6dfce411d"
   ],
   "drop": []
+ },
+ "야다 선인장 크림": {
+  "seen": [
+   "9dedb846000336c25e0ac9810e0e0218",
+   "a988e8d5371485d2e3e738c95c117fb1",
+   "263b2f7ff0a2c061a76b102d49d11374",
+   "63e9c6490d3d3c2194bf469d0c0619e5",
+   "9e4e8fbfb452dc14e552110077aa7c73",
+   "bd433ae4c19578748d2fb8dc9a72705c",
+   "dc233f4e92068eb8165575d02b42061b",
+   "d331552d5e916b43927daaa6d2c66243",
+   "0f0efbf41d7f5c9e3e496d0d14f1caa2",
+   "c76c37493832d509bb40389ad1dab9eb",
+   "2215bce29a94ed39777730f4d763f0f1",
+   "a9cc012da817cce11d3c2cd180f8f31b"
+  ],
+  "drop": []
+ },
+ "히이즈 리프트업 올인원": {
+  "seen": [
+   "966533d2e235f749fb3a0dd3de4f4edc",
+   "c86aca3d455322a211233cbfacc7f10a",
+   "12d7e7ba1f98efe4b9ed8adf6e60d237",
+   "c2e42b9f5e46bb5f8f978269e5f3e1a5",
+   "0eba9e40dd8d6686ba74e3ff517d8fa8",
+   "0a4e6806b013563667b5412f7ec1c7ed",
+   "d4980fa7d62e325de6b30e87f8fe0b40",
+   "9f08fdfba65a8ef1b9fc761f2f245226",
+   "226b10e7286d987a743ff1b99312c886",
+   "c44d8cb1fd27bcf0e5605ef31a04ca47",
+   "8633bad469c3fcc9045e53d08632569c",
+   "b57bb285f87aa987555e6cf5d7063981"
+  ],
+  "drop": [
+   "0eba9e40dd8d6686ba74e3ff517d8fa8",
+   "8633bad469c3fcc9045e53d08632569c"
+  ]
  }
 }
