@@ -15110,10 +15110,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796540602/coupang-autopost/aegv973vd3qiyptax8xb.mp4",
         "account": 2,
         "at": "2026-12-06T16:03:22"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796541407/coupang-autopost/jpjervsm5l5ez2i7tmb1.mp4",
+        "account": 2,
+        "at": "2026-12-06T16:16:48"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261206-1203162628b507-132028.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261206-1203162628b507i-132226.mp4",
       "script": {
         "title": "지티스 올스텐 FOLD 접이식 프리볼트 여행용 전기포트",
         "lines": [
@@ -15136,7 +15142,13 @@
     },
     "persona": "생활 꿀팁형",
     "account": 2,
-    "no": 126
+    "no": 126,
+    "instagram": {
+      "id": "17984246259138351",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-06T16:17:26"
+    }
   },
   "상품:출시하자마자1위퓨어그램콜라겐촉촉탱탱퍼밍딥클렌징폼폼클렌징,3개,120ml": {
     "name": "출시하자마자 1위 퓨어그램 콜라겐 촉촉 탱탱 퍼밍 딥클렌징폼 폼클렌징, 3개, 120ml",
