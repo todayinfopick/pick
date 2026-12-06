@@ -16215,6 +16215,12 @@
     "persona": "찐친 추천형",
     "link": "https://link.coupang.com/a/jbcFUPQ900",
     "account": 2,
-    "no": 128
+    "no": 128,
+    "instagram": {
+      "id": "17885983488629892",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-06T20:17:45"
+    }
   }
 }
