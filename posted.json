@@ -16272,6 +16272,12 @@
     "persona": "반전 발견형",
     "link": "https://link.coupang.com/a/jbdHCbtSJE",
     "account": 1,
-    "no": 140
+    "no": 140,
+    "instagram": {
+      "id": "18098242784171714",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-07T00:03:05"
+    }
   }
 }
