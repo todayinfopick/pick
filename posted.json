@@ -16550,6 +16550,12 @@
     "persona": "비교 선택형",
     "link": "https://link.coupang.com/a/jbeD1QcNYy",
     "account": 1,
-    "no": 143
+    "no": 143,
+    "instagram": {
+      "id": "18136620439805781",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-08T03:47:40"
+    }
   }
 }
