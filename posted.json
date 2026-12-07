@@ -16607,6 +16607,12 @@
     "persona": "소비 합리화형",
     "link": "https://link.coupang.com/a/jbe8vJ31MG",
     "account": 2,
-    "no": 134
+    "no": 134,
+    "instagram": {
+      "id": "18135334189840196",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-08T07:04:00"
+    }
   }
 }
