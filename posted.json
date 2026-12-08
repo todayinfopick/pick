@@ -16840,7 +16840,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-08_jjyxAZIYV2_224057_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796763387/coupang-autopost/roihzyrkvvpieglq7d1j.mp4",
+        "account": 2,
+        "at": "2026-12-09T05:56:32"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261208-120820345305e0-233335.mp4",
+      "script": {
+        "title": "키루에 투명창 서랍 다용도 펜트리 수납 정리함 리빙박스 서랍 정리함 수납함 팬트리 정리함",
+        "lines": [
+          "책상 위가 너무 복잡한가요?",
+          "투명창이 달린 서랍형 정리함이에요.",
+          "안에 무엇을 넣었는지 쉽게 확인할 수 있어요.",
+          "흩어진 문구류를 한곳에 모아두기 좋아요.",
+          "화장대 위 작은 화장품도 정리할 수 있어요.",
+          "서랍을 열고 필요한 물건만 꺼내면 돼요.",
+          "펜트리 속 자잘한 소품에도 활용하기 좋아요.",
+          "물건마다 자리를 정해두면 찾기도 편하겠죠.",
+          "깔끔하게 소품을 정리하고 싶은 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18124309322057868",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-09T06:00:52"
+    },
+    "persona": "초단문 직격형",
+    "account": 2
   },
   "상품:기내용대형하드케이스감성디자인여행캐리어": {
     "name": "기내용 대형 하드케이스 감성 디자인 여행 캐리어",
