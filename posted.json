@@ -16661,7 +16661,37 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-08_jjxTskKsOi_222714_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796741196/coupang-autopost/sbvjbowpqj5uzvdwdbzn.mp4",
+        "account": 1,
+        "at": "2026-12-08T23:46:36"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261208-1208202700b1c2-233019.mp4",
+      "script": {
+        "title": "코멧 깨끗한 천연펄프 2겹 키친타월 150매",
+        "lines": [
+          "이거 모르면 주방에서 손해예요.",
+          "100% 천연펄프라 안심하고 써요.",
+          "데첼엠보싱이라 물기 흡수가 진짜 빨라요.",
+          "2겹 구조라 젖어도 찢어지지 않고 탄탄해요.",
+          "근데 진짜는 이거예요.",
+          "기름기 많은 요리할 때 완전 편해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18100918259448176",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-08T23:50:39"
+    },
+    "persona": "현실 공감형",
+    "account": 1
   },
   "상품:코멧뽑아쓰는분리수거배접비닐봉투,200개,60l": {
     "name": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 200개, 60L",
