@@ -16749,7 +16749,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-08_jjypryE51w_223627_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796752905/coupang-autopost/bkweiyneqfjcv7c16v3e.mp4",
+        "account": 2,
+        "at": "2026-12-09T03:01:46"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261208-1208203316c0a7-234209.mp4",
+      "script": {
+        "title": "코멧 뽑아쓰는 분리수거 배접 비닐봉투",
+        "lines": [
+          "분리수거 봉투도 뽑아 쓰세요.",
+          "티슈처럼 한 장씩 꺼내는 비닐봉투예요.",
+          "필요한 만큼 꺼내 쓰기 편리해요.",
+          "60L 용량이라 넉넉하게 담을 수 있어요.",
+          "빈 페트병이나 재활용품을 담기 좋아요.",
+          "색상은 깔끔한 유백색이에요.",
+          "일반 쓰레기를 모아 정리하기에도 좋아요.",
+          "봉투가 필요한 곳에 두고 꺼내 쓰면 돼요.",
+          "분리수거를 자주 하는 가정에 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18119781947611831",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-09T03:05:48"
+    },
+    "persona": "생활 꿀팁형",
+    "account": 2
   },
   "상품:키루에투명창서랍다용도펜트리수납정리함리빙박스서랍정리함수납함팬트리정리함,투명,1개": {
     "name": "키루에 투명창 서랍 다용도 펜트리 수납 정리함 리빙박스 서랍 정리함 수납함 팬트리 정리함, 투명, 1개",
