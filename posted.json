@@ -17409,5 +17409,17 @@
       "manual": true,
       "at": "2026-12-09T00:02:26"
     }
+  },
+  "상품:지리산수무라벨,18개,2l": {
+    "threads": {
+      "id": "18003190850825908",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-09T02:38:16"
+    },
+    "name": "지리산수 무라벨, 18개, 2L",
+    "persona": "가성비 발견형",
+    "link": "https://link.coupang.com/a/jjyInN4CuO",
+    "account": 1
   }
 }
