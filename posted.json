@@ -16847,10 +16847,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796763387/coupang-autopost/roihzyrkvvpieglq7d1j.mp4",
         "account": 2,
         "at": "2026-12-09T05:56:32"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796763801/coupang-autopost/xq5rfjzcadr4re9bhkwz.mp4",
+        "account": 2,
+        "at": "2026-12-09T06:03:24"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261208-120820345305e0-233335.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261208-120820345305e0i-233522.mp4",
       "script": {
         "title": "키루에 투명창 서랍 다용도 펜트리 수납 정리함 리빙박스 서랍 정리함 수납함 팬트리 정리함",
         "lines": [
@@ -16874,7 +16880,13 @@
     },
     "persona": "초단문 직격형",
     "account": 2,
-    "no": 137
+    "no": 137,
+    "instagram": {
+      "id": "18120986816464386",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-09T06:04:27"
+    }
   },
   "상품:기내용대형하드케이스감성디자인여행캐리어": {
     "name": "기내용 대형 하드케이스 감성 디자인 여행 캐리어",
