@@ -16668,10 +16668,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796741196/coupang-autopost/sbvjbowpqj5uzvdwdbzn.mp4",
         "account": 1,
         "at": "2026-12-08T23:46:36"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796741476/coupang-autopost/gsl5wto6mkmgs8s9b3og.mp4",
+        "account": 1,
+        "at": "2026-12-08T23:51:19"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261208-1208202700b1c2-233019.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261208-1208202700b1c2i-233136.mp4",
       "script": {
         "title": "코멧 깨끗한 천연펄프 2겹 키친타월 150매",
         "lines": [
@@ -16691,7 +16697,14 @@
       "at": "2026-12-08T23:50:39"
     },
     "persona": "현실 공감형",
-    "account": 1
+    "account": 1,
+    "no": 145,
+    "instagram": {
+      "id": "17920223397515042",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-08T23:52:34"
+    }
   },
   "상품:코멧뽑아쓰는분리수거배접비닐봉투,200개,60l": {
     "name": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 200개, 60L",
