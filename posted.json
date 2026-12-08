@@ -16756,10 +16756,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796752905/coupang-autopost/bkweiyneqfjcv7c16v3e.mp4",
         "account": 2,
         "at": "2026-12-09T03:01:46"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796753181/coupang-autopost/jergzcsr8gebzn5s8u3l.mp4",
+        "account": 2,
+        "at": "2026-12-09T03:06:23"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261208-1208203316c0a7-234209.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261208-1208203316c0a7i-234236.mp4",
       "script": {
         "title": "코멧 뽑아쓰는 분리수거 배접 비닐봉투",
         "lines": [
@@ -16782,7 +16788,14 @@
       "at": "2026-12-09T03:05:48"
     },
     "persona": "생활 꿀팁형",
-    "account": 2
+    "account": 2,
+    "no": 136,
+    "instagram": {
+      "id": "18087708932383690",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-09T03:06:58"
+    }
   },
   "상품:키루에투명창서랍다용도펜트리수납정리함리빙박스서랍정리함수납함팬트리정리함,투명,1개": {
     "name": "키루에 투명창 서랍 다용도 펜트리 수납 정리함 리빙박스 서랍 정리함 수납함 팬트리 정리함, 투명, 1개",
