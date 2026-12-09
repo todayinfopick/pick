@@ -17860,6 +17860,12 @@
     "name": "천호엔케어 배도라지청",
     "persona": "상황 몰입형",
     "link": "https://link.coupang.com/a/jjBkeIKRhI",
-    "account": 1
+    "account": 1,
+    "threads": {
+      "id": "18475986478184632",
+      "kind": "image",
+      "manual": true,
+      "at": "2026-12-09T17:35:25"
+    }
   }
 }
