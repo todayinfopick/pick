@@ -17631,5 +17631,17 @@
       "manual": true,
       "at": "2026-12-09T05:47:22"
     }
+  },
+  "상품:미오이노시톨40:1": {
+    "threads": {
+      "id": "18090626933705104",
+      "kind": "image",
+      "manual": true,
+      "at": "2026-12-09T10:14:39"
+    },
+    "name": "미오이노시톨40:1",
+    "persona": "무심한 추천형",
+    "link": "https://link.coupang.com/a/jjy2YAl1FI",
+    "account": 2
   }
 }
