@@ -17047,7 +17047,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-08_jjzekp1JO8_224631_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796783508/coupang-autopost/cf8poj6fw6xw1snlkewh.mp4",
+        "account": 1,
+        "at": "2026-12-09T11:31:50"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261208-12082047178ebd-233131.mp4",
+      "script": {
+        "title": "더마팩토리 피부장벽 크림",
+        "lines": [
+          "세안 후 피부가 당기세요?",
+          "건조한 피부에 사용하는 보습 크림이에요.",
+          "세안하고 피부가 당길 때 바르기 좋아요.",
+          "아침저녁 보습용으로 활용할 수 있어요.",
+          "특히 눈여겨볼 건 약산성이라는 점이에요.",
+          "pH 6.5의 약산성 크림이거든요.",
+          "별도의 향이 없는 무향 타입이고요.",
+          "화장품 향이 신경 쓰이는 분께도 좋겠죠.",
+          "데일리 보습 크림을 찾는 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18030907727938960",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-09T11:35:34"
+    },
+    "persona": "무심한 추천형",
+    "account": 1
   },
   "상품:블랙야크공용맥스벤치다운자켓1bypawu901": {
     "name": "블랙야크 공용 맥스벤치 다운자켓 1BYPAWU901",
