@@ -16951,10 +16951,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796777781/coupang-autopost/wffwxbxoq3tfwvfsabba.mp4",
         "account": 1,
         "at": "2026-12-09T09:56:22"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796778380/coupang-autopost/k0qlkffqoadixtlyklhb.mp4",
+        "account": 1,
+        "at": "2026-12-09T10:06:21"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261208-120820460627d8-233125.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261208-12082311533194-233226.mp4",
       "script": {
         "title": "기내용 대형 하드케이스 감성 디자인 여행 캐리어",
         "lines": [
@@ -16976,9 +16982,15 @@
       "manual": true,
       "at": "2026-12-09T10:00:06"
     },
-    "persona": "비교 선택형",
+    "persona": "취향 저격형",
     "account": 1,
-    "no": 148
+    "no": 148,
+    "instagram": {
+      "id": "18116628161128067",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-09T10:06:58"
+    }
   },
   "상품:더마팩토리피부장벽크림,150g,1개": {
     "name": "더마팩토리 피부장벽 크림, 150g, 1개",
