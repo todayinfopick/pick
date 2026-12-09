@@ -17126,7 +17126,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-08_jjzC5Z9fz2_224901_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796785320/coupang-autopost/blc5tq82z7q1iekri1rs.mp4",
+        "account": 2,
+        "at": "2026-12-09T12:02:01"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261208-12082222064c55-233423.mp4",
+      "script": {
+        "title": "블랙야크 공용 맥스벤치 다운자켓 1BYPAWU901",
+        "lines": [
+          "롱패딩 찾고 계세요?",
+          "몸을 길게 감싸주는 블랙야크 롱다운이에요.",
+          "RDS 인증 80/20 덕다운을 사용했어요.",
+          "한겨울 외출용으로 활용하기 좋은 스타일이죠.",
+          "냄새 관리에도 신경 쓴 구성이에요.",
+          "폴리진 오더크런치 가공을 적용했어요.",
+          "페트병 재활용 원사도 사용했고요.",
+          "항균 기능을 적용한 주머니도 갖췄어요.",
+          "겨울 데일리 롱패딩을 찾는 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18113670671614365",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-09T12:06:03"
+    },
+    "persona": "소비 합리화형",
+    "account": 2
   },
   "상품:리스펫랩반려동물뿌리는치약구강청결제": {
     "name": "리스펫랩 반려동물 뿌리는 치약 구강청결제",
