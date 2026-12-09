@@ -17676,10 +17676,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796814127/coupang-autopost/hgjtqy22m20l5132jeki.mp4",
         "account": 2,
         "at": "2026-12-09T20:02:08"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796814419/coupang-autopost/nroiicghan8luowrwmpf.mp4",
+        "account": 2,
+        "at": "2026-12-09T20:07:00"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261209-120821230118bb-103617.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261209-120821230118bbi-103808.mp4",
       "script": {
         "title": "아이리스 시스템 수납박스 슬라이딩 서랍장 BC-500",
         "lines": [
@@ -17701,7 +17707,14 @@
       "at": "2026-12-09T20:06:18"
     },
     "persona": "소비 합리화형",
-    "account": 2
+    "account": 2,
+    "no": 142,
+    "instagram": {
+      "id": "18169756300496124",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-09T20:07:40"
+    }
   },
   "상품:네츄럴랩강아지케어유기농기능성사료": {
     "name": "네츄럴랩 강아지 케어 유기농 기능성 사료",
