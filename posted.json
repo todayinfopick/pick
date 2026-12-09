@@ -17483,7 +17483,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-08_jjA7TT3MaW_230736_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796796114/coupang-autopost/oqgovsfugem5menulnam.mp4",
+        "account": 1,
+        "at": "2026-12-09T15:01:54"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261209-12082111442689i-103408.mp4",
+      "script": {
+        "title": "해님 UV LED 젖병소독기 4세대 플러스 HN-04L",
+        "lines": [
+          "젖병 관리 번거로우시죠?",
+          "소독과 건조 기능을 갖춘 젖병소독기예요.",
+          "유브이 엘이디 방식으로 소독해요.",
+          "세척한 젖병을 건조할 때도 활용해요.",
+          "디스플레이로 기능을 확인할 수 있어요.",
+          "특히 매일 반복되는 관리에 실용적이에요.",
+          "깔끔한 디자인이라 주방에 두기도 좋아요.",
+          "젖병 관리가 번거로운 부모님께 추천해요."
+        ]
+      }
+    },
+    "no": 150,
+    "instagram": {
+      "id": "18198708589399399",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-09T15:02:33"
+    },
+    "persona": "역작 감탄형",
+    "account": 1
   },
   "상품:pcmosp70초강력무선터보제트에어건4단풍속최대130000rpmled조명배터리잔량표시휴대용포켓블로워차량세차키보드캠핑먼지제거": {
     "name": "PCMOS P70 초강력 무선 터보 제트 에어건 4단 풍속 최대 130 000RPM LED 조명 배터리 잔량 표시 휴대용 포켓 블로워 차량 세차 키보드 캠핑 먼지 제거",
