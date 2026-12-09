@@ -17586,10 +17586,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796806928/coupang-autopost/okhtpoggztfa46rhhqll.mp4",
         "account": 2,
         "at": "2026-12-09T18:02:08"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796807205/coupang-autopost/u86lxaee1tlappipiwna.mp4",
+        "account": 2,
+        "at": "2026-12-09T18:06:46"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261209-120821210764c1-103542.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261209-120910273514a3-103743.mp4",
       "script": {
         "title": "PCMOS P70 초강력 무선 터보 제트 에어건 4단 풍속 최대 130 000RPM LED 조명 배터리 잔량 표시 휴대용 포켓 블로워 차량 세차 키보드 캠핑 먼지 제거",
         "lines": [
@@ -17611,8 +17617,15 @@
       "manual": true,
       "at": "2026-12-09T18:06:08"
     },
-    "persona": "비교 선택형",
-    "account": 2
+    "persona": "자기 보상형",
+    "account": 2,
+    "no": 141,
+    "instagram": {
+      "id": "17871622479677522",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-09T18:07:20"
+    }
   },
   "상품:아이리스시스템수납박스슬라이딩서랍장bc-500": {
     "name": "아이리스 시스템 수납박스 슬라이딩 서랍장 BC-500",
