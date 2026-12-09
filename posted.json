@@ -17643,6 +17643,12 @@
     "persona": "무심한 추천형",
     "link": "https://link.coupang.com/a/jjy2YAl1FI",
     "account": 2,
-    "no": 138
+    "no": 138,
+    "instagram": {
+      "id": "18118369156848757",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-09T10:17:59"
+    }
   }
 }
