@@ -18027,6 +18027,12 @@
     "name": "AHC 온리포맨 스킨케어 2종 + 쇼핑백 세트, 2세트",
     "persona": "선물 발견형",
     "link": "https://link.coupang.com/a/jksFazAPS0",
-    "account": 1
+    "account": 1,
+    "threads": {
+      "id": "17918288013506574",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-09T23:36:46"
+    }
   }
 }
