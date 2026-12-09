@@ -17133,10 +17133,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796785320/coupang-autopost/blc5tq82z7q1iekri1rs.mp4",
         "account": 2,
         "at": "2026-12-09T12:02:01"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796785610/coupang-autopost/mkcjczttfrylcqidq7y8.mp4",
+        "account": 2,
+        "at": "2026-12-09T12:06:51"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261208-12082222064c55-233423.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261208-12082222064c55i-233609.mp4",
       "script": {
         "title": "블랙야크 공용 맥스벤치 다운자켓 1BYPAWU901",
         "lines": [
@@ -17159,7 +17165,14 @@
       "at": "2026-12-09T12:06:03"
     },
     "persona": "소비 합리화형",
-    "account": 2
+    "account": 2,
+    "no": 139,
+    "instagram": {
+      "id": "18499027846104488",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-09T12:07:28"
+    }
   },
   "상품:리스펫랩반려동물뿌리는치약구강청결제": {
     "name": "리스펫랩 반려동물 뿌리는 치약 구강청결제",
