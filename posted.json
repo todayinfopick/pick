@@ -16944,7 +16944,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-08_jjyVqXckq4_224348_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796777781/coupang-autopost/wffwxbxoq3tfwvfsabba.mp4",
+        "account": 1,
+        "at": "2026-12-09T09:56:22"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261208-120820460627d8-233125.mp4",
+      "script": {
+        "title": "기내용 대형 하드케이스 감성 디자인 여행 캐리어",
+        "lines": [
+          "캐리어는 내부도 중요해요.",
+          "깔끔한 블랙 하드케이스 캐리어예요.",
+          "360도 회전 바퀴로 방향을 바꾸기 편해요.",
+          "공항에서 이동할 때 활용하기 좋겠죠.",
+          "안쪽에는 X자 고정 스트랩이 있어요.",
+          "옷을 고정하고 짐을 정리하기 편해요.",
+          "지퍼 수납공간도 따로 마련돼 있어요.",
+          "3자리 다이얼 잠금장치까지 갖췄어요.",
+          "깔끔한 여행 가방을 찾는 분께 좋아요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18141779419723707",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-09T10:00:06"
+    },
+    "persona": "비교 선택형",
+    "account": 1
   },
   "상품:더마팩토리피부장벽크림,150g,1개": {
     "name": "더마팩토리 피부장벽 크림, 150g, 1개",
