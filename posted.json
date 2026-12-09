@@ -17579,7 +17579,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-08_jjBPp93l5o_231319_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1796806928/coupang-autopost/okhtpoggztfa46rhhqll.mp4",
+        "account": 2,
+        "at": "2026-12-09T18:02:08"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261209-120821210764c1-103542.mp4",
+      "script": {
+        "title": "PCMOS P70 초강력 무선 터보 제트 에어건 4단 풍속 최대 130 000RPM LED 조명 배터리 잔량 표시 휴대용 포켓 블로워 차량 세차 키보드 캠핑 먼지 제거",
+        "lines": [
+          "틈새 먼지 청소 힘드시죠?",
+          "바람으로 먼지를 불어내는 무선 에어건이에요.",
+          "최대 130,000RPM의 회전 속도를 갖췄어요.",
+          "풍속은 4단계로 조절할 수 있어요.",
+          "차량이나 키보드 틈새 청소에 활용하기 좋아요.",
+          "다양한 노즐을 바꿔 끼울 수도 있어요.",
+          "특히 배터리 잔량 표시가 실용적이에요.",
+          "휴대하기 좋은 크기도 눈에 띄어요.",
+          "구석구석 먼지 청소가 필요한 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18379800568212382",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-09T18:06:08"
+    },
+    "persona": "비교 선택형",
+    "account": 2
   },
   "상품:아이리스시스템수납박스슬라이딩서랍장bc-500": {
     "name": "아이리스 시스템 수납박스 슬라이딩 서랍장 BC-500",
