@@ -1,0 +1,26 @@
+{
+ "title": "개인정보 걱정 없는 QR 주차번호판",
+ "lines": [
+  "패키지 구성",
+  "QR 스캔 연결",
+  "안심번호 시스템",
+  "부착 방식 비교",
+  "앱 연동 기능"
+ ],
+ "photos": [
+  "vsrc/01.jpg",
+  "vsrc/02.jpg",
+  "vsrc/03.jpg",
+  "vsrc/04.jpg",
+  "vsrc/05.jpg",
+  "vsrc/06.jpg"
+ ],
+ "used": [
+  "vsrc/01.jpg",
+  "vsrc/02.jpg",
+  "vsrc/03.jpg",
+  "vsrc/04.jpg",
+  "vsrc/05.jpg",
+  "vsrc/06.jpg"
+ ]
+}

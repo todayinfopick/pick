@@ -1,0 +1,27 @@
+{
+ "title": "나만의 문구로 채우는 마이보틀",
+ "lines": [
+  "트라이탄 소재 확인",
+  "뚜껑 종류 고르기",
+  "인쇄 시안 확정하기",
+  "소독할 때 주의점",
+  "나만의 굿즈 완성"
+ ],
+ "photos": [
+  "vsrc/01.jpg",
+  "vsrc/02.jpg",
+  "vsrc/03.jpg",
+  "vsrc/04.jpg",
+  "vsrc/05.jpg",
+  "vsrc/06.jpg",
+  "vsrc/07.jpg",
+  "vsrc/08.jpg"
+ ],
+ "used": [
+  "vsrc/01.jpg",
+  "vsrc/04.jpg",
+  "vsrc/05.jpg",
+  "vsrc/07.jpg",
+  "vsrc/08.jpg"
+ ]
+}

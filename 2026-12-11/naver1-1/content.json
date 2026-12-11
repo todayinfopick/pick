@@ -1,0 +1,170 @@
+{
+ "schemaVersion": 1,
+ "platform": "naver",
+ "blogName": "남다른 오늘",
+ "category": "AI·디지털",
+ "title": "AI 번역 제대로 쓰는 법: 어색한 문장 피하는 실전 노하우 4가지",
+ "tags": [
+  "AI번역제대로쓰는법",
+  "AI번역기",
+  "DeepL활용법",
+  "업무자동화",
+  "생산성향상",
+  "프롬프트작성법",
+  "번역툴추천"
+ ],
+ "blocks": [
+  {
+   "id": "n001",
+   "type": "PARAGRAPH",
+   "text": "해외 아티클을 읽거나 글로벌 업무를 처리할 때 번역 도구는 필수품이 되었습니다. 하지만 원문 전체를 무작정 복사해 붙여넣으면 어딘가 어색하고 기계적인 문장이 나와 실망하는 경우가 적지 않습니다. 자연스러운 결과물을 얻으려면 툴의 특성을 이해하고 입력 방식을 달리해야 한다는 목소리가 커지고 있어요. 그렇다면 도대체 어떤 순서로 어떻게 입력해야 완벽한 결과물을 건질 수 있을까요? 이번 글에서는 일상 업무와 학습 현장에서 즉시 적용할 수 있는 구체적인 노하우를 짚어봅니다."
+  },
+  {
+   "id": "n002",
+   "type": "H2",
+   "text": "원문만 덜렁 넣는 습관부터 고쳐야 하는 이유"
+  },
+  {
+   "id": "n003",
+   "type": "PARAGRAPH",
+   "text": "지난 편에서 다룬 영상 대본 및 자막 만들기 과정처럼, AI를 쓸 때는 명확한 지시가 성패를 갈라요. 단순히 텍스트만 넣으면 AI 번역 제대로 쓰는 법의 핵심을 놓치기 쉽습니다.",
+   "marks": [
+    "AI 번역 제대로 쓰는 법"
+   ]
+  },
+  {
+   "id": "n004",
+   "type": "PARAGRAPH",
+   "text": "AI는 기본적으로 방대한 데이터를 바탕으로 패턴을 학습할 뿐, 인간처럼 맥락을 완벽히 꿰뚫어 보지는 못해요. 예를 들어 전문 용어나 문화적 뉘앙스가 섞인 문장은 엉뚱하게 해석될 위험이 큽니다. 이럴 때는 번역의 목적과 대상 독자를 프롬프트에 구체적으로 얹어주어야 해요. 마케팅 문구인지, 딱딱한 기술 문서인지, 혹은 친근한 블로그 포스팅인지 성격을 미리 지정하는 것이 첫 번째 단계입니다."
+  },
+  {
+   "id": "n005",
+   "type": "PARAGRAPH",
+   "text": "실제로 원문을 입력하기 전에 \"이 문장은 20대 직장인을 대상으로 하는 친근한 톤의 마케팅 이메일이야\"라는 식의 전제를 달아주면, AI는 그에 걸맞은 어휘와 표현 방식을 스스로 선택합니다. 이러한 사전 작업 하나가 번역문의 품질을 완전히 바꾸어 놓아요."
+  },
+  {
+   "id": "n006",
+   "type": "HIGHLIGHT",
+   "text": "원문을 넣을 때는 문맥과 타겟 독자, 원하는 어조를 함께 적어주어야 오역을 대폭 줄일 수 있어요"
+  },
+  {
+   "id": "n007",
+   "type": "H2",
+   "text": "초벌 번역부터 최종 다듬기까지 거치는 3단계 순서"
+  },
+  {
+   "id": "n008",
+   "type": "PARAGRAPH",
+   "text": "실무에서 만족스러운 결과를 얻으려면 한 번에 긴 문서를 통째로 돌리기보다 단계를 나누는 편이 훨씬 유리합니다. 복잡한 문장은 의미 단위로 잘게 쪼개어 초벌 번역을 거치게 만드는 것이 요령이죠."
+  },
+  {
+   "id": "n009",
+   "type": "PARAGRAPH",
+   "text": "처음부터 완벽한 문장을 기대하기보다는 1차로 뼈대를 잡고, 챗봇이나 전문 번역 툴을 이용해 문맥에 맞게 다듬어 나가는 방식을 써보세요. 이 과정을 실제로 따라 해 볼 수 있는 구체적인 3단계 순서는 다음과 같습니다."
+  },
+  {
+   "id": "n010",
+   "type": "TABLE",
+   "headers": [
+    "단계",
+    "주요 작업 내용",
+    "활용 포인트"
+   ],
+   "rows": [
+    [
+     "1단계",
+     "원문 클렌징 및 오탈자 정돈",
+     "모호한 수식어 제거"
+    ],
+    [
+     "2단계",
+     "목적과 톤에 맞는 초벌 번역",
+     "대상 독자 지정"
+    ],
+    [
+     "3단계",
+     "최종 문맥 검수 및 어휘 수정",
+     "자연스러운 표현으로 교정"
+    ]
+   ]
+  },
+  {
+   "id": "n011",
+   "type": "PARAGRAPH",
+   "text": "먼저 1단계에서는 번역하려는 원문에 오탈자가 없는지 확인하고, AI가 오해할 만한 과도하게 복잡한 수식어는 미리 간결하게 다듬어 줍니다. 다음 2단계에서는 툴의 입력창이나 프롬프트에 앞서 언급한 대상 독자와 목적을 명시한 뒤 초벌 번역을 돌려요. 이 순서를 습관화하면 재작업하는 시간을 획기적으로 줄일 수 있어요."
+  },
+  {
+   "id": "n012",
+   "type": "QUOTE",
+   "text": "긴 문단은 의미 단위로 잘게 쪼개어 입력해야 AI가 문맥을 오해할 확률이 낮아져요."
+  },
+  {
+   "id": "n013",
+   "type": "H2",
+   "text": "무심코 저지르기 쉬운 대표적인 실수들과 주의점"
+  },
+  {
+   "id": "n014",
+   "type": "PARAGRAPH",
+   "text": "번역 툴을 다루다 보면 흔히 저지르는 실수가 몇 가지 있어요. 가장 대표적인 것이 민감한 기밀이나 개인정보를 아무 필터 없이 그대로 입력하는 경우입니다. 기업의 내부 문서나 개인정보가 포함된 텍스트를 사용할 때는 퍼블릭 AI 툴의 보안 정책을 확인해야 해요. 보안 설정이 확실한지 점검하는 과정이 반드시 선행되어야 하며, 필요하다면 민감한 고유명사는 가상의 기호로 대체한 뒤 번역을 마친 후 원복하는 방법도 고려해 볼 수 있습니다."
+  },
+  {
+   "id": "n015",
+   "type": "PARAGRAPH",
+   "text": "툴이 뱉어낸 결과물을 그대로 믿기보다, 어색한 숙어 표현이나 고유명사가 제대로 옮겨졌는지 훑어보는 노력이 더해져야 비로소 완성도 높은 결과물이 탄생합니다. 번역은 결국 사람의 손길을 거쳐 완성되는 작업임을 기억하면서, 오늘 배운 내용들을 실제 업무나 외국어 자료 독해에 하나씩 적용해 보시길 바라요."
+  },
+  {
+   "id": "n016",
+   "type": "PARAGRAPH",
+   "text": "여러분은 평소 외국어 자료를 번역할 때 어떤 툴을 주로 활용하시나요?"
+  },
+  {
+   "id": "n017",
+   "type": "PARAGRAPH",
+   "text": "출처: AI블로그, 노나마그넷, 한국스마트컨설팅교육원",
+   "size": "small"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "AI 번역 제대로 쓰는 법: 어색한 문장 피하는 실전 노하우 4가지",
+   "role": "COVER"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "작업 프로세스 도식화",
+   "anchorBlockId": "n015",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "n003",
+   "position": "after_block",
+   "heading": "원문만 덜렁 넣는 습관부터 고쳐야 하는 이유",
+   "near": "지난 편에서 다룬 영상 대본 및 자막 만들기 과정처럼, AI를 쓸 때는 명확한 지시가 성패를 갈라요. 단순히 텍스트만 넣으면 AI 번역 제대로 쓰는 법의 핵심을 놓치기 쉽습니다.",
+   "alt": "비즈니스 이메일 번역 및 작성",
+   "ko": "현대적인 한국의 밝은 카페 창가 자리에서 30대 한국인 직장인이 원목 테이블 위에 놓인 스마트폰을 바라보고 있다. 스마트폰 화면에는 AI 번역 툴에 '20대 직장인을 위한 마케팅 이메일'이라는 목적과 어조가 명시된 프롬프트와 원문 텍스트가 입력되어 있다. 테이블 위에는 검은색 무선 키보드 하나와 김이 모르는 따뜻한 아메리카노 하얀색 머그컵 한 개가 나란히 놓여 있다. 오후의 부드러운 자연광이 창문을 통해 비쳐 들어와 테이블 위를 따뜻하게 감싸는 분위기이다. 카메라 위치는 스마트폰 화면이 정면으로 보이도록 테이블 높이에서 40cm 거리로 맞추어져 있다.",
+   "v": 2,
+   "subject": "AI 번역 프롬프트와 타겟 독자 설정 내용이 적힌 스마트폰 화면",
+   "en": "A 30-year-old Korean office worker in a modern, bright Korean cafe by the window looks at a smartphone placed on a wooden table. The smartphone screen displays an AI translation tool with prompt instructions specifying a marketing email for employees in their twenties and the source text. Next to it, a single black wireless keyboard and one white mug of warm Americano with steam are placed side by side. Soft afternoon natural light streams through the window, warmly illuminating the table. The camera is positioned at table height, 40cm away, capturing the smartphone screen directly from the front."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "n008",
+   "position": "after_block",
+   "heading": "초벌 번역부터 최종 다듬기까지 거치는 3단계 순서",
+   "near": "실무에서 만족스러운 결과를 얻으려면 한 번에 긴 문서를 통째로 돌리기보다 단계를 나누는 편이 훨씬 유리합니다. 복잡한 문장은 의미 단위로 잘게 쪼개어 초벌 번역을 거치게 만드는 것이 요령이죠.",
+   "alt": "문서 번역 및 텍스트 분할 작업",
+   "ko": "깔끔한 흰색 종이 노트 위에 연필로 정교하게 그려진 실물 크기의 세밀한 연필 스케치이다. 노트 상단부터 세 개의 가로 칸으로 나뉘어 첫 번째 칸에는 긴 영문장이, 두 번째 칸에는 의미 단위로 사선 기호로 잘게 쪼개진 문장들이, 세 번째 칸에는 다듬어진 한국어 번역 초벌 문장이 연필 선으로 적혀 있다. 노트 옆에는 깎아 놓은 연필 한 자루가 비스듬하게 놓여 있다. 조명은 위에서 아래로 부드럽게 떨어져 연필 스케치의 음영을 선명하게 보여준다. 카메라 위치는 노트 바로 위 30cm 거리에서 전체 페이지가 수평으로 담기도록 촬영된 앵글이다.",
+   "v": 2,
+   "subject": "긴 문장이 의미 단위로 쪼개져 3단계로 나뉜 수작업 메모장",
+   "style": "스케치",
+   "en": "A detailed life-sized pencil sketch meticulously drawn on a clean white paper notebook. The notebook is divided into three horizontal sections from top to bottom: the first section shows a long English sentence, the second shows sentences broken down into meaning units with slash marks, and the third shows drafted Korean translations, all written in fine pencil lines. A single sharpened pencil lies diagonally next to the notebook. Lighting falls softly from above, clearly defining the shading of the pencil sketch. The camera angle is positioned 30cm directly above the notebook to capture the entire page horizontally."
+  }
+ ]
+}

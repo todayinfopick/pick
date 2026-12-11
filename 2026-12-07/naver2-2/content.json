@@ -1,0 +1,196 @@
+{
+ "schemaVersion": 1,
+ "platform": "naver",
+ "blogName": "알뜰한 오늘",
+ "category": "혜택·지원",
+ "title": "퇴직연금 금리 비교, 인터넷은행 3사 조건과 500조 시장 진출",
+ "tags": [
+  "퇴직연금",
+  "인터넷전문은행",
+  "퇴직연금금리",
+  "카카오뱅크퇴직연금",
+  "케이뱅크퇴직연금",
+  "토스뱅크퇴직연금",
+  "퇴직연금수수료"
+ ],
+ "blocks": [
+  {
+   "id": "n001",
+   "type": "PARAGRAPH",
+   "text": "카카오뱅크, 케이뱅크, 토스뱅크 등 인터넷전문은행 3사가 모두 500조 원 규모의 퇴직연금 시장에 진출했습니다. 기존 금융사와는 다른 모바일 기반의 접근성과 3%대 금리 조건을 내세우면서 직장인들의 관심이 집중되는 모습인데요. 다만 은행마다 공급하는 상품의 만기와 금리, 접근 방식에 차이가 있어 세밀하게 따져보고 유리한 선택지를 골라야 합니다. 인터넷전문은행들의 퇴직연금 상품 진출에 따른 예적금 금리 혜택과 수수료 구조를 자세히 비교해 드릴게요.",
+   "marks": [
+    "퇴직연금"
+   ]
+  },
+  {
+   "id": "n002",
+   "type": "H2",
+   "text": "인터넷은행 3사의 퇴직연금 정기예금 금리와 만기 조건은 어떻게 다를까",
+   "align": "center"
+  },
+  {
+   "id": "n003",
+   "type": "PARAGRAPH",
+   "text": "가장 궁금해하시는 부분은 각 인터넷은행이 제시하는 구체적인 예금 금리와 가입 기간 조건일 겁니다. 현재 인터넷전문은행들은 직접 퇴직연금 사업자로 등록하기보다, 기존 퇴직연금 사업자에게 적립금 운용 상품인 정기예금을 공급하는 형태로 시장에 참여하고 있습니다."
+  },
+  {
+   "id": "n004",
+   "type": "PARAGRAPH",
+   "text": "• 토스뱅크는 12개월 만기 연 3.75%, 24개월과 36개월 만기 연 3.50%의 금리로 '토스뱅크 퇴직연금 정기예금'을 공급하고 있어요."
+  },
+  {
+   "id": "n005",
+   "type": "PARAGRAPH",
+   "text": "• 케이뱅크는 최고 연 3.89% 수준의 금리를 제공하는 정기예금 상품을 선보이며 금리 우위를 노리는 중입니다."
+  },
+  {
+   "id": "n006",
+   "type": "PARAGRAPH",
+   "text": "• 카카오뱅크 역시 확정급여형(DB)과 확정기여형(DC), 개인형퇴직연금(IRP)에서 활용할 수 있는 정기예금을 다수의 증권 및 보험사와 제휴해 공급하고 있어요."
+  },
+  {
+   "id": "n007",
+   "type": "PARAGRAPH",
+   "text": "• 각 은행별로 주력하는 만기 구간과 우대 적용 금리가 다르므로 본인의 은퇴 자산 운용 기간에 맞춰 선택하는 것이 유리합니다."
+  },
+  {
+   "id": "n008",
+   "type": "QUOTE",
+   "text": "인터넷전문은행의 퇴직연금용 정기예금은 기존 은행권 대비 기동성과 금리 경쟁력을 내세우고 있으나, 제휴사를 거치는 구조적 차이를 이해해야 해요."
+  },
+  {
+   "id": "n009",
+   "type": "HIGHLIGHT",
+   "text": "최대 1억 원까지 예금자보호법이 적용되는 상품인지 제휴 금융사를 통해 반드시 확인하세요."
+  },
+  {
+   "id": "n010",
+   "type": "H2",
+   "text": "수수료 구조와 비대면 계좌 관리에서 얻는 실질적인 혜택",
+   "align": "center"
+  },
+  {
+   "id": "n011",
+   "type": "PARAGRAPH",
+   "text": "퇴직연금은 장기간 자금을 묶어두는 상품 특성상 수수료 구조가 수익률에 적지 않은 영향을 미칩니다. 온라인 및 모바일 기반으로 성장한 인터넷전문은행들의 참전은 기존 금융권의 수수료 인하 경쟁까지 유도하고 있는 상황이에요."
+  },
+  {
+   "id": "n012",
+   "type": "PARAGRAPH",
+   "text": "• IRP나 DC형 계좌를 운용할 때 부과되는 운용관리 수수료와 자산관리 수수료는 금융회사별로 차이가 큽니다."
+  },
+  {
+   "id": "n013",
+   "type": "PARAGRAPH",
+   "text": "• 비대면 채널을 통해 가입하거나 인터넷뱅킹을 활용할 경우 영업점 창구 대비 수수료가 면제되거나 대폭 할인되는 구조를 적극 활용해야 해요."
+  },
+  {
+   "id": "n014",
+   "type": "PARAGRAPH",
+   "text": "• 최근 금융당국과 시중은행들이 비대면 계좌전환 서비스나 수수료 인하에 나서면서, 인터넷은행들의 진출과 맞물려 가입자들의 비용 부담이 점차 줄어드는 추세입니다."
+  },
+  {
+   "id": "n015",
+   "type": "PARAGRAPH",
+   "text": "• 장기 복리 효과를 누려야 하는 연금 계좌 특성상, 미세한 수수료 차이도 수십 년 뒤에는 큰 자산 격차로 이어질 수 있음을 기억해야 해요."
+  },
+  {
+   "id": "n016",
+   "type": "PARAGRAPH",
+   "text": "• 적립금 규모와 본인의 납입 주체(회사 혹은 개인)에 따라 적용되는 수수료율을 개별 플랫폼에서 대조해 보는 것이 좋습니다."
+  },
+  {
+   "id": "n017",
+   "type": "HIGHLIGHT",
+   "text": "영업점에서 오프라인으로 개설한 계좌라면 온라인 계좌전환 서비스를 통해 수수료 부담을 낮출 수 있는지 먼저 알아보세요."
+  },
+  {
+   "id": "n018",
+   "type": "PARAGRAPH",
+   "text": "수수료 절감 효과는 장기 투자를 할수록 유리하게 작용합니다.",
+   "marks": [
+    "수수료 절감 효과"
+   ]
+  },
+  {
+   "id": "n019",
+   "type": "H2",
+   "text": "내게 맞는 인터넷은행 퇴직연금 상품을 고르는 실전 기준",
+   "align": "center"
+  },
+  {
+   "id": "n020",
+   "type": "PARAGRAPH",
+   "text": "인터넷전문은행들이 공급하는 정기예금과 연계된 퇴직연금 상품 중에서 어떤 것을 골라야 할지 고민이 깊어질 수밖에 없는데요. 단순히 금리 숫자만 쫓기보다 전체적인 자산 관리의 편의성과 포트폴리오 다변화를 함께 고려해야 합니다."
+  },
+  {
+   "id": "n021",
+   "type": "PARAGRAPH",
+   "text": "• 확정급여형(DB), 확정기여형(DC), 개인형 IRP 등 본인이 가입한 퇴직연금 제도에 따라 선택할 수 있는 인터넷은행 상품의 가입 경로가 제한될 수 있어요."
+  },
+  {
+   "id": "n022",
+   "type": "PARAGRAPH",
+   "text": "• 주거래 금융기관과의 연계성이나 향후 직접 퇴직연금 사업자 라이선스를 확대할 인터넷은행들의 로드맵을 지켜보는 것도 방법입니다."
+  },
+  {
+   "id": "n023",
+   "type": "PARAGRAPH",
+   "text": "• 소액부터 유연하게 인출하거나 일부 분할 운용이 가능한 상품 설계 특징을 살펴봐야 실수가 없어요."
+  },
+  {
+   "id": "n024",
+   "type": "PARAGRAPH",
+   "text": "• 원리금보장 상품 위주로 안전하게 가겠다면 각 은행이 제시하는 만기별 금리 확정 조건을 면밀히 대조해 보세요."
+  },
+  {
+   "id": "n025",
+   "type": "PARAGRAPH",
+   "text": "금리 조건과 만기 구조를 따져보는 핵심 기준.",
+   "marks": [
+    "금리 조건",
+    "만기 구조"
+   ]
+  },
+  {
+   "id": "n026",
+   "type": "PARAGRAPH",
+   "text": "여러분은 향후 인터넷전문은행이 직접 퇴직연금 사업자로 전면 진출할 때 기존 대형 금융사의 대항마가 될 수 있다고 보시나요?"
+  },
+  {
+   "id": "n027",
+   "type": "PARAGRAPH",
+   "text": "출처: 금융감독원, 금융투자협회, 뉴스드림, 이데일리",
+   "size": "small"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "퇴직연금 금리 비교, 인터넷은행 3사 조건과 500조 시장 진출",
+   "role": "COVER"
+  },
+  {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mxces7w7.png",
+   "anchorBlockId": "n003",
+   "position": "after_block",
+   "provenance": "AI"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "n001",
+   "position": "after_block",
+   "heading": "",
+   "near": "카카오뱅크, 케이뱅크, 토스뱅크 등 인터넷전문은행 3사가 모두 500조 원 규모의 퇴직연금 시장에 진출했습니다. 기존 금융사와는 다른 모바일 기반의 접근성과 3%대 금리 조건을 내세우면서 직장인들의 관심이 집중되는 ",
+   "alt": "스마트폰으로 금융 상품을 확인하는 모습",
+   "ko": "퇴직연금 금리 비교, 인터넷은행 3사 조건과 500조 시장 진출 주제에 맞춰, 밝은 실내 책상 위에 놓인 최신 스마트폰 화면을 정면에서 30cm 거리로 촬영했습니다. 스마트폰 화면에는 인터넷전문은행의 모바일 앱 인터페이스가 실행되어 있으며, 퇴직연금 정기예금의 3%대 금리와 12개월 만기 조건이 깔끔한 그래프와 텍스트로 표시되어 있습니다. 화면 주변에는 아무런 글자나 로고, 워터마크가 없고, 배경은 심플한 화이트 톤의 현대적인 사무실 책상 위입니다. 부드러운 주간 자연광이 창밖에서 들어와 스마트폰 액정 화면에 은은한 반사를 만들고 차분한 분위기를 연출합니다.",
+   "v": 2,
+   "subject": "스마트폰 화면에 표시된 퇴직연금 3%대 금리 비교 화면",
+   "en": "For the topic of severance pension interest rate comparison, internet-exclusive bank conditions, and the 500 trillion won market entry, a modern smartphone screen displaying retirement pension 3% interest rate comparison is photographed from the front at a 30cm distance on a bright indoor desk. The smartphone screen displays an internet bank's mobile app interface, showing retirement pension fixed deposit interest rates in the 3% range and a 12-month maturity condition in clean graphs and text. There are no letters, numbers, signs, logos, or watermarks anywhere in the image. The background is a simple white-toned modern office desk. Soft daytime natural light enters from a window, creating a subtle reflection on the smartphone screen and producing a calm atmosphere."
+  }
+ ]
+}

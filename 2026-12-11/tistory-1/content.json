@@ -1,0 +1,216 @@
+{
+ "schemaVersion": 1,
+ "platform": "tistory",
+ "blogName": "티스토리",
+ "category": "생산성 • 자동화",
+ "title": "한글 워드 단축키 모음 자주 쓰는 15가지로 문서 작업 시간 반으로 줄이는 법",
+ "tags": [
+  "한글 워드 단축키 모음",
+  "한글 단축키",
+  "워드 단축키",
+  "문서작성 팁",
+  "업무 자동화",
+  "생산성 팁",
+  "오피스 꿀팁"
+ ],
+ "blocks": [
+  {
+   "id": "b001",
+   "type": "PARAGRAPH",
+   "text": "지루하게 마우스로 메뉴를 찾아 헤매던 지난날의 기억을 떠올려보세요. 문서 하나를 끝내려면 손목이 뻐근해질 정도로 마우스를 쉴 새 없이 움직여야 했습니다. 누군가는 칼퇴근을 하는데, 나는 왜 야근을 도맡아 하는지 한탄했던 적이 다들 한 번쯤은 있을 겁니다. 주변을 둘러보면 똑같은 양식을 만드는데도 누구는 눈 깜짝할 사이에 문서를 뚝딱 완성해 내더라고요. 그 비법은 다른 게 아니라 손가락 끝에서 움직이는 작은 키 조합에 숨어 있었습니다."
+  },
+  {
+   "id": "b002",
+   "type": "PARAGRAPH",
+   "text": "지난 편에서 다루었던 한글 워드 찾아 바꾸기 기능을 활용해 불필요한 띄어쓰기와 기호를 순식간에 지워냈던 기억이 나나요? 그 작업을 거쳐 깔끔해진 본문을 이제 더 빠르게 다듬어갈 차례입니다. 마우스 클릭 세 번을 키보드 타자 한 번으로 끝내주는 마법 같은 순간을 지금부터 시작합니다. 처음 접하는 분들도 화면을 보며 그대로 따라 할 수 있도록 가장 손이 자주 가는 핵심 기능만 추렸습니다."
+  },
+  {
+   "id": "b003",
+   "type": "H2",
+   "text": "마우스 손을 떼는 순간 작업 속도가 두 배로 빨라지는 이유"
+  },
+  {
+   "id": "b004",
+   "type": "PARAGRAPH",
+   "text": "수많은 기능 중에서도 실제로 가장 많이 쓰이는 한글 워드 단축키 모음 핵심 15가지를 제대로 익혀두면 작업 능률이 완전히 달라집니다. 글자 모양을 바꾸거나 문단을 정렬할 때 매번 상단 메뉴바를 클릭하던 버릇을 과감히 버려야 하죠. 자판 위에서 손가락이 바쁘게 움직일수록 모니터 속 문서 완성 시각은 점점 앞당겨집니다.",
+   "marks": [
+    "한글 워드 단축키 모음"
+   ]
+  },
+  {
+   "id": "b005",
+   "type": "PARAGRAPH",
+   "text": "단축키를 접하는 분들이 가장 흔하게 하는 실수는 모든 키를 한꺼번에 꽉 움켜쥐듯 누르거나 순서를 헷갈리는 점입니다. 예를 들어 글자 크기를 키우는 기능을 쓸 때 조합을 반대로 누르거나 엉뚱한 키를 누르기 일쑤죠. 이럴 때는 숨을 한 번 고르고 자주 쓰는 조합부터 하나씩 몸에 익히는 게 훨씬 유리합니다."
+  },
+  {
+   "id": "b006",
+   "type": "TABLE",
+   "headers": [
+    "구분",
+    "자주 쓰는 기능",
+    "키보드 조합 (한글/워드 공통 및 주요 기능)"
+   ],
+   "rows": [
+    [
+     "서식",
+     "글자 크기 키우기/줄이기",
+     "Alt + Shift + '>' / '<' (한글) 또는 Ctrl + Shift + '>' / '<' (워드)"
+    ],
+    [
+     "정렬",
+     "가운데/양쪽 정렬",
+     "Ctrl + Shift + C / Ctrl + Alt + A"
+    ],
+    [
+     "편집",
+     "찾기 및 바꾸기",
+     "Ctrl + F / Ctrl + H"
+    ],
+    [
+     "이동",
+     "문서 맨 위/아래로",
+     "Ctrl + PageUp / Ctrl + PageDown"
+    ],
+    [
+     "실행",
+     "이전 작업 취소/다시 실행",
+     "Ctrl + Z / Ctrl + Y"
+    ]
+   ]
+  },
+  {
+   "id": "b007",
+   "type": "HIGHLIGHT",
+   "text": "자주 쓰는 조합을 손에 익히겠다고 하루에 수십 개를 외우려 하지 말고, 오늘 당장 쓸 것 3개만 골라 포스트잇에 적어두고 시작해 보세요."
+  },
+  {
+   "id": "b008",
+   "type": "H2",
+   "text": "서식과 편집을 지배하는 필수 조합으로 기초 다지기"
+  },
+  {
+   "id": "b009",
+   "type": "PARAGRAPH",
+   "text": "문서의 뼈대를 세우고 세부적인 모양새를 다듬을 때 가장 먼저 손이 가는 항목이 바로 서식 관련 키들입니다. 제목을 돋보이게 만들고 본문 줄 간격을 맞추는 과정에서 이 조합들을 모르면 또다시 마우스에 손이 가기 마련이거든요. 한글 워드 단축키 모음 중에서도 이 기초 영역만 탄탄하게 다져놔도 전체적인 작업 호흡이 끊기지 않고 물 흐르듯 이어집니다.",
+   "marks": [
+    "한글 워드 단축키 모음"
+   ]
+  },
+  {
+   "id": "b010",
+   "type": "PARAGRAPH",
+   "text": "가장 대표적인 예로 글자에 강조를 넣을 때 쓰는 진하게 설정이나 밑줄 긋기를 들 수 있어요. 마우스로 드래그해서 상단 아이콘을 누르는 대신 해당 단어나 문단에 커서를 두고 가볍게 눌러주면 끝입니다. 여기서 초보자들이 자주 하는 또 다른 실수는 전체 선택을 잘못하여 엉뚱한 곳의 서식을 다 깨버리는 상황입니다.",
+   "marks": [
+    "진하게"
+   ]
+  },
+  {
+   "id": "b011",
+   "type": "QUOTE",
+   "text": "문서를 수정할 때는 전체를 한 번에 바꾸려 하지 말고 수정할 영역만 정확히 지정하는 습관이 실수를 줄이는 지름길이에요."
+  },
+  {
+   "id": "b012",
+   "type": "PARAGRAPH",
+   "text": "• 글자 모양을 바꿀 때는 Ctrl + D(워드)나 Alt + L(한글)을 눌러 대화상자를 띄우는 게 편합니다."
+  },
+  {
+   "id": "b013",
+   "type": "PARAGRAPH",
+   "text": "• 복사(Ctrl + C)와 붙여넣기(Ctrl + V)는 두말할 필요도 없는 전 국민의 필수품이죠."
+  },
+  {
+   "id": "b014",
+   "type": "PARAGRAPH",
+   "text": "• 서식만 복사해서 그대로 입히고 싶을 때는 서식 복사 기능을 단축키로 지정해 두면 한결 수월합니다."
+  },
+  {
+   "id": "b015",
+   "type": "H2",
+   "text": "표와 창을 자유자재로 다루며 전문가처럼 마무리하기"
+  },
+  {
+   "id": "b016",
+   "type": "PARAGRAPH",
+   "text": "문서 작업을 하다 보면 표를 만들고 칸을 나누거나 여러 개의 창을 동시에 띄워두고 비교해야 할 순간이 반드시 찾아옵니다. 이때 마우스로 일일이 선을 늘리고 칸을 조절하려면 은근히 신경이 쓰이고 시간도 꽤 많이 잡아먹거든요. 한글 워드 단축키 모음의 마지막 단계인 표 다루기와 화면 제어 기술이 바로 이럴 때 빛을 발합니다.",
+   "marks": [
+    "한글 워드 단축키 모음"
+   ]
+  },
+  {
+   "id": "b017",
+   "type": "PARAGRAPH",
+   "text": "줄을 추가하고 칸의 크기를 미세하게 조절하는 요령을 터득하고 나면 보고서 퀄리티가 눈에 띄게 깔끔해져요. 특히 여러 문서를 동시에 열어두고 내용을 대조할 때 창을 전환하는 요령을 알면 작업 속도가 비약적으로 뛰어오릅니다. 이 대목에서 많은 분들이 표 안에서 셀 이동을 할 때 마우스를 클릭하는데, 방향키나 탭 키를 활용하면 손가락을 키보드에서 뗄 필요가 없습니다."
+  },
+  {
+   "id": "b018",
+   "type": "PARAGRAPH",
+   "text": "• 표 안에서 다음 칸으로 넘어갈 때는 Tab 키를, 이전 칸으로 갈 때는 Shift + Tab을 누르면 아주 편해요."
+  },
+  {
+   "id": "b019",
+   "type": "PARAGRAPH",
+   "text": "• 작성 중인 창을 빠르게 닫거나 새로운 창을 열 때는 Alt + F4나 Ctrl + N을 적극적으로 활용해 보세요."
+  },
+  {
+   "id": "b020",
+   "type": "PARAGRAPH",
+   "text": "• 작업이 끝난 후 저장(Ctrl + S)을 습관화하는 것만이 돌발 상황에서 내 문서를 지키는 유일한 방법입니다."
+  },
+  {
+   "id": "b021",
+   "type": "PARAGRAPH",
+   "text": "다음 편에서는 동일한 기본 양식에 이름과 주소만 바꿔서 수십 장을 순식간에 찍어내는 한글 워드 메일 머지 활용법을 자세히 풀어보겠습니다.",
+   "marks": [
+    "한글 워드 메일 머지"
+   ]
+  },
+  {
+   "id": "b022",
+   "type": "PARAGRAPH",
+   "text": "출처: 마이크로소프트 오피스 공식 문서 및 한글과컴퓨터 사용자 가이드",
+   "size": "small"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "한글 워드 단축키 모음 자주 쓰는 15가지로 문서 작업 시간 반으로 줄이는 법",
+   "role": "COVER"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "단축키 활용 요약",
+   "anchorBlockId": "b007",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "b003",
+   "position": "after_block",
+   "heading": "마우스 손을 떼는 순간 작업 속도가 두 배로 빨라지는 이유",
+   "near": "마우스 손을 떼는 순간 작업 속도가 두 배로 빨라지는 이유",
+   "alt": "문서 작업을 하며 키보드를 치는 손 모습",
+   "ko": "한글 워드 단축키 모음 주제에 맞춰, 한국의 한 사무실 책상 위에서 키보드 자판 위에 노란색 정사각형 포스트잇 한 장이 올려져 있는 모습이다. 포스트잇은 키보드 우측 상단에 가볍게 붙어 있고, 주변에는 검은색 기계식 키보드와 은은한 주광색 책상 스탠드 불빛이 비친다. 오후 늦은 시간의 차분한 분위기 속에서 키보드를 누르는 사무실 직원의 손이 옆에 살짝 보인다. 카메라 위치는 책상 위에서 45도 각도로 내려다보는 구도로 촬영되었다.",
+   "v": 2,
+   "subject": "키보드 위에 올려진 노란색 포스트잇",
+   "en": "A yellow square sticky note placed on top of a keyboard on an office desk in Korea, fitting the theme of Hangul word shortcuts. The sticky note is lightly attached to the upper right of the keyboard, surrounded by a black mechanical keyboard and soft warm light from a desk lamp. A worker's hand is visible nearby in a calm late afternoon atmosphere. The camera is positioned at a 45-degree angle looking down at the desk."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "b008",
+   "position": "after_block",
+   "heading": "서식과 편집을 지배하는 필수 조합으로 기초 다지기",
+   "near": "서식과 편집을 지배하는 필수 조합으로 기초 다지기",
+   "alt": "깔끔하게 정리된 책상 위 노트북 화면",
+   "ko": "한글 워드 단축키 모음 주제에 맞춰, 한국의 밝은 사무실 창가 책상 앞에서 문서 작업을 하는 한국인 직원의 손이 키보드 위에서 움직이는 모습이다. 모니터에는 워드 문서의 본문 서식이 깔끔하게 정렬되어 있고, 그 앞 키보드 위에 놓인 손은 부드럽게 자판을 누르고 있다. 창밖으로는 늦오후의 자연광이 부드럽게 들어오고 책상 위에는 마우스 한 개와 작은 유리 물컵이 나란히 놓여 있다. 카메라 위치는 키보드 측면 30cm 거리에서 손과 모니터 하단을 향해 잡았다.",
+   "v": 2,
+   "subject": "모니터 화면을 보며 타자를 치는 한국인 직원의 손",
+   "en": "A Korean office worker's hands typing on a keyboard while looking at a monitor screen at a desk near a window in a bright Korean office, fitting the theme of Hangul word shortcuts. The monitor displays neatly aligned document formatting, and the hands on the keyboard gently press the keys. Soft natural late afternoon light streams in from the window, and a single mouse and a small glass of water sit neatly on the desk. The camera is positioned 30cm away from the side of the keyboard, focusing on the hands and the bottom of the monitor."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "schemaVersion": 1,
+ "platform": "naver",
+ "blogName": "남다른 오늘",
+ "category": "오늘의 이슈",
+ "title": "\"내 통장에 150만 원이 더 찍힌다고?\" 12월 안에 끝내야 하는 절세계좌 연말정산 팁",
+ "tags": [
+  "절세계좌",
+  "연말정산",
+  "연금저축",
+  "IRP",
+  "ISA계좌",
+  "13월의월급",
+  "세액공제"
+ ],
+ "blocks": [
+  {
+   "id": "n001",
+   "type": "PARAGRAPH",
+   "text": "12월이 되면 직장인의 가장 큰 관심사는 단연 다가올 연말정산과 '13월의 월급'입니다. 통장에 찍히는 환급액을 조금이라도 더 늘리기 위해 이맘때쯤 각종 금융 상품과 공제 제도를 알아보는 분위기입니다. 어떤 사람은 연금저축만 채우고 끝내도 충분하다고 말하고, 어떤 사람은 IRP까지 더해야 한다며 의견이 엇갈립니다. 과연 남은 기간 동안 어떤 계좌에 얼마를 넣어야 세금을 가장 많이 돌려받을 수 있을까요?"
+  },
+  {
+   "id": "n002",
+   "type": "PARAGRAPH",
+   "text": "결론부터 말씀드립니다. 올해 연말정산에서 환급액을 극대화하는 핵심은 절세계좌인 연금저축과 IRP에 12월 31일 전까지 얼마를 어떻게 배분해 넣느냐에 달렸습니다. 실제로 이 시기에는 국세청 연말정산 미리보기 서비스를 통해 본인의 예상 세액을 가늠해 보고, 부족한 공제액을 채우기 위해 증권사나 은행 앱을 열어보게 됩니다.",
+   "marks": [
+    "절세계좌"
+   ]
+  },
+  {
+   "id": "n003",
+   "type": "H2",
+   "text": "\"연금저축에만 다 넣으면 끝?\" 많이 헷갈리는 세액공제 한도 구조"
+  },
+  {
+   "id": "n004",
+   "type": "PARAGRAPH",
+   "text": "주변에서 연금계좌에 돈을 넣으면 세금을 돌려받는다는 이야기를 듣고 무작정 연금저축에 목돈을 넣는 이들이 있습니다. 하지만 세법상 정해진 공제 한도 구조를 정확히 모르면 기대했던 만큼의 환급을 받지 못해 당황스럽습니다. 연금저축계좌 단독으로는 연간 최대 600만 원까지만 세액공제 대상 납입액으로 인정됩니다."
+  },
+  {
+   "id": "n005",
+   "type": "PARAGRAPH",
+   "text": "만약 이 한도를 넘어 더 큰 절세 혜택을 노린다면 개인형퇴직연금(IRP) 계좌를 함께 활용해 연간 총 900만 원까지 한도를 끌어올려야 합니다. 구체적인 실행 순서로는 먼저 연금저축계좌에 600만 원을 채운 뒤, 남은 300만 원을 IRP에 추가로 납입하는 방식을 취합니다. IRP는 안전자산 비중을 30% 이상 채워야 하는 등 운용 시 주의점이 있으니 이 점도 미리 살펴두는 편이 좋습니다. 총급여 5,500만 원 이하인 직장인이라면 지방소득세를 포함해 16.5%의 공제율이 적용되어 900만 원을 채웠을 때 최대 148만 5,000원을 돌려받을 수 있습니다. 총급여가 5,500만 원을 넘는다면 13.2%의 공제율로 최대 118만 8,000원까지 세액공제를 받습니다."
+  },
+  {
+   "id": "n006",
+   "type": "H2",
+   "text": "ISA 만기 자금까지 동원해 공제 한도를 추가로 늘리는 방법"
+  },
+  {
+   "id": "n007",
+   "type": "PARAGRAPH",
+   "text": "이미 연금저축과 IRP 한도를 꽉 채웠거나 추가로 더 강력한 절세 수단을 찾는다면 개인종합자산관리계좌(ISA) 만기 자금을 눈여겨볼 필요가 있습니다."
+  },
+  {
+   "id": "n008",
+   "type": "PARAGRAPH",
+   "text": "의무가입 기간 3년이 지난 ISA 계좌의 만기 자금을 연금저축이나 IRP 계좌로 전환하면, 전환 금액의 10%에 해당하는 금액을 추가로 세액공제 한도에 더해줍니다. 기존 연금계좌 한도 900만 원에 ISA 전환분까지 더해지면 최대 1,200만 원까지 공제 대상이 확대되는 셈입니다. 다만 이 혜택을 받으려면 ISA 만기 후 60일 이내에 연금계좌로 이전해야 하니 일정을 면밀하게 따져봐야 합니다. 은행이나 증권사 방문 또는 모바일 앱을 통해 만기 해지 신청을 할 때 연금계좌 이전 신청을 동시에 진행하면 번거로움을 줄일 수 있습니다. 당장 목돈이 없더라도 평소에 ISA 계좌를 만들어 두면 연간 납입한도가 이월되거나 비과세 혜택을 챙기는 발판이 되므로 많은 투자자들이 연말마다 계좌를 정비합니다."
+  },
+  {
+   "id": "n009",
+   "type": "HIGHLIGHT",
+   "text": "연말정산 연금계좌 납입은 12월 31일 자정이 아니라 금융사별로 정해진 영업 마감 시각이나 시스템 종료 전에 완료되어야 안전합니다. 은행 영업시간 내에 송금하거나 인터넷뱅킹을 이용할 때도 마감 직전에는 접속량이 몰리므로, 가급적 며칠 여유를 두고 미리 입금해 두는 것이 실수를 막는 방법입니다."
+  },
+  {
+   "id": "n010",
+   "type": "H2",
+   "text": "자금 상황과 환급액 저울질하기, 무조건 채우는 게 능사일까"
+  },
+  {
+   "id": "n011",
+   "type": "PARAGRAPH",
+   "text": "절세계좌가 13월의 월급을 만들어주는 효자 상품인 것은 분명하지만, 무리해서 목돈을 묶어두는 것에 대해 우려하는 목소리도 적지 않습니다. 연금계좌와 IRP는 노후를 대비하기 위한 장기 상품이라 55세 이전에는 중도해지 시 세액공제를 받았던 금액과 운용 수익에 대해 16.5%의 기타소득세가 부과됩니다. 특히 IRP는 법정 사유가 아니면 중간에 돈을 빼기 까다로워서 당장 내년 전세 보증금이나 목돈 지출이 예정된 사람에게는 부담이 될 수 있습니다."
+  },
+  {
+   "id": "n012",
+   "type": "PARAGRAPH",
+   "text": "그래서 전문가들은 무작정 한도를 채우기보다 본인의 결정세액과 현금 흐름을 먼저 확인하라고 조언합니다. 낼 세금이 애초에 적은 직장인이라면 한도를 다 채워도 돌려받을 세금이 없어 돈만 묶이는 결과를 낳습니다. 당장의 현금 유동성과 다가올 세금 환급액 사이에서 나만의 최적 납입 금액을 찾는 지혜가 필요한 시점입니다. 연말이 가기 전에 나의 소득 수준과 납입 여력을 세밀하게 살펴보며 알찬 절세 계획을 세워보시길 바랍니다."
+  },
+  {
+   "id": "n013",
+   "type": "PARAGRAPH",
+   "text": "올해 남은 기간 동안 여러분은 연금계좌와 ISA 중 어떤 쪽에 더 비중을 두고 연말을 마무리하실 계획인가요?"
+  },
+  {
+   "id": "n014",
+   "type": "PARAGRAPH",
+   "text": "출처: 한국경제, 인더뉴스",
+   "size": "small"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "\"내 통장에 150만 원이 더 찍힌다고?\" 12월 안에 끝내야 하는 절세계좌 연말정산 팁",
+   "role": "COVER"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "절세계좌 활용 요약",
+   "anchorBlockId": "n012",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "n002",
+   "position": "after_block",
+   "heading": "",
+   "near": "결론부터 말씀드립니다. 올해 연말정산에서 환급액을 극대화하는 핵심은 절세계좌인 연금저축과 IRP에 12월 31일 전까지 얼마를 어떻게 배분해 넣느냐에 달렸습니다. 실제로 이 시기에는 국세청 연말정산 미리보기 서비스를",
+   "alt": "연말정산 절세계좌 점검하는 직장인 모습",
+   "ko": "12월 말의 겨울 오후, 한국의 깔끔한 현대식 거실 안에서 직장인이 스마트폰을 들고 연말정산 환급액을 확인하고 있다. 스마트폰 화면에는 국세청 연말정산 미리보기 서비스의 예상 세액 조회 페이지가 환하게 켜져 있다. 스마트폰 옆에는 따뜻한 아메리카노가 담긴 흰색 도자기 머그잔 하나가 놓여 있다. 창밖으로는 해 질 녘의 차가운 겨울 하늘과 아파트 단지의 불빛이 은은하게 비친다. 카메라 초점은 스마트폰 화면과 기기에 맞춰져 있으며, 자연스러운 실내 조명 아래 차분한 분위기를 자아낸다.",
+   "v": 2,
+   "subject": "12월 연말정산 환급액 조회를 위해 국세청 연말정산 미리보기 서비스 화면을 띄워둔 최신형 스마트폰",
+   "en": "On a cold winter afternoon in late December inside a clean modern living room in South Korea, an office worker holds a smartphone to check year-end tax settlement refunds. The smartphone screen brightly displays the expected tax amount inquiry page of the National Tax Service year-end tax preview service. Next to the smartphone, a single white ceramic mug filled with warm Americano is placed. Outside the window, the cold winter twilight sky and the lights of an apartment complex are softly reflected. The camera focus is sharply set on the smartphone screen and device, creating a calm atmosphere under natural indoor lighting."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "n005",
+   "position": "after_block",
+   "heading": "\"연금저축에만 다 넣으면 끝?\" 많이 헷갈리는 세액공제 한도 구조",
+   "near": "만약 이 한도를 넘어 더 큰 절세 혜택을 노린다면 개인형퇴직연금(IRP) 계좌를 함께 활용해 연간 총 900만 원까지 한도를 끌어올려야 합니다. 구체적인 실행 순서로는 먼저 연금저축계좌에 600만 원을 채운 뒤, 남",
+   "alt": "저축과 세액공제를 상징하는 동전 탑",
+   "ko": "밝은 스탠드 조명이 비추는 하얀 모눈종이 위에 연필로 정교하게 그려진 절세계좌 한도 구조표가 놓여 있다. 종이 위에는 연금저축 600만 원과 IRP 300만 원이라는 한도 숫자가 또렷한 연필 선으로 세밀하게 적혀 있다. 표의 옆 빈 공간에는 12월 31일이라는 마감 날짜가 손글씨 느낌의 연필 스케치로 함께 표현되어 있다. 화면 중앙에는 부드러운 목재 연필 한 자루가 비스듬히 놓여 있어 방금까지 글을 쓰던 느낌을 준다. 그림 전체가 연필의 흑백 음영만으로 차분하고 사실감 있게 그려져 있다.",
+   "v": 2,
+   "subject": "연금저축계좌 600만 원과 IRP 300만 원의 세액공제 한도를 나누어 적은 연필 세밀화",
+   "style": "스케치",
+   "en": "A detailed pencil drawing of a tax-saving account limit structure chart is placed on white grid paper illuminated by a bright desk lamp. On the paper, the limit figures of 6,000,000 won for pension savings and 3,000,000 won for IRP are meticulously written with clear pencil lines. In the blank space beside the chart, the deadline date of December 31 is expressed together in a handwriting-style pencil sketch. A soft wooden pencil is placed diagonally in the center of the screen, giving the impression that it was just being written with. The entire picture is drawn calmly and realistically using only the black and white shading of a pencil."
+  }
+ ]
+}

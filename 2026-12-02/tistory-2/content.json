@@ -1,0 +1,234 @@
+{
+ "schemaVersion": 1,
+ "platform": "tistory",
+ "blogName": "티스토리",
+ "category": "생산성 • 자동화",
+ "title": "KT 냅냅 요금제 월 5만5000원, 데이터 덜 쓰면 최대 1만5000포인트 돌려받는 구조",
+ "tags": [
+  "KT 냅냅",
+  "냅냅 요금제",
+  "KT 5G 요금제",
+  "데이터 포인트 적립",
+  "KT 단일요금제",
+  "5만5000원 요금제",
+  "알뜰 요금제"
+ ],
+ "blocks": [
+  {
+   "id": "b001",
+   "type": "PARAGRAPH",
+   "text": "KT가 월 5만5000원 단일 요금제 '냅냅'을 12월 8일 출시해요. 5G 데이터 무제한이지만, 데이터를 적게 쓴 달에는 사용량에 따라 포인트를 돌려줘요. 월 8GB 미만이면 1만5000포인트까지 받을 수 있어서, 데이터를 덜 쓰는 사람에게 유리한 구조예요. 12월 1일부터 7일까지는 공식 홈페이지에서 사전예약을 받아요.",
+   "marks": [
+    "KT가 월 5만5000원 단일 요금제 '냅냅'을 12월 8일 출시해요."
+   ]
+  },
+  {
+   "id": "b002",
+   "type": "H2",
+   "text": "요금과 기본 조건",
+   "align": "center"
+  },
+  {
+   "id": "b003",
+   "type": "PARAGRAPH",
+   "text": "• 월 5만5000원, 무약정 단일 요금제"
+  },
+  {
+   "id": "b004",
+   "type": "PARAGRAPH",
+   "text": "• 5G 데이터 무제한 (서울경제는 공유데이터 월 50GB 소진 후 최대 200Kbps라고 전했어요)"
+  },
+  {
+   "id": "b005",
+   "type": "PARAGRAPH",
+   "text": "• 영상·부가통화 월 300분"
+  },
+  {
+   "id": "b006",
+   "type": "PARAGRAPH",
+   "text": "• 12월 가입자는 월 4만9900원, 첫 달 요금 전액을 포인트로 환급"
+  },
+  {
+   "id": "b007",
+   "type": "PARAGRAPH",
+   "text": "기사마다 \"무제한\"의 의미가 다르게 적혀 있어서, 가입 전에 약관의 속도 제한 조건을 꼭 확인하세요."
+  },
+  {
+   "id": "b008",
+   "type": "H2",
+   "text": "포인트는 이렇게 쌓여요",
+   "align": "center"
+  },
+  {
+   "id": "b009",
+   "type": "PARAGRAPH",
+   "text": "신청 없이 매월 데이터 사용량에 따라 자동으로 적립되고, 다음 달 1일에 들어와요."
+  },
+  {
+   "id": "b010",
+   "type": "PARAGRAPH",
+   "text": "• 월 8GB 미만: 1만5000포인트"
+  },
+  {
+   "id": "b011",
+   "type": "PARAGRAPH",
+   "text": "• 월 8GB 이상 10GB 미만: 1만4000포인트"
+  },
+  {
+   "id": "b012",
+   "type": "PARAGRAPH",
+   "text": "• 월 120GB 이상: 기본 1000포인트"
+  },
+  {
+   "id": "b013",
+   "type": "PARAGRAPH",
+   "text": "최소 1000포인트, 최대 1만5000포인트예요. 10~120GB 사이 구간은 구간별로 달라진다는 설명만 있고 정확한 금액은 기사에 나오지 않았어요. 걷기 챌린지나 친구 초대 같은 앱 미션으로 추가 적립도 가능해요."
+  },
+  {
+   "id": "b014",
+   "type": "H2",
+   "text": "받은 포인트는 어디에 쓰나",
+   "align": "center"
+  },
+  {
+   "id": "b015",
+   "type": "PARAGRAPH",
+   "text": "냅냅 전용 앱의 포인트 상점에서 네이버페이, 배달의민족, 편의점, 카페 등 51개 브랜드의 기프티쇼 1,000여 종을 살 수 있어요. KT 부가서비스 '토핑' 결제에도 쓸 수 있고, 사용 기한은 1년이에요. 현금으로 돌려받는 구조가 아니라는 점은 알아 두세요."
+  },
+  {
+   "id": "b016",
+   "type": "H2",
+   "text": "처음 가입하면 얹어 주는 것들",
+   "align": "center"
+  },
+  {
+   "id": "b017",
+   "type": "PARAGRAPH",
+   "text": "• 냅냅 멤버스: 가입 후 첫 5개월은 매월 2000포인트, 6개월째 3000포인트, 12개월째 5000포인트"
+  },
+  {
+   "id": "b018",
+   "type": "PARAGRAPH",
+   "text": "• 유·무선 결합 고객은 결합 조건에 따라 월 최대 3000포인트 추가"
+  },
+  {
+   "id": "b019",
+   "type": "PARAGRAPH",
+   "text": "• 12월 프로모션으로 12개월간 매월 1만 포인트 추가 적립"
+  },
+  {
+   "id": "b020",
+   "type": "PARAGRAPH",
+   "text": "• 티빙 광고형 스탠다드, 유튜브 프리미엄 라이트, 구글 AI 플러스(400GB) 중 1종을 12개월 무료로 선택(월 1회 변경 가능)"
+  },
+  {
+   "id": "b021",
+   "type": "H2",
+   "text": "누가 가입할 수 있나",
+   "align": "center"
+  },
+  {
+   "id": "b022",
+   "type": "PARAGRAPH",
+   "text": "19세 이상 내국인 개인 고객이면 되고, 명의당 1회선까지 가입할 수 있어요. 신규, 번호이동, 기존 약정이 끝난 고객 모두 가능해요. 개통은 전용 앱이나 홈페이지에서 e심으로 직접 해요. 인터넷과 TV는 2027년 상반기에 확대할 계획이라고 해요."
+  },
+  {
+   "id": "b023",
+   "type": "H2",
+   "text": "사전예약부터 개통까지 순서",
+   "align": "center"
+  },
+  {
+   "id": "b024",
+   "type": "PARAGRAPH",
+   "text": "1. 12월 1일부터 7일까지 KT 공식 홈페이지에서 사전예약을 해요."
+  },
+  {
+   "id": "b025",
+   "type": "PARAGRAPH",
+   "text": "2. 12월 8일 정식 출시 후 전용 앱이나 홈페이지에서 가입해요."
+  },
+  {
+   "id": "b026",
+   "type": "PARAGRAPH",
+   "text": "3. 심카드 없이 e심으로 셀프 개통해요. e심을 지원하는 단말인지 먼저 확인해야 해요."
+  },
+  {
+   "id": "b027",
+   "type": "PARAGRAPH",
+   "text": "4. 개통 뒤 앱에서 무료로 받을 부가 서비스 1종을 골라요. 월 1회 바꿀 수 있어요."
+  },
+  {
+   "id": "b028",
+   "type": "PARAGRAPH",
+   "text": "5. 매월 1일 앱에서 지난달 사용량 기준 포인트가 들어왔는지 확인해요."
+  },
+  {
+   "id": "b029",
+   "type": "PARAGRAPH",
+   "text": "e심을 쓰지 않는 단말이나 이중 심 설정이 필요한 분은 가입 전에 지원 여부를 알아봐야 해요. 이 부분은 기사에 자세히 나와 있지 않아요. 가입 전에 KT 고객센터나 홈페이지의 단말 지원 목록을 확인하세요."
+  },
+  {
+   "id": "b030",
+   "type": "H2",
+   "text": "월별 실제 부담을 계산해 보면",
+   "align": "center"
+  },
+  {
+   "id": "b031",
+   "type": "PARAGRAPH",
+   "text": "기사에 나온 숫자만으로 단순 계산한 예시예요. 12월 가입 프로모션 요금 월 4만9900원을 기준으로, 데이터를 8GB 미만으로 쓴 달에 1만5000포인트를 받는다고 가정하면 포인트를 현금처럼 쓸 때 실질 부담은 3만4900원 정도예요. 다만 포인트는 기프티쇼 구매나 토핑 결제로만 쓸 수 있고 1년 안에 써야 해서, 쓸 곳이 없으면 가치가 줄어요. 정가 5만5000원 기준으로 하면 같은 계산에서 4만원이에요. 프로모션과 포인트 조건은 바뀔 수 있으니 가입 시점의 공지를 확인하세요."
+  },
+  {
+   "id": "b032",
+   "type": "H2",
+   "text": "가입 전에 꼭 읽을 약관",
+   "align": "center"
+  },
+  {
+   "id": "b033",
+   "type": "PARAGRAPH",
+   "text": "무제한이라는 표현과 공유데이터 50GB 조건이 기사마다 다르게 적혀 있어서, 가입 화면의 상품 설명과 이용약관에서 속도 제한이 걸리는 구간을 확인하세요. 포인트 소멸 기한도 같이 보세요."
+  },
+  {
+   "id": "b034",
+   "type": "H2",
+   "text": "내 사용량으로 따져 보기",
+   "align": "center"
+  },
+  {
+   "id": "b035",
+   "type": "PARAGRAPH",
+   "text": "데이터를 한 달에 8GB도 안 쓰는 분이라면 요금에서 포인트 1만5000원어치를 돌려받는 셈이라 체감 요금이 낮아져요. 반대로 매달 100GB 넘게 쓰는 분은 포인트가 크게 줄어서 무제한 요금제의 장점이 더 커요. KT도 가장 저렴한 요금제는 아니라고 밝혔어요. 알뜰폰 요금제와 비교해서, 내가 실제로 쓰는 데이터량과 포인트 사용처를 기준으로 계산해 보세요."
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "KT 냅냅 요금제 월 5만5000원, 데이터 덜 쓰면 최대 1만5000포인트 돌려받는 구조",
+   "role": "COVER"
+  },
+  {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mx63ax0o.png",
+   "anchorBlockId": "b035",
+   "position": "after_block",
+   "provenance": "AI"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "b007",
+   "position": "after_block",
+   "heading": "요금과 기본 조건",
+   "near": "기사마다 \"무제한\"의 의미가 다르게 적혀 있어서, 가입 전에 약관의 속도 제한 조건을 꼭 확인하세요.",
+   "alt": "요금과 기본 조건",
+   "ko": "현대적인 한국의 밝은 거실 창가에서, 검은색 무광 스마트폰 화면에 월 5만5천원이라는 요금과 5G 데이터 무제한 안내 문구가 선명하게 떠 있다. 스마트폰 옆에는 흰색 머그잔 하나가 놓여 있고, 부드러운 자연광이 화면 위로 비쳐 차분하고 깔끔한 분위기를 만든다. 카메라 위치는 스마트폰 정면에서 50cm 거리의 눈높이 수평 각도이며, 화면이 중앙에 정확히 자리 잡았다. 불필요한 글자나 로고 없이 깔끔한 단색 배경으로 구성되어 있다.",
+   "v": 2,
+   "subject": "스마트폰 화면에 55,000원이라는 요금과 무제한 데이터 안내 문구가 떠 있는 모습",
+   "en": "In a modern and bright living room near a window in South Korea, a matte black smartphone displays a monthly fee of 55,000 won and a 5G unlimited data notice on its screen. A single white mug sits beside the smartphone, and soft natural light illuminates the screen, creating a calm and clean atmosphere. The camera is positioned at eye level, 50 cm away from the front of the smartphone, with the screen centered precisely. The composition features a clean, solid-colored background without any unnecessary text or logos."
+  }
+ ]
+}
