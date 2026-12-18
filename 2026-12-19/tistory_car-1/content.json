@@ -1,0 +1,170 @@
+{
+ "schemaVersion": 1,
+ "platform": "tistory",
+ "blogName": "오늘의 자동차",
+ "category": "신차·출시",
+ "title": "자동차 등록 방법 신차 셀프등록 번호판 영탈까지 직접 하는 법",
+ "tags": [
+  "자동차 등록 방법",
+  "신차 셀프등록",
+  "자동차 등록사업소",
+  "임시운행허가",
+  "취등록세",
+  "자동차 번호판",
+  "신차 출고"
+ ],
+ "blocks": [
+  {
+   "id": "b001",
+   "type": "PARAGRAPH",
+   "text": "새 차를 손에 쥐는 마지막 관문인 자동차 등록 방법을 차근차근 파헤쳐 보려고 해요. 영업사원에게 대행을 맡기면 편하지만 수수료가 아깝기도 하고, 내가 직접 구청이나 차량등록사업소를 찾아가면 행정 처리가 어떻게 돌아가는지 눈으로 확인할 수 있어서 한 번쯤 도전해 볼 만합니다. 처음 차를 사는 분들도 허둥지둥하지 않게 서류 준비부터 번호판 장착까지 전체 흐름을 짚어드릴게요. 차량을 인도받은 뒤 등록까지 마쳐야 비로소 온전한 내 차가 되므로, 이 과정은 신차 출고의 매우 중요한 마침표라 할 수 있어요.",
+   "marks": [
+    "자동차 등록 방법"
+   ]
+  },
+  {
+   "id": "b002",
+   "type": "H2",
+   "text": "대행 수수료 아끼는 신차 셀프 등록, 무엇부터 챙겨야 할까?"
+  },
+  {
+   "id": "b003",
+   "type": "PARAGRAPH",
+   "text": "영업사원에게 위임하면 편하지만 몇만 원의 대행료가 붙는 것은 물론이고 내 차가 어떻게 등록되는지 알 길이 없는데, 막상 직접 해보면 생각보다 복잡하지 않아요. 가장 먼저 챙겨야 할 것은 차량 출고 시 제작증과 함께 받는 임시운행허가증 및 번호판, 그리고 보험 가입 증명서입니다. 신차를 받으면 보통 임시운행 기간이 주어지는데, 이 기간 내에 차량등록사업소를 방문해야 과태료를 물지 않거든요. 신분증과 함께 자동차 제작증, 의무보험 가입 영수증(보통 전자 전송되어 등록사업소 시스템에서 바로 확인되지만 혹시 몰라 출력해 가는 것이 안전합니다)을 챙기는 것이 출발선이에요.",
+   "marks": [
+    "임시운행허가증 및 번호판"
+   ]
+  },
+  {
+   "id": "b004",
+   "type": "PARAGRAPH",
+   "text": "여기서 잊지 말아야 할 점은 임시운행허가 기간이 주말과 공휴일을 포함하여 산정되므로 날짜 계산을 철저하게 해야 한다는 점입니다. 딜러가 준비해 준 서류 봉투 안에 임시운행허가증 원본과 함께 차량 제작증, 세금계산서 등이 빠짐없이 들어있는지 출발하기 전 집에서 미리 한 번 더 확인해 두면 등록사업소 창구에서 당황하는 일을 막을 수 있어요."
+  },
+  {
+   "id": "b005",
+   "type": "TABLE",
+   "headers": [
+    "구비 서류",
+    "발급처 및 확인 사항",
+    "비고"
+   ],
+   "rows": [
+    [
+     "자동차 제작증",
+     "제작사 또는 영업사원 전달",
+     "차량 출고 시 동봉"
+    ],
+    [
+     "신분증",
+     "본인 지참",
+     "대리인 방문 시 위임장 추가"
+    ],
+    [
+     "의무보험 가입 증명서",
+     "보험사 전산 조회 가능",
+     "미리 가입 필수"
+    ]
+   ]
+  },
+  {
+   "id": "b006",
+   "type": "HIGHLIGHT",
+   "text": "의무보험은 등록 당일이 아니라 번호가 나오는 시점에 맞춰 미리 가입되어 있어야 시스템 조회가 가능하니 출발 전에 꼭 확인해 보세요."
+  },
+  {
+   "id": "b007",
+   "type": "H2",
+   "text": "서류 접수부터 번호 추첨까지, 등록사업소 현장 순서"
+  },
+  {
+   "id": "b008",
+   "type": "PARAGRAPH",
+   "text": "등록사업소에 도착했다면 번호표를 뽑기 전에 비치된 신규등록신청서를 먼저 작성해야 시간을 아낄 수 있어요. 신청서에 제작증에 적힌 차대번호와 제원 등을 빈칸 없이 채운 뒤, 창구에 내밀면 담당 직원이 서류를 검토하고 취등록세 고지서를 발급해 줍니다. 고지서를 들고 건물 내에 있는 은행이나 무인 수납기를 찾아 취등록세를 납부하면 되는데, 이때 카드나 현금 모두 사용할 수 있답니다. 세금을 내고 영수증을 다시 창구에 제출하면 드디어 기다리던 번호판 추첨 단계로 넘어가게 돼요.",
+   "marks": [
+    "신규등록신청서"
+   ]
+  },
+  {
+   "id": "b009",
+   "type": "PARAGRAPH",
+   "text": "번호 추첨 방식은 지역 등록사업소의 시스템에 따라 조금씩 다를 수 있지만, 보통 모니터에 무작위로 뜨는 10개의 번호 중 마음에 드는 번호를 선택하거나 시스템이 자동으로 부여하는 방식으로 진행됩니다. 이때 번호를 고를 수 있는 시간이 길지 않으므로, 화면에 번호가 뜨면 너무 오래 고민하지 말고 직관적으로 마음에 드는 번호를 빠르게 선택하는 것이 요령이에요. 번호가 최종 확정되면 등록 면허증 발급을 위한 신청을 마무리하고, 번호판 대금을 납부한 뒤 번호판 제작소로 이동하면 된답니다."
+  },
+  {
+   "id": "b010",
+   "type": "QUOTE",
+   "text": "무작위로 뜨는 번호 10개 중 마음에 드는 번호를 고르거나 시스템이 자동 부여하는 방식을 거쳐 번호가 확정되면, 등록 면허증과 번호판 대금을 내고 번호판 제작소로 이동하면 돼요."
+  },
+  {
+   "id": "b011",
+   "type": "H2",
+   "text": "번호판 영탈과 장착, 그리고 최종 마무리까지"
+  },
+  {
+   "id": "b012",
+   "type": "PARAGRAPH",
+   "text": "번호판을 받았다면 이제 건물의 야외 번호판 탈부착 구역으로 이동해서 직접 달거나 전담 직원에게 맡겨야 해요. 드라이버와 볼트를 이용해 앞뒤로 번호판을 단 다음, 시공소에서 나눠주는 봉인이나 볼트 마개를 단단히 조이면 모든 행정 절차가 끝난답니다. 번호판을 달고 나면 비로소 진짜 내 차가 되었다는 실감이 확 들어요. 공공기관에 간다는 긴장감 때문에 떨릴 수도 있지만, 안내 창구 직원분들이 친절하게 다음 대상을 알려주니 순서대로 따라가기만 하면 충분히 해낼 수 있답니다."
+  },
+  {
+   "id": "b013",
+   "type": "PARAGRAPH",
+   "text": "만약 직접 장착하는 것이 익숙하지 않다면 탈부착 구역에 상주하는 전담 인력에게 소정의 탈부착 비용을 지불하고 안전하게 부탁하는 것도 좋은 방법이에요. 번호판을 단 후에는 봉인이 제대로 체결되었는지, 볼트가 주행 중 풀릴 염려는 없는지 손으로 가볍게 흔들어 최종적으로 확인하는 것이 안전을 위한 필수 주의점입니다."
+  },
+  {
+   "id": "b014",
+   "type": "PARAGRAPH",
+   "text": "다음 편에서는 스마트폰 하나로 차를 조종하는 스마트키 원격 제어 기능, 즉 블루링크와 커넥티드 서비스 설정법에 대해 자세히 짚어볼게요."
+  },
+  {
+   "id": "b015",
+   "type": "PARAGRAPH",
+   "text": "직접 서류를 들고 구청이나 등록사업소를 뛰어다니며 차를 등록해 본 적이 있으신가요, 아니면 비용을 조금 내더라도 편하게 대행을 맡기는 편이 더 낫다고 보시나요?"
+  },
+  {
+   "id": "b016",
+   "type": "PARAGRAPH",
+   "text": "국토교통부 자동차 365, 서울시 차량등록민원 안내"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "자동차 등록 방법 신차 셀프등록 번호판 영탈까지 직접 하는 법",
+   "role": "COVER"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "신차 등록 절차 가이드",
+   "anchorBlockId": "b013",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "b004",
+   "position": "after_block",
+   "heading": "대행 수수료 아끼는 신차 셀프 등록, 무엇부터 챙겨야 할까?",
+   "near": "여기서 잊지 말아야 할 점은 임시운행허가 기간이 주말과 공휴일을 포함하여 산정되므로 날짜 계산을 철저하게 해야 한다는 점입니다. 딜러가 준비해 준 서류 봉투 안에 임시운행허가증 원본과 함께 차량 제작증, 세금계산서 ",
+   "alt": "차량등록사업소 민원실 풍경",
+   "ko": "밝은 실내 거실 테이블 위에 놓인 A4 크기의 흰색 자동차 제작증 서류가 화면 정면에서 45도 각도로 선명하게 보입니다. 서류 상단에는 검은색 글자로 인쇄된 표 제목과 표 형식의 제원 항목들이 또렷하게 그려져 있습니다. 서류 옆에는 얇은 검은색 볼펜 한 자루와 투명한 비닐 서류 봉투가 나란히 놓여 있습니다. 햇빛이 창문을 통해 들어와 서류 위를 밝게 비추며 차분하고 정돈된 분위기를 만듭니다. 실물을 관찰하여 그린 듯한 정교한 연필 스케치 기법으로 표현되었습니다.",
+   "v": 2,
+   "subject": "A4 크기의 흰색 종이 위에 인쇄된 자동차 제작증 서류",
+   "style": "스케치",
+   "en": "A detailed pencil sketch of an A4-sized white automobile manufacturing certificate paper placed flat on a bright indoor living room table, viewed from a 45-degree angle. The paper features clearly drawn tables and text lines representing vehicle specifications. Next to the document lies a thin black ballpoint pen and a transparent plastic document folder. Soft daylight streams in from a side window, illuminating the paper neatly. The entire scene is captured with precise, realistic pencil sketching techniques highlighting the exact textures of the paper and pen."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "b009",
+   "position": "after_block",
+   "heading": "서류 접수부터 번호 추첨까지, 등록사업소 현장 순서",
+   "near": "번호 추첨 방식은 지역 등록사업소의 시스템에 따라 조금씩 다를 수 있지만, 보통 모니터에 무작위로 뜨는 10개의 번호 중 마음에 드는 번호를 선택하거나 시스템이 자동으로 부여하는 방식으로 진행됩니다. 이때 번호를 고",
+   "alt": "차량 번호판 교부처 모습",
+   "ko": "대한민국의 깔끔한 차량등록사업소 민원 창구 안쪽 데스크 위에 놓인 검은색 24인치 컴퓨터 모니터가 화면 정면을 채우고 있습니다. 모니터 화면에는 번호 추첨을 위한 10개의 숫자 목록이 나란히 표시되어 있습니다. 모니터 주변에는 흰색 서류 철과 번호표 발급기가 살짝 보이 고, 주변은 밝고 선명한 형광등 빛으로 환합니다. 실내 촬영 특유의 선명하고 사실적인 색감과 구도로 촬영되었습니다.",
+   "v": 2,
+   "subject": "차량등록사업소 민원 창구의 컴퓨터 모니터",
+   "en": "A straightforward photograph of a black 24-inch computer monitor placed on a clean service counter inside a Korean vehicle registration office. The monitor screen displays a neat list of ten selectable registration numbers for a lottery system. Around the monitor, a corner of a white document folder and a small ticket dispenser are partially visible. The scene is evenly lit by bright indoor fluorescent lighting, capturing realistic interior textures and sharp details from a frontal eye-level perspective."
+  }
+ ]
+}

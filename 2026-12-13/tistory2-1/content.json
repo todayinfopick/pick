@@ -1,0 +1,181 @@
+{
+ "schemaVersion": 1,
+ "platform": "tistory",
+ "blogName": "오늘의 돈 공부",
+ "category": "세금·연말정산",
+ "title": "주택청약저축 소득공제와 주택임차보증금 상환공제 중복 받을까",
+ "tags": [
+  "주택청약저축 소득공제와 주택임차보증금 원리금 상환공제",
+  "주택청약 소득공제 중복",
+  "주택임차차입금 원리금상환액",
+  "연말정산 주택자금",
+  "월급쟁이 세금",
+  "소득공제 중복 적용",
+  "연말정산 공제한도"
+ ],
+ "blocks": [
+  {
+   "id": "b001",
+   "type": "PARAGRAPH",
+   "text": "매달 열심히 청약통장에 돈을 붓고 전세자금 대출 원리금까지 갚아 나가다 보면 \"이 두 가지 혜택을 한꺼번에 다 받을 수 있을까?\" 하는 의문이 자연스럽게 들기 마련인데요. 결론부터 말씀드리면 주택청약저축 소득공제와 주택임차보증금 원리금 상환공제는 동시에 중복 적용받는 것이 가능합니다. 지난 편에서 다룬 연말정산 간소화 서비스 자료 조회 오류 대처법과 수동 제출 서류를 잘 챙겨 두셨다면 이번에는 직장인들이 가장 많이 헷갈려하는 주택 관련 공제로 넘어갈 차례입니다. 누군가는 둘 다 무주택자 조건이니 당연히 중복 적용된다고 하고, 다른 쪽에서는 한도가 묶여서 안 된다고 하니 헷갈릴 수밖에 없습니다. 다만 세법상 전체 한도 구조가 어떻게 짜여 있는지 정확히 알아야 세금을 토해내는 일 없이 혜택을 온전히 챙길 수 있습니다."
+  },
+  {
+   "id": "b002",
+   "type": "H2",
+   "text": "주택청약저축 소득공제와 주택임차보증금 원리금 상환공제 함께 받는 방법",
+   "align": "center"
+  },
+  {
+   "id": "b003",
+   "type": "PARAGRAPH",
+   "text": "두 혜택을 동시에 적용받으려면 우선 본인이 까다로운 기본 요건들을 모두 충족하고 있는지 따져봐야 합니다. 주택청약저축은 과세기간 종료일 기준 무주택 세대사이면서 총급여액 7천만 원 이하인 근로자만 소득공제 대상에 해당됩니다. 여기에 납입액의 40%를 공제받을 수 있는데, 연간 납입 인정 한도는 300만 원까지입니다."
+  },
+  {
+   "id": "b004",
+   "type": "PARAGRAPH",
+   "text": "한편 전세자금 대출 등에 해당하는 주택임차차입금 원리금 상환액 공제 역시 무주택 세대의 세대주(조건에 따라 세대원도 가능)이면서 국민주택규모 이하의 주택에 거주할 때 원리금 상환액의 40%를 공제받을 수 있습니다."
+  },
+  {
+   "id": "b005",
+   "type": "PARAGRAPH",
+   "text": "• 주택청약저축: 연간 납입액(최대 300만 원 한도)의 40% 소득공제"
+  },
+  {
+   "id": "b006",
+   "type": "PARAGRAPH",
+   "text": "• 주택임차보증금 대출 원리금 상환액: 상환액의 40% 소득공제"
+  },
+  {
+   "id": "b007",
+   "type": "PARAGRAPH",
+   "text": "• 공통 요건: 과세기간 종료일 기준 무주택 세대주 유지"
+  },
+  {
+   "id": "b008",
+   "type": "QUOTE",
+   "text": "두 제도는 각각 개별 공제율과 한도를 가지고 있으면서도, 주택자금 관련 통합 한도 테두리 안에 함께 묶여 있다는 점을 기억해야 합니다."
+  },
+  {
+   "id": "b009",
+   "type": "HIGHLIGHT",
+   "text": "주택청약과 전세자금 상환을 동시에 하고 있다면 각각의 요건에 맞는 무주택 확인서와 대출 상환 증명서를 빠짐없이 챙겨야 합니다."
+  },
+  {
+   "id": "b010",
+   "type": "H2",
+   "text": "두 공제를 함께 쓸 때 꼭 알아야 할 통합 한도의 함정",
+   "align": "center"
+  },
+  {
+   "id": "b011",
+   "type": "PARAGRAPH",
+   "text": "중복 적용이 된다고 해서 각 항목의 최대치를 무조건 다 더해준다는 뜻은 아닙니다. 세법에서는 주택마련저축 공제와 주택임차차입금 원리금 상환공제 등을 합산한 연간 총괄 한도를 두고 있거든요. 주택청약저축 소득공제와 주택임차보증금 원리금 상환공제 및 기타 장기주택마련저축 등을 모두 합친 금액은 연간 500만 원을 넘을 수 없도록 한도가 설정되어 있습니다."
+  },
+  {
+   "id": "b012",
+   "type": "PARAGRAPH",
+   "text": "만약 청약에서 최대 한도로 공제를 받고 전세 대출 원리금 상환액으로도 큰 금액을 공제받더라도 이 통합 한도인 500만 원에 걸리게 되면 초과분은 인정받지 못하게 됩니다."
+  },
+  {
+   "id": "b013",
+   "type": "PARAGRAPH",
+   "text": "• 개별 한도 내에서 계산된 금액의 합이 500만 원을 넘는다면 최종 공제액은 500만 원으로 제한됩니다."
+  },
+  {
+   "id": "b014",
+   "type": "PARAGRAPH",
+   "text": "• 본인의 작년 총 납입액과 상환액을 미리 계산해 보고 한도 초과 여부를 가늠해 보는 과정이 꼭 필요합니다."
+  },
+  {
+   "id": "b015",
+   "type": "PARAGRAPH",
+   "text": "• 국세청 연말정산 간소화 서비스에서 조회가 되지 않는 청약 납입증명서 등은 은행에서 직접 발급받아 회사에 제출해야 오류를 막을 수 있습니다."
+  },
+  {
+   "id": "b016",
+   "type": "H2",
+   "text": "직장인들이 흔히 저지르는 실수와 서류 준비할 때 주의할 점",
+   "align": "center"
+  },
+  {
+   "id": "b017",
+   "type": "PARAGRAPH",
+   "text": "간혹 세대주가 아닌 세대원 신분인데도 청약 소득공제를 신청하거나, 주택을 보유하고 있으면서 전세자금 원리금 공제를 신청해 과다공제로 적발되는 사례가 빈번하게 발생합니다. 세대주 요건은 과세기간 종료일인 12월 31일 기준으로 판단하기 때문에 연도 중에 세대주가 변경되었다면 이 날짜를 정확히 확인해야 합니다."
+  },
+  {
+   "id": "b018",
+   "type": "PARAGRAPH",
+   "text": "또한 전세자금 대출의 경우 대출기관에서 임대인 계좌로 직접 입금된 경우 등 세법이 정한 엄격한 차입 요건을 충족해야만 원리금 상환공제 대상이 됩니다."
+  },
+  {
+   "id": "b019",
+   "type": "PARAGRAPH",
+   "text": "• 세대주 자격 유지 여부를 12월 31일 기준으로 반드시 확인하기"
+  },
+  {
+   "id": "b020",
+   "type": "PARAGRAPH",
+   "text": "• 회사에서 지원받은 사내 대출 등은 임차차입금 공제 대상에서 제외되므로 주의하기"
+  },
+  {
+   "id": "b021",
+   "type": "PARAGRAPH",
+   "text": "• 누락된 증빙 서류는 회사에 제출하기 전에 미리 발급처를 통해 확인해 두기"
+  },
+  {
+   "id": "b022",
+   "type": "PARAGRAPH",
+   "text": "세법 기준은 매년 미세하게 달라질 수 있으니 본인의 계약 형태와 대출 상품 조건을 다시 한번 대조해 보는 것이 안전합니다.",
+   "marks": [
+    "세법 기준은 매년 미세하게 달라질 수 있으니"
+   ]
+  },
+  {
+   "id": "b023",
+   "type": "PARAGRAPH",
+   "text": "이 복잡한 공제 한도 구조 속에서 여러분은 두 혜택을 모두 챙길 수 있는 조건을 갖추고 계실까요?"
+  },
+  {
+   "id": "b024",
+   "type": "PARAGRAPH",
+   "text": "출처: 국세청, 조세일보",
+   "size": "small"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "주택청약저축 소득공제와 주택임차보증금 상환공제 중복 받을까",
+   "role": "COVER"
+  },
+  {
+   "id": "gen-need2",
+   "file": "e-gen-need2-mxq113hj.png",
+   "anchorBlockId": "b009",
+   "position": "after_block",
+   "provenance": "AI"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "직장인 연말정산 서류 준비",
+   "anchorBlockId": "b015",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "b001",
+   "position": "after_block",
+   "heading": "",
+   "near": "매달 열심히 청약통장에 돈을 붓고 전세자금 대출 원리금까지 갚아 나가다 보면 \"이 두 가지 혜택을 한꺼번에 다 받을 수 있을까?\" 하는 의문이 자연스럽게 들기 마련인데요. 결론부터 말씀드리면 주택청약저축 소득공제와 ",
+   "alt": "깔끔한 도시 아파트 건물 전경",
+   "ko": "밝은 겨울 낮 햇살이 들어오는 한국 아파트 거실의 깔끔한 원목 탁자 위에 펼쳐진 두 가지 주택 관련 실물 서류의 모습이다. 화면 중앙에는 짙은 파란색 주택청약종합저축 통장이 가지런히 펼쳐져 있고, 바로 옆에는 두툼한 흰색 종이의 주택 임대차 전세계약서 서류철이 놓여 있다. 서류철 위에는 계약서 내용을 짚어보듯 심플한 검은색 볼펜 한 자루가 사선으로 얹어져 있다. 30대 초반의 한국인 남성 직장인이 뒤편 식탁 의자에 단정하게 앉아 턱을 괸 채 두 서류를 진지하게 내려다보는 모습이 화면 상단에 살짝 걸쳐 보인다. 탁자 위 서류와 통장에 초점을 맞춘 3:2 비율의 시점이며, 자연스러운 창가 자연광이 종이 표면의 질감과 차분한 실내 분위기를 비춘다.",
+   "v": 2,
+   "subject": "청약통장과 전세계약서 서류철",
+   "en": "A close-up shot on a clean wooden table in a Korean apartment living room on a bright winter afternoon, featuring two core housing-related documents. In the center of the frame, an open dark blue housing subscription savings bankbook lies next to a neat white file folder containing a residential jeonse lease contract. A sleek black ballpoint pen rests diagonally on top of the documents. In the soft-focus background, a Korean male office worker in his early 30s sits quietly at the chair, looking down thoughtfully at the documents. The camera focuses sharply on the bankbook and the contract papers, capturing the crisp paper textures illuminated by soft, natural daylight coming through the window."
+  }
+ ]
+}
