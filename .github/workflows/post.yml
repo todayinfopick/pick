@@ -186,6 +186,16 @@ jobs:
         if: steps.when.outputs.refresh == '1'
         run: python refresh_tokens.py
 
+      # 사용자 12/23 '알려주게': 코드 받는 깃허브 토큰(CODE_TOKEN) 만료 날짜만 공개 key_status.json 에 (PC 프로그램이 30일 전부터 빨간 줄)
+      - name: 키 날짜 기록
+        if: steps.when.outputs.refresh == '1'
+        env:
+          T: ${{ secrets.CODE_TOKEN }}
+        run: |
+          exp=$(curl -sI -H "Authorization: Bearer $T" https://api.github.com/rate_limit | tr -d '\r' | awk -F': ' 'tolower($1)=="github-authentication-token-expiration"{print $2}')
+          printf '{"setup_token": "%s", "checked": "%s"}\n' "$exp" "$(date -u +%FT%TZ)" > key_status.json
+          cat key_status.json
+
       - name: 미리보기
         if: inputs.mode == '미리보기'
         run: python main.py --dry-run
@@ -314,7 +324,7 @@ jobs:
           python json_merge.py setup . || true  # 기록 파일은 글·칸별로 합침 (영상 실행과 동시에 저장해도 안 지워지게)
           git config user.name "autopost-bot"
           git config user.email "autopost-bot@users.noreply.github.com"
-          for f in posted.json research.json ai_drop.json docs manual/done.json; do [ -e "$f" ] && git add -f "$f"; done
+          for f in posted.json research.json ai_drop.json docs manual/done.json key_status.json; do [ -e "$f" ] && git add -f "$f"; done
           git diff --cached --quiet || (git commit -q -m "게시 기록 업데이트" && git pull -q --rebase -X theirs && git push -q)
 
       # 사용자 11/26 '발행 게시 데이터 · 데이터 검증': 게시물마다 말투·글·형식 + 조회수 등 → 시트 '게시기록' 탭
