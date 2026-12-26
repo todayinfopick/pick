@@ -18899,9 +18899,15 @@
       "at": "2026-12-26T18:50:22"
     },
     "name": "넘버블록스 1-10 수학완구",
-    "persona": "대상 직격형",
+    "persona": "비교 선택형",
     "link": "https://link.coupang.com/a/jEr1Cdmi9k",
     "account": 3,
-    "no": 1
+    "no": 1,
+    "instagram": {
+      "id": "18086642726355134",
+      "kind": "image",
+      "manual": true,
+      "at": "2026-12-26T19:02:33"
+    }
   }
 }
