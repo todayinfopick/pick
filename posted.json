@@ -18835,10 +18835,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798290137/coupang-autopost/a2eeirimhmdtifqeaw0i.mp4",
         "account": 1,
         "at": "2026-12-26T22:02:18"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798291026/coupang-autopost/amreor1qgxyfnsizxyxe.mp4",
+        "account": 1,
+        "at": "2026-12-26T22:17:07"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12211050153b3b-114940.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12261146052f62-115042.mp4",
       "script": {
         "title": "폰타나 나폴리 뽀모도로 토마토 파스타소스",
         "lines": [
@@ -18859,9 +18865,15 @@
       "manual": true,
       "at": "2026-12-26T22:06:15"
     },
-    "persona": "취향 저격형",
+    "persona": "무심한 추천형",
     "account": 1,
-    "no": 158
+    "no": 158,
+    "instagram": {
+      "id": "18127049488978066",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-26T22:17:41"
+    }
   },
   "상품:클리덴트치아교정기세정폼,1개,150ml": {
     "name": "클리덴트 치아교정기 세정폼, 1개, 150ml",
