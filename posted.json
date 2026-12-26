@@ -18842,6 +18842,53 @@
       "kind": "carousel",
       "manual": true,
       "at": "2026-12-26T18:37:25"
+    },
+    "shorts": {
+      "at": "2026-12-26T18:38:20",
+      "file": "shorts_2026-12-26_jEqtVqq0pU.mp4",
+      "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-26_jEqtVqq0pU.mp4",
+      "title": "주방이 넓어지는 10인용 슬림 전기압력밥솥 #shorts",
+      "desc": "이 영상은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n이게 10인용 밥솥이라고요?\n슬림한 디자인에 맞춤 취사 기능까지 들어 있어요.\n분리형 클린커버라서 세척도 간편해요.\n근데 진짜는 이거예요.\n수비드랑 만능찜까지 요리 폭이 넓어져요.\n맛있는 밥과 다양한 요리를 원하시는 분께 추천해요.\n\n🛒 구매 링크: 채널 프로필 링크 → 생활템 146번\n\n#쿠첸밥솥 #전기압력밥솥 #10인용밥솥 #주방가전 #살림템 #쿠팡추천 #살림템",
+      "sec": 26.6,
+      "voice": "gemini",
+      "ai": [
+        {
+          "img": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-26_jEqtVqq0pU_ai1.jpg",
+          "file": "shorts_2026-12-26_jEqtVqq0pU_ai1.jpg",
+          "view": "정면",
+          "prompt": "A close-up vertical shot in a modern Korean kitchen shows a person's hands touching the clean digital display panel on the front of the white rice cooker. The camera slowly pushes in as they select a cooking mode under bright natural lighting, keeping the product's shape, logo, and text entirely unchanged."
+        },
+        {
+          "img": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-26_jEqtVqq0pU_ai2.jpg",
+          "file": "shorts_2026-12-26_jEqtVqq0pU_ai2.jpg",
+          "view": "위",
+          "prompt": "A top-down vertical video captures a person adjusting the circular dial on the top lid of the white rice cooker in a brightly lit kitchen. The camera remains steady at a natural speed, focusing strictly on the user's hands operating the exact dial seen on the top surface without any morphing of the product."
+        },
+        {
+          "img": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-26_jEqtVqq0pU_ai3.jpg",
+          "file": "shorts_2026-12-26_jEqtVqq0pU_ai3.jpg",
+          "view": "오른쪽",
+          "prompt": "A side-angle vertical clip in a cozy Korean home shows a person's hands gently gripping the side body of the white rice cooker to reposition it slightly on the countertop. The scene is shot in bright natural light with a steady camera, maintaining the exact form, color, and features of the product throughout."
+        }
+      ],
+      "lines": [
+        "이게 10인용 밥솥이라고요?",
+        "슬림한 디자인에 맞춤 취사 기능까지 들어 있어요.",
+        "분리형 클린커버라서 세척도 간편해요.",
+        "근데 진짜는 이거예요.",
+        "수비드랑 만능찜까지 요리 폭이 넓어져요.",
+        "맛있는 밥과 다양한 요리를 원하시는 분께 추천해요.",
+        "구매는 프로필창 링크에서 하실 수 있어요."
+      ],
+      "dub": {
+        "file": "shorts_2026-12-26_jEqtVqq0pU_dub.mp4",
+        "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-26_jEqtVqq0pU_dub.mp4"
+      },
+      "thumb": {
+        "file": "shorts_2026-12-26_jEqtVqq0pU_thumb.jpg",
+        "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-26_jEqtVqq0pU_thumb.jpg"
+      },
+      "thumb_v": 3
     }
   }
 }
