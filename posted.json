@@ -18378,7 +18378,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-21_jEqbYFcnCK_115219_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798284728/coupang-autopost/jdxgfjuqlp0zpqpphpaq.mp4",
+        "account": 2,
+        "at": "2026-12-26T20:32:09"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12211018291be7-115119.mp4",
+      "script": {
+        "title": "키루에 투명 수납함 분리형 칸막이 다용도 정리함",
+        "lines": [
+          "어지러운 집, 방치 중이세요?",
+          "투명 정리함 하나로 정리가 한결 쉬워져요",
+          "안에 뭐가 있는지 한눈에 보여요",
+          "분리형 칸막이로 용도별로 나눠 담아요",
+          "근데 진짜 포인트는 활용도예요",
+          "주방 식품부터 문구류까지 다양하게 써요",
+          "화장품 정리에도 어울려요",
+          "정리가 급한 친구 선물로도 좋아요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "18208318579327652",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-26T20:36:04"
+    },
+    "persona": "선물 발견형",
+    "account": 2
   },
   "상품:프리티케어로봇청소기물걸레겸용자율주행강력흡입자동충전대용량": {
     "name": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량",
