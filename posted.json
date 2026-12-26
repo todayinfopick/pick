@@ -19352,6 +19352,12 @@
     "persona": "대상 직격형",
     "link": "https://link.coupang.com/a/jEq3VGTJmu",
     "account": 4,
-    "no": 3
+    "no": 3,
+    "instagram": {
+      "id": "18080370212759135",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-26T23:17:02"
+    }
   }
 }
