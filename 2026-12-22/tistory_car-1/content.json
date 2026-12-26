@@ -1,0 +1,166 @@
+{
+ "schemaVersion": 1,
+ "platform": "tistory",
+ "blogName": "오늘의 자동차",
+ "category": "유지·정비",
+ "title": "\"타이어 공기압 경고등이 안 꺼진다고요?\" TPMS 센서 오류 대처법",
+ "tags": [
+  "타이어 공기압 경주등 TPMS",
+  "타이어 공기압 경고등",
+  "TPMS 센서 오류",
+  "타이어 공기압",
+  "자동차 경고등",
+  "타이어 관리",
+  "자동차 유지정비"
+ ],
+ "blocks": [
+  {
+   "id": "b001",
+   "type": "PARAGRAPH",
+   "text": "이번에는 계기판에 느닷없이 나타나 운전자를 긴장시키는 노란색 말굽 모양의 느낌표, 바로 타이어 공기압 경고등 TPMS 이야기를 해볼까 합니다. 지난 편에서 파워스티어링 오일과 전자식 조향장치로 핸들이 무거워진 이유와 해결법을 다뤄보았습니다. 공기압을 분명히 채웠는데도 경고등이 사라지지 않아 답답했던 적 있으신가요? 공기압은 정상인데 센서가 고장 난 건지, 아니면 시스템 오류인지 헷갈릴 때가 많습니다. 처음 겪는 운전자도 당황하지 않고 원인을 찾을 수 있도록 순서대로 대처하는 방법을 자세히 짚어봅니다.",
+   "marks": [
+    "타이어 공기압 경고등 TPMS"
+   ]
+  },
+  {
+   "id": "b002",
+   "type": "H2",
+   "text": "타이어에 바람을 넣었는데도 경고등이 계속 들어와 있는 이유"
+  },
+  {
+   "id": "b003",
+   "type": "PARAGRAPH",
+   "text": "공기압을 적정 수치로 정확하게 맞췄는데도 계기판의 불이 꺼지지 않는다면 가장 먼저 TPMS 센서 오류나 학습 누락을 의심해봐야 합니다. 타이어 위치를 교환했거나 새로운 센서로 교체했을 때 차의 컴퓨터가 바뀐 위치를 인식하지 못해 발생하는 경우가 많기 때문입니다. 위치 교환 후에는 각 바퀴에 달린 센서의 고유 ID를 차량 컴퓨터가 다시 매칭해야 하는데, 이 과정이 누락되면 공기압이 정상이어도 경고등이 계속 유지됩니다.",
+   "marks": [
+    "TPMS 센서 오류"
+   ]
+  },
+  {
+   "id": "b004",
+   "type": "PARAGRAPH",
+   "text": "또한 센서 내부에 들어 있는 배터리가 수명이 다해 신호를 제대로 보내지 못하는 상황일 수도 있습니다. 타이어 펑크를 때우거나 공기를 보충한 직후에는 차량이 정차된 상태가 아니라 일정 거리 이상 주행을 해야 센서가 바뀐 압력을 읽고 경고등을 끄는 경우가 대부분입니다. 시동만 켠 상태에서는 인식이 안 되니 도로를 직접 달려보는 것이 우선입니다. 공기압을 보충한 뒤 주행을 시작할 때, 센서가 스스로 공기압 상태를 재측정하고 컴퓨터와 무선으로 신호를 주고받는 데 약간의 시간이 소요됩니다."
+  },
+  {
+   "id": "b005",
+   "type": "HIGHLIGHT",
+   "text": "공기압을 채운 뒤 시속 40km 이상으로 일정 시간 주행해야 센서가 정상 작동하며 경고등이 꺼집니다. 주행 시에는 안전을 위해 급가속과 급제동을 피하고 도로 상황을 살피며 부드럽게 속도를 올려야 센서가 오류 없이 안정적으로 압력 데이터를 수신할 수 있어요."
+  },
+  {
+   "id": "b006",
+   "type": "H2",
+   "text": "정비소 가기 전에 직접 해볼 수 있는 센서 리셋 순서"
+  },
+  {
+   "id": "b007",
+   "type": "PARAGRAPH",
+   "text": "주행을 충분히 마쳤는데도 불이 꺼지지 않는다면 수동으로 시스템을 초기화해 볼 수 있습니다. 국산 세단이나 SUV의 경우 핸들 하단이나 글로브박스 주변, 혹은 센터페시아 하단에 TPMS 세팅 버튼이 숨어 있는 경우가 많습니다. 시동을 켠 채로 이 버튼을 3초 이상 꾹 누르고 있으면 계기판에 깜빡임과 함께 시스템 재설정이 진행됩니다. 최신 차종들은 물리 버튼 대신 인포테인먼트 화면 내 차량 설정 메뉴에서 타이어 공기압 초기화 항목을 찾아 터치하는 방식으로 바뀌기도 했습니다. 시스템 초기화를 진행할 때는 반드시 안전한 곳에 차량을 정차한 상태에서 매뉴얼에 명시된 순서대로 조작해야 오류를 줄일 수 있어요."
+  },
+  {
+   "id": "b008",
+   "type": "PARAGRAPH",
+   "text": "• 차량 시동을 켜고 대시보드나 센터페시아 메뉴에서 타이어 공기압 설정 화면 찾기"
+  },
+  {
+   "id": "b009",
+   "type": "PARAGRAPH",
+   "text": "• 현재 타이어 상태를 살펴본 뒤 리셋 또는 초기화 버튼을 길게 누르기"
+  },
+  {
+   "id": "b010",
+   "type": "PARAGRAPH",
+   "text": "• 계기판 경고등이 깜빡이며 꺼지는지 확인하고 안전하게 주행하기"
+  },
+  {
+   "id": "b011",
+   "type": "TABLE",
+   "headers": [
+    "점검 항목",
+    "주요 증상",
+    "대처 요령"
+   ],
+   "rows": [
+    [
+     "공기압 부족",
+     "타이어 바람 빠짐",
+     "주유소나 정비소에서 공기 주입"
+    ],
+    [
+     "위치 교환",
+     "센서 인식 오류",
+     "주행 후 설정 메뉴에서 리셋 진행"
+    ],
+    [
+     "배터리 수명",
+     "수년 경과 후 신호 불량",
+     "센서 어셈블리 통째로 교체"
+    ]
+   ]
+  },
+  {
+   "id": "b012",
+   "type": "QUOTE",
+   "text": "타이어 공기압 경고등을 무시하고 계속 달리다가는 타이어 자체의 수명이 크게 줄어들 수 있으니 가볍게 넘기지 않는 것이 좋습니다."
+  },
+  {
+   "id": "b013",
+   "type": "H2",
+   "text": "배터리 방전인지 센서 고장인지 구별하는 요령"
+  },
+  {
+   "id": "b014",
+   "type": "PARAGRAPH",
+   "text": "센서 자체의 수명은 보통 5년에서 7년 정도인데, 이 시기가 지나면 내부 배터리가 방전되어 아예 신호를 보내지 못하게 됩니다. 이때는 공기압을 아무리 채워넣어도 특정 바퀴의 수치만 아예 뜨지 않거나 고장 코드가 사라지지 않습니다. 사제 휠로 교체하면서 주파수가 맞지 않는 센서를 장착했을 때도 비슷한 오류가 발생할 수 있어요. 무작정 센서를 통째로 교체하기 전에 전용 스캐너를 보유한 정비소를 찾아 각 센서의 통신 상태를 먼저 점검받아 보는 것이 비용을 아끼는 지름길입니다. 내 차의 TPMS가 일시적인 통신 오류인지 수명 종료인지 차분히 살펴보면 불필요한 지출을 막을 수 있어요. 센서를 교체할 때는 차량 제조사에서 권장하는 호환 주파수와 규격을 확인하는 것이 필수입니다."
+  },
+  {
+   "id": "b015",
+   "type": "PARAGRAPH",
+   "text": "다음 편에서는 타이어 편마모와 핸들 쏠림을 바로잡는 휠 밸런스와 얼라인먼트에 대해 자세히 이어갈까요?"
+  },
+  {
+   "id": "b016",
+   "type": "PARAGRAPH",
+   "text": "여러분은 계기판에 갑자기 경고등이 뜰 때 어떤 조치부터 먼저 하시나요?"
+  },
+  {
+   "id": "b017",
+   "type": "PARAGRAPH",
+   "text": "출처: 자동차 정비 가이드 및 카케어 정보",
+   "size": "small"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "\"타이어 공기압 경고등이 안 꺼진다고요?\" TPMS 센서 오류 대처법",
+   "role": "COVER"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "b001",
+   "position": "after_block",
+   "heading": "",
+   "near": "이번에는 계기판에 느닷없이 나타나 운전자를 긴장시키는 노란색 말굽 모양의 느낌표, 바로 타이어 공기압 경고등 TPMS 이야기를 해볼까 합니다. 지난 편에서 파워스티어링 오일과 전자식 조향장치로 핸들이 무거워진 이유와",
+   "alt": "타이어 공기압 경고등 대시보드 화면",
+   "ko": "어두운 실내에서 바라본 자동차 계기판의 모습으로, 속도계 화면 중앙에 노란색 말굽 모양의 타이어 공기압 경고등이 선명하게 켜져 있습니다. 운전석 핸들 너머로 보이는 계기판 주변은 은은한 백색 조명이 비추고 있으며, 다른 경고등은 꺼진 상태입니다. 카메라 위치는 운전자의 눈높이에서 계기판을 정면으로 향하고 있으며, 경고등이 화면의 중심을 차지합니다. 차가 주차된 상태에서 촬영된 듯 흔들림 없이 깨끗한 화질입니다.",
+   "v": 2,
+   "subject": "자동차 계기판의 노란색 타이어 공기압 경고등",
+   "en": "A close-up shot of a car instrument cluster in a dim interior, featuring a bright yellow horseshoe-shaped tire pressure monitoring system warning light glowing clearly in the center of the panel. The dashboard surrounding the steering wheel is illuminated with subtle white light, while all other warning lights are turned off. The camera is positioned at the driver's eye level facing the dashboard directly, with the warning light occupying the center of the frame. The image is crisp and steady, captured as if the vehicle is parked."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "b003",
+   "position": "after_block",
+   "heading": "타이어에 바람을 넣었는데도 경고등이 계속 들어와 있는 이유",
+   "near": "공기압을 적정 수치로 정확하게 맞췄는데도 계기판의 불이 꺼지지 않는다면 가장 먼저 TPMS 센서 오류나 학습 누락을 의심해봐야 합니다. 타이어 위치를 교환했거나 새로운 센서로 교체했을 때 차의 컴퓨터가 바뀐 위치를 ",
+   "alt": "타이어에 바람을 넣었는데도 경고등이 계속 들어와 있는 이유",
+   "ko": "정교하게 그려진 연필 세밀화로, 검은색 고무 타이어의 깊은 세로 홈 사이에 은색 100원 동전이 세로로 꽂혀 있습니다. 동전 앞면에 새겨진 갓 쓴 이순신 초상의 상단이 타이어 트레드 홈 안으로 절반쯤 잠겨 들어가 있으며, 고무 표면의 미세한 마모 결이 정교하게 묘사되어 있습니다. 카메라 위치는 타이어 표면에서 30cm 거리의 측면 접사로, 홈과 동전이 화면 중앙 절반을 채웁니다. 자연광이 비치는 정비 현장을 배경으로 연필 선의 질감이 살아 있는 사실적인 스케치입니다.",
+   "v": 2,
+   "subject": "타이어 트레드 세로 홈에 꽂힌 100원 동전",
+   "style": "스케치",
+   "en": "A detailed pencil sketch depicting a silver 100-won coin inserted vertically into the deep tread groove of a black rubber tire. The upper half of the portrait on the coin is partially submerged inside the tire groove, and the fine wear texture of the rubber surface is delicately illustrated. The camera is positioned in a close-up macro shot 30 centimeters away from the tire surface, with the groove and coin filling the center of the frame. It is a realistic sketch highlighting pencil stroke textures set against a naturally lit maintenance workshop background."
+  }
+ ]
+}

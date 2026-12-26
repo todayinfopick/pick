@@ -1,0 +1,177 @@
+{
+ "schemaVersion": 1,
+ "platform": "tistory",
+ "blogName": "오늘의 돈 공부",
+ "category": "세금·연말정산",
+ "title": "프리랜서 3.3% 원천징수와 사업소득 장부 작성 기준 완벽 정리",
+ "tags": [
+  "프리랜서 3.3% 원천징수와 사업소득 장부 작성",
+  "프리랜서 세금",
+  "3.3 원천징수 환급",
+  "간편장부 기준",
+  "복식부기 대상",
+  "종합소득세 신고",
+  "사업소득 장부작성"
+ ],
+ "blocks": [
+  {
+   "id": "b001",
+   "type": "PARAGRAPH",
+   "text": "프리랜서로 활동하며 3.3% 원천징수 세금을 떼고 소득을 얻는다면 매년 5월 종합소득세 신고 시 간편장부와 복식부기 기준을 정확히 알아야 세금 폭탄을 피할 수 있습니다. 지난 편에서 살펴본 연말정산 과다공제 추징 사례처럼, 세금 정산 구조를 제대로 모르면 생각지도 못한 불이익을 당하기 쉽습니다."
+  },
+  {
+   "id": "b002",
+   "type": "PARAGRAPH",
+   "text": "프리랜서 3.3% 원천징수와 사업소득 장부 작성은 결국 내가 벌어들인 소득에서 세금을 어떻게 정산하고 장부를 어떻게 쓰느냐의 문제입니다. 일을 하고 받을 때 떼이는 3.3%는 최종 세금이 아니라 임시로 납부해 둔 가상의 세금일 뿐입니다. 진짜 세금은 다음 해 5월 종합소득세 신고 때 지난 1년 동안의 총수입과 지출을 전부 따져본 뒤에야 확정됩니다. 이때 국세청 기준에 따라 장부를 적어야 하는 의무가 갈리는데, 이를 모르면 무기장가산세 같은 불이익을 떠안을 수 있습니다."
+  },
+  {
+   "id": "b003",
+   "type": "H2",
+   "text": "간편장부 대상자와 복식부기의무자, 나는 어디에 속할까"
+  },
+  {
+   "id": "b004",
+   "type": "PARAGRAPH",
+   "text": "내가 수입이 적지 않은데 장부를 어떻게 써야 할지 막막하다면 직전 연도 수입금액을 먼저 확인해야 합니다. 국세청 기준에 따라 수입이 일정 금액을 넘어가면 단순한 가계부 같은 장부로는 버거워지고, 회계 장부인 복식부기를 써야 하거든요. 신규 사업자이거나 직전 연도 수입이 기준 미만인 소규모 프리랜서는 수입과 지출을 가볍게 기록하는 간편장부 대상자가 됩니다."
+  },
+  {
+   "id": "b005",
+   "type": "PARAGRAPH",
+   "text": "하지만 수입이 일정 규모를 넘어서는 고소득 프리랜서라면 이야기가 완전히 달라집니다. 자산과 부채의 변동까지 꼼꼼히 기록하는 복식부기의무자로 지정되기 때문에 혼자서 장부를 쓰기 어려워 세무사의 도움을 받거나 회계 기준에 맞춰 철저히 신고해야 합니다. 만약 복식부기 대상인데 장부를 아예 쓰지 않거나 간편장부로 대충 때우면 엄청난 가산세가 기다리고 있으니 주의해야 해요."
+  },
+  {
+   "id": "b006",
+   "type": "TABLE",
+   "headers": [
+    "구분",
+    "간편장부대상자",
+    "복식부기의무자"
+   ],
+   "rows": [
+    [
+     "작성 난이도",
+     "가계부 형태의 쉬운 기록",
+     "자산·부채 변동까지 다루는 복잡한 회계"
+    ],
+    [
+     "대상 기준",
+     "신규 사업자 및 일정 수입 미만",
+     "직전 연도 수입이 기준 금액 이상인 자"
+    ],
+    [
+     "미기장 시",
+     "무기장가산세 적용",
+     "무신고가산세 또는 무기장가산세 중 큰 금액"
+    ]
+   ]
+  },
+  {
+   "id": "b007",
+   "type": "HIGHLIGHT",
+   "text": "장부 작성 의무를 피하려다 가산세 폭탄을 맞을 수 있으니 직전 연도 수입 기준을 꼭 미리 살펴보세요."
+  },
+  {
+   "id": "b008",
+   "type": "H2",
+   "text": "3.3% 떼고 받았는데 왜 5월에 세금을 또 내거나 돌려받을까"
+  },
+  {
+   "id": "b009",
+   "type": "PARAGRAPH",
+   "text": "우리가 건당 보수를 받을 때 떼이는 3.3%는 소득세 3%와 지방소득세 0.3그람이 아니라 0.3%를 합친 금액입니다. 회사가 국세청에 내 대신 미리 세금을 납부해 주는 시스템인데, 개인의 구체적인 지출이나 공제 요건을 반영하지 않은 상태에서 떼는 임시 돈이기 때문에 정확할 수가 없죠."
+  },
+  {
+   "id": "b010",
+   "type": "PARAGRAPH",
+   "text": "그래서 5월이 되면 1년 동안 실제로 쓴 경비와 수입을 맞추는 정산 작업을 거치게 됩니다. 평소에 일하면서 장비를 사고 카페에서 미팅하며 쓴 비용들을 장부에 잘 적어두었다면, 이 경비들이 인정되어 내 소득을 줄여주게 됩니다. 미리 낸 3.3%가 실제 내야 할 세금보다 많다면 돈을 돌려받고, 반대로 경비 증빙이 부실해 소득이 너무 높게 잡히면 토해내야 하는 상황이 생기는 것입니다."
+  },
+  {
+   "id": "b011",
+   "type": "PARAGRAPH",
+   "text": "• 3.3% 원천징수는 세금 납부의 끝이 아니라 임시로 거쳐 가는 관문입니다."
+  },
+  {
+   "id": "b012",
+   "type": "PARAGRAPH",
+   "text": "• 실제 소득과 지출을 장부에 어떻게 반영하느냐에 따라 환급액이 완전히 달라집니다."
+  },
+  {
+   "id": "b013",
+   "type": "QUOTE",
+   "text": "간편장부로 성실하게 장부를 기장해 신고하면 산출세액의 일정 비율을 공제받는 혜택도 챙길 수 있습니다."
+  },
+  {
+   "id": "b014",
+   "type": "H2",
+   "text": "장부를 안 쓰면 생기는 일, 추계신고와 가산세의 유혹"
+  },
+  {
+   "id": "b015",
+   "type": "PARAGRAPH",
+   "text": "장부를 일일이 쓰기 귀찮아서 영수증을 다 버리고 국세청이 알아서 계산해 주겠지 하고 버티는 분들도 많습니다. 이렇게 장부 없이 소득을 신고하는 방식을 추계신고라고 부르는데, 여기에는 경비를 인정받는 두 가지 방식이 존재합니다."
+  },
+  {
+   "id": "b016",
+   "type": "PARAGRAPH",
+   "text": "수입이 적은 소규모 프리랜서라면 나라에서 정해준 일률적인 비율만큼 경비로 인정받는 단순경비율의 혜택을 볼 수 있어 장부가 없어도 유리할 수 있습니다. 하지만 수입이 커질수록 단순경비율 적용 대상에서 밀려나 기준경비율 적용을 받게 되는데, 이 경우 실제 지출한 주요 경비 증빙이 없으면 세금 부담이 눈덩이처럼 불어납니다. 결국 장부를 쓰지 않는 선택이 나중에 감당하기 힘든 세금 고지서로 돌아오는 이유가 바로 여기에 있죠."
+  },
+  {
+   "id": "b017",
+   "type": "PARAGRAPH",
+   "text": "다음 편에서는 종합소득세 단순경비율과 기준경비율의 이해를 주제로, 내 수수료가 정확히 어디에 속하는지 따져보는 방법을 이어가겠습니다."
+  },
+  {
+   "id": "b018",
+   "type": "PARAGRAPH",
+   "text": "복잡한 세금 신고 과정에서 장부 작성이 나에게 유리할까, 아니면 경비율을 믿고 가는 게 나을까 고민되시나요?"
+  },
+  {
+   "id": "b019",
+   "type": "PARAGRAPH",
+   "text": "출처: 국세청, 토스피드",
+   "size": "small"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "프리랜서 3.3% 원천징수와 사업소득 장부 작성 기준 완벽 정리",
+   "role": "COVER"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "세금 정산 프로세스 정리",
+   "anchorBlockId": "b016",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "b003",
+   "position": "after_block",
+   "heading": "간편장부 대상자와 복식부기의무자, 나는 어디에 속할까",
+   "near": "간편장부 대상자와 복식부기의무자, 나는 어디에 속할까",
+   "alt": "장부를 정리하는 직장인의 모습",
+   "ko": "하얀 모눈종이 노트 위에 검은색 볼펜으로 수입과 지출 내역이 날짜별로 적혀 있는 간편장부 양식. 노트는 한국의 한 주거용 오피스텔 나무 책상 위에 펼쳐져 있으며, 옆에는 은색 금속 재질의 클립 2개가 놓여 있다. 카메라 위치는 노트 위 40cm 높이에서 수직으로 내려다보는 앵글이며, 장부 표지가 화면의 절반을 차지한다. 낮 시간대의 자연광이 창문을 통해 들어와 책상 위를 부드럽고 밝게 비춘다.",
+   "v": 2,
+   "subject": "간편장부 양식 수기 노트",
+   "style": "스케치",
+   "en": "A simple bookkeeping ledger handwritten with a black ballpoint pen on white grid paper, showing income and expense records by date. The notebook is laid out on a wooden desk in a residential officetel in South Korea, with two silver metal binder clips placed beside it. The camera angle is a top-down view from 40 centimeters above, with the ledger occupying the center half of the frame. Soft and bright natural light from a window illuminates the desk during daytime."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "b008",
+   "position": "after_block",
+   "heading": "3.3% 떼고 받았는데 왜 5월에 세금을 또 내거나 돌려받을까",
+   "near": "3.3% 떼고 받았는데 왜 5월에 세금을 또 내거나 돌려받을까",
+   "alt": "세금 계산을 위해 서류를 검토하는 모습",
+   "ko": "인쇄된 5월 종합소득세 환급 통지서 서류 한 장이 한국의 현대적인 사무실 회색 책상 위에 놓여 있다. 서류는 깨끗한 백색 종이 재질이며, 옆에는 둥근 흰색 도자기 머그잔 한 개가 놓여 있다. 카메라 위치는 책상 정면에서 50cm 거리의 눈높이 앵글이며, 통지서 서류가 화면 중심을 채운다. 봄날 오후의 따스한 자연광이 창밖에서 들어와 책상 표면을 은은하게 비춘다.",
+   "v": 2,
+   "subject": "5월 종합소득세 환급 통지서",
+   "en": "A printed May comprehensive income tax refund notice document placed on a gray desk in a modern office in South Korea. The document is made of clean white paper, with a single round white ceramic mug placed beside it. The camera angle is at eye-level, 50 centimeters away from the desk, with the notice document filling the center of the frame. Warm natural light from a spring afternoon enters through a window, softly illuminating the desk surface."
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "schemaVersion": 1,
+ "platform": "tistory",
+ "blogName": "오늘의 자격증",
+ "category": "국가자격증",
+ "title": "기계가공조작기능사 G코드 M코드 CNC 선반 명령어 10선 합격 기준",
+ "tags": [
+  "기계가공조작기능사 G코드 M코드",
+  "CNC선반",
+  "기계가공조작기능사",
+  "G코드",
+  "M코드",
+  "자격증공부법",
+  "국가자격증"
+ ],
+ "blocks": [
+  {
+   "id": "b001",
+   "type": "PARAGRAPH",
+   "text": "지난 편에서 다룬 복잡한 계산기 활용법을 가볍게 짚고 넘어왔다면, 이제 실기 작업형의 핵심인 프로그래밍 기초를 다질 차례입니다. 기계가공조작기능사 G코드 M코드 조합은 처음 보기에 영어와 숫자가 섞여 있어 막막하지만, 자주 쓰이는 패턴만 익히면 금방 눈에 익숙해집니다. CNC 선반 가공을 처음 접하는 초보자도 곧바로 시험에 써먹을 수 있도록, 자주 쓰는 핵심 명령어 10가지를 순서와 예시, 그리고 수험생들이 자주 하는 실수와 구체적인 조작 순서까지 짚어가며 세심하게 정리해 드릴게요. 실기 시험장에서 당황하지 않으려면 평소에 노트에 직접 코드를 써보는 연습이 필수적이에요."
+  },
+  {
+   "id": "b002",
+   "type": "H2",
+   "text": "공구 이동과 절삭을 지시하는 필수 G코드 5선"
+  },
+  {
+   "id": "b003",
+   "type": "PARAGRAPH",
+   "text": "기하학적 움직임을 제어하는 G코드(G-code)는 CNC 선반이 어느 경로로 어떻게 움직일지 결정하는 뼈대입니다. 프로그램 시작과 동시에 안전한 위치를 잡고 본격적인 절삭에 들어가기 위해 반드시 기억해야 할 대표적인 5가지 명령어가 있죠. 실제 시험에서는 도면을 보고 시뮬레이션을 하듯 머릿속으로 공구의 궤적을 그려가며 좌표를 입력해야 실수를 줄일 수 있어요.",
+   "marks": [
+    "G코드(G-code)"
+   ]
+  },
+  {
+   "id": "b004",
+   "type": "PARAGRAPH",
+   "text": "• G00 (급속 이송): 절삭 없이 지정된 좌표까지 최대 속도로 공구를 이동시킬 때 쓰입니다."
+  },
+  {
+   "id": "b005",
+   "type": "PARAGRAPH",
+   "text": "• G01 (직선 절삭 이송): 지정된 이송 속도(F)에 맞춰 일정한 직선 가공을 할 때 사용해요."
+  },
+  {
+   "id": "b006",
+   "type": "PARAGRAPH",
+   "text": "• G02 (시계 방향 원호 보간): 공구를 시계 방향(CW)으로 둥글게 회전시키며 절삭합니다."
+  },
+  {
+   "id": "b007",
+   "type": "PARAGRAPH",
+   "text": "• G03 (반시계 방향 원호 보간): 반시계 방향(CCW)으로 곡선이나 원형 모서리를 가공할 때 적용해요."
+  },
+  {
+   "id": "b008",
+   "type": "PARAGRAPH",
+   "text": "• G28 (자동 원점 복귀): 가공이 끝난 후 공구를 기계 원점으로 안전하게 돌려보낼 때 입력합니다."
+  },
+  {
+   "id": "b009",
+   "type": "PARAGRAPH",
+   "text": "초보자들이 흔히 하는 실수는 G00과 G01을 혼동해 가공 중에 급속 이송을 넣는 경우예요. 이럴 경우 공구가 파손되거나 소재와 크게 부딪히는 사고로 이어질 수 있으므로, 절삭이 들어갈 때는 반드시 G01을 걸어주어야 안전합니다. 좌표값을 입력할 때 소수점을 빠뜨려 밀리미터 단위가 미세하게 틀어지는 실숫값 오류도 주의해야 해요."
+  },
+  {
+   "id": "b010",
+   "type": "PARAGRAPH",
+   "text": "독자가 실제로 시험장에서 코드를 작성할 때는 먼저 G28을 통해 안전하게 원점을 복귀시킨 뒤, G00을 이용해 가공물 근처로 빠르게 접근시키고, 본격적인 절삭 구간에 진입할 때 G01과 함께 이송 속도 F값을 지정해 주는 순서로 프로그래밍을 진행하는 것이 안전하고 정석적인 방법입니다. 이 순서를 지키지 않으면 검증 단계에서 에러가 발생할 수 있으니 주의를 기울여야 해요."
+  },
+  {
+   "id": "b011",
+   "type": "TABLE",
+   "headers": [
+    "명령어",
+    "기능 분류",
+    "주요 용도"
+   ],
+   "rows": [
+    [
+     "G00",
+     "위치 결정",
+     "공구의 빠른 비절삭 이동"
+    ],
+    [
+     "G01",
+     "절삭 이송",
+     "정밀한 직선 가공"
+    ],
+    [
+     "G02",
+     "원호 가공",
+     "시계 방향 곡선 절삭"
+    ],
+    [
+     "G03",
+     "원호 가공",
+     "반시계 방향 곡선 절삭"
+    ],
+    [
+     "G28",
+     "원점 복귀",
+     "프로그램 종료 전 기계 원점으로 이동"
+    ]
+   ]
+  },
+  {
+   "id": "b012",
+   "type": "H2",
+   "text": "주축 회전과 냉각수를 제어하는 보조 M코드 5선"
+  },
+  {
+   "id": "b013",
+   "type": "PARAGRAPH",
+   "text": "기계의 동작 상태나 부가적인 기능을 통제하는 M코드(M-code)는 주축의 회전 방향을 정하고 절삭유를 뿜어내는 등의 보조 역할을 담당합니다. G코드가 길을 만들어 준다면, M코드는 그 길 위에서 기계가 어떻게 숨을 쉬고 작동할지 결정하는 셈이죠.",
+   "marks": [
+    "M코드(M-code)"
+   ]
+  },
+  {
+   "id": "b014",
+   "type": "PARAGRAPH",
+   "text": "• M03 (주축 정회전): 주축을 시계 방향으로 회전시켜 본격적인 가공 준비를 마칩니다."
+  },
+  {
+   "id": "b015",
+   "type": "PARAGRAPH",
+   "text": "• M04 (주축 역회전): 특수한 공구 조건이나 나사 가공 등에 맞춰 주축을 반대 방향으로 돌려요."
+  },
+  {
+   "id": "b016",
+   "type": "PARAGRAPH",
+   "text": "• M05 (주축 정지): 회전 중인 주축을 안전하게 멈춰 세울 때 사용합니다."
+  },
+  {
+   "id": "b017",
+   "type": "PARAGRAPH",
+   "text": "• M08 (절삭유 ON): 가공 중 발생하는 열을 식히고 칩을 배출하기 위해 냉각수 밸브를 열어요."
+  },
+  {
+   "id": "b018",
+   "type": "PARAGRAPH",
+   "text": "• M09 (절삭유 OFF): 가공이 끝난 시점에서 냉각수 분사를 중단합니다."
+  },
+  {
+   "id": "b019",
+   "type": "QUOTE",
+   "text": "M코드 지령을 누락하거나 순서를 잘못 지정하면 주축이 돌지 않는 상태에서 공구가 소재로 파고드는 아찔한 상황이 발생할 수 있어요."
+  },
+  {
+   "id": "b020",
+   "type": "PARAGRAPH",
+   "text": "프로그램을 짤 때 M03과 주축 회전수(S 명령어)가 한 세트로 묶여 다니는 것처럼, 냉각수 공급인 M08 역시 가공 시작 직전에 빠지지 않았는지 블록 단위로 꼼꼼히 체크하는 습관이 중요합니다. 가공 순서의 흐름을 머릿속으로 그리면서 코드를 한 줄씩 내려쓰는 연습이 합격의 지름길이에요. 실제로 M코드를 입력할 때는 한 블록에 너무 많은 기능을 혼재시키지 말고, 주축 회전과 냉각수 공급 명령이 정확히 수행될 수 있도록 여유를 두고 배치하는 것이 실수를 예방하는 좋은 요령입니다."
+  },
+  {
+   "id": "b021",
+   "type": "HIGHLIGHT",
+   "text": "주축 회전 명령(M03)과 절삭유(M08)는 대개 첫 번째 절삭 블록이나 그 직전 줄에 함께 배치해야 오류를 막을 수 있어요."
+  },
+  {
+   "id": "b022",
+   "type": "PARAGRAPH",
+   "text": "이번 장에서 살펴본 명령어 열 가지를 잘 숙지했다면 실기 작업형의 기본 뼈대는 확실히 잡으신 겁니다. 다음 편에서는 많은 수험생들이 헷갈려 하는 정보처리기사 SQL 작성법: JOIN과 GROUP BY 쿼리 오류 해결을 다뤄볼게요. 오늘 정리해 드린 선반 명령어 흐름이 여러분의 기능사 합격에 도움이 되었나요?"
+  },
+  {
+   "id": "b023",
+   "type": "PARAGRAPH",
+   "text": "출처: 한국산업인력공단 국가자격 시험정보 · 대표 사진: Zhejiang Balford Mechatronics Co., Ltd. / 위키미디어 공용 (CC BY-SA 4.0)",
+   "size": "small"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "기계가공조작기능사 G코드 M코드 CNC 선반 명령어 10선 합격 기준",
+   "role": "COVER"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "선반 명령어 요약",
+   "anchorBlockId": "b011",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "b001",
+   "position": "after_block",
+   "heading": "",
+   "near": "지난 편에서 다룬 복잡한 계산기 활용법을 가볍게 짚고 넘어왔다면, 이제 실기 작업형의 핵심인 프로그래밍 기초를 다질 차례입니다. 기계가공조작기능사 G코드 M코드 조합은 처음 보기에 영어와 숫자가 섞여 있어 막막하지만",
+   "alt": "CNC 선반 기계 조작 및 프로그래밍 실습 화면",
+   "ko": "밝은 실내 책상 위에 펼쳐진 하얀색 모눈종이 줄 노트가 화면 중앙에 가득 찬다. 노트 위에는 검은색 볼펜으로 또렷하게 적힌 영문과 숫자의 CNC 선반 코드 줄들이 세 줄 정도 보인다. 노트 옆에는 은색 금속 재질의 제도용 샤프 한 자루가 비스듬하게 놓여 있다. 창밖으로 은은한 주간 자연광이 들어와 노트의 종이 질감과 흑연의 결을 사실적으로 비춘다. 위에서 아래로 내려다보는 45도 각도의 근접 촬영 컷이다.",
+   "v": 2,
+   "subject": "모눈종이 노트 위에 적힌 CNC 선반 프로그래밍 명령어와 G코드 수기 작성 예시",
+   "style": "스케치",
+   "en": "A white grid notebook is opened flat in the center of the frame on a bright indoor desk, filled with hand-written CNC lathe programming codes in black ink. Next to the notebook lies a silver mechanical drafting pencil at an angle. Soft daylight from a nearby window illuminates the textured paper and graphite lines realistically. A high-angle close-up shot captured from slightly above."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "b020",
+   "position": "after_block",
+   "heading": "주축 회전과 냉각수를 제어하는 보조 M코드 5선",
+   "near": "프로그램을 짤 때 M03과 주축 회전수(S 명령어)가 한 세트로 묶여 다니는 것처럼, 냉각수 공급인 M08 역시 가공 시작 직전에 빠지지 않았는지 블록 단위로 꼼꼼히 체크하는 습관이 중요합니다. 가공 순서의 흐름을 ",
+   "alt": "CNC 선반 조작반 및 모니터 프로그램 입력 화면",
+   "ko": "실내 조명이 밝은 한국의 기계 가공 실습실 안에서 은색 철제 CNC 선반 내부가 정면으로 보인다. 기계의 금속 주축에 물려 있는 원통형 철제 가공물 주변으로 투명한 절삭유가 가늘고 선명하게 뿜어져 나와 금속 칩을 씻어내린다. 가공물 옆에는 검은색 홀더에 장착된 초경 바이트 공구 끝부분이 밀착되어 있다. 기계 내부의 차가운 금속 표면과 쏟아지는 냉각수의 물줄기가 정면 30cm 거리에서 생생하게 포착되었다.",
+   "v": 2,
+   "subject": "금속 부품을 가공 중인 CNC 선반 내부의 주축과 절삭유 분사 노즐",
+   "en": "The interior of a silver steel CNC lathe is viewed straight on inside a brightly lit South Korean machinery workshop. A thin, clear stream of coolant sprays onto a cylindrical steel workpiece clamped in the metal spindle, washing away metal chips. The tip of a carbide cutting tool mounted in a black holder is positioned close to the workpiece. The cold metal surfaces and flowing coolant are captured in sharp detail from a thirty-centimeter front view."
+  }
+ ]
+}
