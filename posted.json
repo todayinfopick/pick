@@ -18385,10 +18385,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798284728/coupang-autopost/jdxgfjuqlp0zpqpphpaq.mp4",
         "account": 2,
         "at": "2026-12-26T20:32:09"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798284991/coupang-autopost/g7gbhxre4evujhvxc8ro.mp4",
+        "account": 2,
+        "at": "2026-12-26T20:36:33"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12211018291be7-115119.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12211018291be7i-115222.mp4",
       "script": {
         "title": "키루에 투명 수납함 분리형 칸막이 다용도 정리함",
         "lines": [
@@ -18410,7 +18416,14 @@
       "at": "2026-12-26T20:36:04"
     },
     "persona": "선물 발견형",
-    "account": 2
+    "account": 2,
+    "no": 147,
+    "instagram": {
+      "id": "18117252554139949",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-26T20:37:05"
+    }
   },
   "상품:프리티케어로봇청소기물걸레겸용자율주행강력흡입자동충전대용량": {
     "name": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량",
