@@ -18341,10 +18341,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798288339/coupang-autopost/w4l6z5gwuxqj5d5wxkpk.mp4",
         "account": 5,
         "at": "2026-12-26T21:32:20"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798288605/coupang-autopost/pwuxh0stjrojcxhcg3eb.mp4",
+        "account": 5,
+        "at": "2026-12-26T21:36:46"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12211140296b1b-115654.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12211140296b1bi-115759.mp4",
       "script": {
         "title": "하이뮨 프로틴 밸런스 액티브 오리지널",
         "lines": [
@@ -18366,7 +18372,14 @@
       "at": "2026-12-26T21:36:18"
     },
     "persona": "대상 직격형",
-    "account": 5
+    "account": 5,
+    "no": 2,
+    "instagram": {
+      "id": "18109687796536119",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-26T21:37:21"
+    }
   },
   "상품:키루에투명수납함분리형칸막이다용도정리함,4개": {
     "name": "키루에 투명 수납함 분리형 칸막이 다용도 정리함, 4개",
