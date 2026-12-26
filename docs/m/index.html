@@ -506,7 +506,10 @@ function showSettings(){
         try{await fetch('https://api.github.com/zen',{cache:'no-store'});a='깃허브 연결: 됨'}catch(_){a='깃허브 연결: 안 됨'}
         try{await fetch(API+`branches/${BRANCH}`,{cache:'no-store',headers:{Accept:'application/vnd.github+json'}});b='키 없이 조회: 됨'}catch(_){b='키 없이 조회: 안 됨'}
         try{await fetch(BASE+'index.json?t='+Date.now(),{cache:'no-store'});c='글 목록 주소: 열림'}catch(_){c='글 목록 주소: 안 열림'}
-        msg='연결 실패 · '+a+' · '+b+' · '+c+' · 키 길이 '+k.length+'자 ('+kind+')';
+        const T=async(u,h)=>{try{await fetch(u,{cache:'no-store',headers:h});return '됨'}catch(_){return '안 됨'}};
+        const br=API+`branches/${BRANCH}`;
+        const d1=await T('https://api.github.com/zen',{Authorization:'Bearer '+k}),d2=await T(br,{Authorization:'token '+k}),d3=await T(br,{'X-GitHub-Api-Version':'2022-11-28'}),d4=await T(br,{Authorization:'Bearer x'});
+        msg='연결 실패 · '+a+' · '+b+' · '+c+' · 키 길이 '+k.length+'자 ('+kind+') · 인증 헤더(내 키) '+d1+' · token 방식 '+d2+' · 다른 헤더 '+d3+' · 가짜 키 '+d4;
         o.innerHTML='⚠ '+esc(msg)+'<br><small>이 줄을 그대로 Claude에게 보내 주세요. 와이파이↔LTE를 바꾸거나 크롬 앱으로 열어 보세요.</small>';return}
       o.textContent='⚠ '+msg}};
   const d=$('#tkDel');if(d)d.onclick=()=>{if(confirm('이 폰에서 키를 지울까요?')){store.set('token','');showSettings()}};
