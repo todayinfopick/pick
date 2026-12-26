@@ -18829,7 +18829,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-21_jEsc9CtFsG_120445_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798295571/coupang-autopost/qn54mwxwt2fgng31kp2s.mp4",
+        "account": 5,
+        "at": "2026-12-26T23:32:52"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-1221114041400e-115713.mp4",
+      "script": {
+        "title": "트루쿡 시그니처 플렉스 TPU 도마",
+        "lines": [
+          "도마 보관, 번거로우세요?",
+          "TPU 소재로 유연한 플렉스 도마예요",
+          "칼자국을 줄여주는 소재예요",
+          "S, M, L 3종 세트예요",
+          "근데 진짜 포인트는 거치대예요",
+          "전용 거치대가 함께 들어 있어요",
+          "보관과 건조가 편리한 구성이에요",
+          "도마를 새로 장만하려는 분께 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "18132001183676296",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-26T23:36:48"
+    },
+    "persona": "생활 꿀팁형",
+    "account": 5
   },
   "상품:폰타나나폴리뽀모도로토마토파스타소스,600g,2개": {
     "name": "폰타나 나폴리 뽀모도로 토마토 파스타소스, 600g, 2개",
