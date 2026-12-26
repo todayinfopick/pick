@@ -18836,10 +18836,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798295571/coupang-autopost/qn54mwxwt2fgng31kp2s.mp4",
         "account": 5,
         "at": "2026-12-26T23:32:52"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798295829/coupang-autopost/mmox4wdyyo0nmmrocrgp.mp4",
+        "account": 5,
+        "at": "2026-12-26T23:37:11"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261226-1221114041400e-115713.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-1221114041400ei-115819.mp4",
       "script": {
         "title": "트루쿡 시그니처 플렉스 TPU 도마",
         "lines": [
@@ -18861,7 +18867,14 @@
       "at": "2026-12-26T23:36:48"
     },
     "persona": "생활 꿀팁형",
-    "account": 5
+    "account": 5,
+    "no": 3,
+    "instagram": {
+      "id": "18118092605142678",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-26T23:38:34"
+    }
   },
   "상품:폰타나나폴리뽀모도로토마토파스타소스,600g,2개": {
     "name": "폰타나 나폴리 뽀모도로 토마토 파스타소스, 600g, 2개",
