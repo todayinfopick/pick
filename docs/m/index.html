@@ -497,7 +497,7 @@ function showSettings(){
   $('#tkSave').onclick=async()=>{const v=$('#tk').value.replace(/[^\x21-\x7E]/g,'');const o=$('#tkOut');
     if(v)store.set('token',v);if(!token()){o.textContent='키 칸이 비어 있어요.';return}
     o.textContent='확인 중…';
-    try{const r=await gh('GET',`branches/${BRANCH}`);const ok=r&&(await fetch(API,{headers:{Authorization:'Bearer '+token(),Accept:'application/vnd.github+json'}}).then(x=>x.json())).permissions?.push;
+    try{const r=await gh('GET',`branches/${BRANCH}`);const ok=r&&(await fetch(API.replace(/\/$/,''),{headers:{Authorization:'Bearer '+token(),Accept:'application/vnd.github+json'}}).then(x=>x.json())).permissions?.push;  // 끝의 / 때문에 깃허브가 주소를 바꿔 보내서(리다이렉트) 폰 브라우저가 키 붙은 요청을 막았음
       o.textContent=ok?'✓ 키가 맞아요. 저장·완료 표시를 쓸 수 있어요.':'키는 맞지만 쓰기 권한이 안 보여요. 저장할 때 막히면 키 권한(Contents 읽기·쓰기)을 확인해 주세요.'}
     catch(e){let msg=e.message;
       if(e instanceof TypeError){ // 네트워크·브라우저 차단: 어디서 막혔는지 가려서 보여 줌 (키 값은 보여 주지 않음)
