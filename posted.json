@@ -18828,7 +18828,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-21_jEsuUiCRZA_120647_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798290137/coupang-autopost/a2eeirimhmdtifqeaw0i.mp4",
+        "account": 1,
+        "at": "2026-12-26T22:02:18"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12211050153b3b-114940.mp4",
+      "script": {
+        "title": "폰타나 나폴리 뽀모도로 토마토 파스타소스",
+        "lines": [
+          "집 파스타 맛이 아쉬운가요?",
+          "100% 지중해산 토마토로 만든 소스예요",
+          "나폴리 스타일 뽀모도로 파스타소스예요",
+          "상큼하면서 진한 맛을 내세워요",
+          "근데 진짜 포인트는 용량이에요",
+          "600g짜리가 2개 들어 있어요",
+          "넉넉하게 두고 쓰기 좋아요",
+          "집에서 이탈리아 맛을 내고 싶은 분께 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "17936724756165314",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-26T22:06:15"
+    },
+    "persona": "취향 저격형",
+    "account": 1
   },
   "상품:클리덴트치아교정기세정폼,1개,150ml": {
     "name": "클리덴트 치아교정기 세정폼, 1개, 150ml",
