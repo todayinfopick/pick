@@ -18396,7 +18396,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-21_jEqv3c1Woe_115715_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798279374/coupang-autopost/g2eeoyngn6yhnrj9tvfm.mp4",
+        "account": 4,
+        "at": "2026-12-26T19:02:56"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-1221102233f136-115437.mp4",
+      "script": {
+        "title": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량",
+        "lines": [
+          "청소가 매일 귀찮으세요?",
+          "물걸레와 흡입을 한 번에 해주는 로봇청소기예요",
+          "자율주행으로 알아서 집 안을 돌아다녀요",
+          "강력흡입이라 청소가 한결 가벼워져요",
+          "청소가 끝나면 알아서 충전까지 해줘요",
+          "근데 진짜 포인트는 손이 덜 간다는 거예요",
+          "대용량이라 넉넉하게 쓰기 좋아요",
+          "매일 청소가 부담인 분께 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "18587631661076003",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-26T19:07:00"
+    },
+    "persona": "현실 공감형",
+    "account": 4
   },
   "상품:에이지투웨니스샤이닝드롭에디션핑크팩트12.5g세트,23호핑크라떼,1개": {
     "name": "에이지투웨니스 샤이닝드롭 에디션 핑크 팩트 12.5g 세트, 23호 핑크라떼, 1개",
