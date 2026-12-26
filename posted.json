@@ -18741,10 +18741,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798291938/coupang-autopost/kseavwka00yqyljjftvq.mp4",
         "account": 2,
         "at": "2026-12-26T22:32:19"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798292356/coupang-autopost/okxguub8jny4vlmkudsy.mp4",
+        "account": 2,
+        "at": "2026-12-26T22:39:17"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261226-1221102719936c-115145.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-1221102719936ci-115246.mp4",
       "script": {
         "title": "YEAAYE 사이드 테이블 멀티 레이어 이동식 트롤리 3단",
         "lines": [
@@ -18766,7 +18772,14 @@
       "at": "2026-12-26T22:36:21"
     },
     "persona": "가성비 발견형",
-    "account": 2
+    "account": 2,
+    "no": 148,
+    "instagram": {
+      "id": "18128093897515326",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-26T22:40:07"
+    }
   },
   "상품:트루쿡시그니처플렉스tpu도마": {
     "name": "트루쿡 시그니처 플렉스 TPU 도마",
