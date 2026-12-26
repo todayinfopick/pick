@@ -18492,7 +18492,40 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-21_jEqFMGIv80_120037_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798281148/coupang-autopost/kqwvb6ibecrxqqbyghjt.mp4",
+        "account": 5,
+        "at": "2026-12-26T19:32:29"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-1221102501674e-115629.mp4",
+      "script": {
+        "title": "에이지투웨니스 샤이닝드롭 에디션 핑크 팩트 12.5g 세트",
+        "lines": [
+          "화사한 팩트 찾으세요?",
+          "핑크 글리터 디자인의 팩트예요",
+          "파우치에서 꺼낼 때마다 눈길이 가요",
+          "마블 패턴이라 보는 재미도 있어요",
+          "에센스 성분이 들어 있어요",
+          "근데 진짜 포인트는 컬러예요",
+          "핑크라떼 컬러로 화사한 분위기를 낼 수 있어요",
+          "5g 세트라 구성도 챙겨 볼 만해요",
+          "화사한 팩트가 필요한 분께 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "18091392983315150",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-26T19:36:29"
+    },
+    "persona": "찐친 추천형",
+    "account": 5
   },
   "상품:yeaaye사이드테이블멀티레이어이동식트롤리3단": {
     "name": "YEAAYE 사이드 테이블 멀티 레이어 이동식 트롤리 3단",
