@@ -18499,10 +18499,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798281148/coupang-autopost/kqwvb6ibecrxqqbyghjt.mp4",
         "account": 5,
         "at": "2026-12-26T19:32:29"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798281414/coupang-autopost/crmzgzidk0ypecrbfjax.mp4",
+        "account": 5,
+        "at": "2026-12-26T19:36:54"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261226-1221102501674e-115629.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-1221102501674ei-115734.mp4",
       "script": {
         "title": "에이지투웨니스 샤이닝드롭 에디션 핑크 팩트 12.5g 세트",
         "lines": [
@@ -18525,7 +18531,14 @@
       "at": "2026-12-26T19:36:29"
     },
     "persona": "찐친 추천형",
-    "account": 5
+    "account": 5,
+    "no": 1,
+    "instagram": {
+      "id": "18130250399291765",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-26T19:37:28"
+    }
   },
   "상품:yeaaye사이드테이블멀티레이어이동식트롤리3단": {
     "name": "YEAAYE 사이드 테이블 멀티 레이어 이동식 트롤리 3단",
