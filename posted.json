@@ -18734,7 +18734,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-21_jEqR0f3GWi_120247_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798291938/coupang-autopost/kseavwka00yqyljjftvq.mp4",
+        "account": 2,
+        "at": "2026-12-26T22:32:19"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-1221102719936c-115145.mp4",
+      "script": {
+        "title": "YEAAYE 사이드 테이블 멀티 레이어 이동식 트롤리 3단",
+        "lines": [
+          "수납 공간이 부족하세요?",
+          "바퀴 달린 3단 트롤리예요",
+          "필요한 곳 어디든 끌고 다닐 수 있어요",
+          "상단은 우드톤 테이블이에요",
+          "아래 2단 바스켓으로 넉넉하게 수납해요",
+          "근데 진짜 포인트는 활용도예요",
+          "거실이든 침실이든 두기 좋아요",
+          "수납 공간이 아쉬운 분께 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "18118203398145251",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-26T22:36:21"
+    },
+    "persona": "가성비 발견형",
+    "account": 2
   },
   "상품:트루쿡시그니처플렉스tpu도마": {
     "name": "트루쿡 시그니처 플렉스 TPU 도마",
