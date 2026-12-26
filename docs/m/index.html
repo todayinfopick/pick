@@ -499,7 +499,16 @@ function showSettings(){
     o.textContent='확인 중…';
     try{const r=await gh('GET',`branches/${BRANCH}`);const ok=r&&(await fetch(API,{headers:{Authorization:'Bearer '+token(),Accept:'application/vnd.github+json'}}).then(x=>x.json())).permissions?.push;
       o.textContent=ok?'✓ 키가 맞아요. 저장·완료 표시를 쓸 수 있어요.':'키는 맞지만 쓰기 권한이 안 보여요. 저장할 때 막히면 키 권한(Contents 읽기·쓰기)을 확인해 주세요.'}
-    catch(e){o.textContent='⚠ '+e.message}};
+    catch(e){let msg=e.message;
+      if(e instanceof TypeError){ // 네트워크·브라우저 차단: 어디서 막혔는지 가려서 보여 줌 (키 값은 보여 주지 않음)
+        const k=token(),kind=/^github_pat_/.test(k)?'세분화 키':/^gh[pousr]_/.test(k)?'일반 키':'알 수 없는 모양';
+        let a='',b='',c='';
+        try{await fetch('https://api.github.com/zen',{cache:'no-store'});a='깃허브 연결: 됨'}catch(_){a='깃허브 연결: 안 됨'}
+        try{await fetch(API+`branches/${BRANCH}`,{cache:'no-store',headers:{Accept:'application/vnd.github+json'}});b='키 없이 조회: 됨'}catch(_){b='키 없이 조회: 안 됨'}
+        try{await fetch(BASE+'index.json?t='+Date.now(),{cache:'no-store'});c='글 목록 주소: 열림'}catch(_){c='글 목록 주소: 안 열림'}
+        msg='연결 실패 · '+a+' · '+b+' · '+c+' · 키 길이 '+k.length+'자 ('+kind+')';
+        o.innerHTML='⚠ '+esc(msg)+'<br><small>이 줄을 그대로 Claude에게 보내 주세요. 와이파이↔LTE를 바꾸거나 크롬 앱으로 열어 보세요.</small>';return}
+      o.textContent='⚠ '+msg}};
   const d=$('#tkDel');if(d)d.onclick=()=>{if(confirm('이 폰에서 키를 지울까요?')){store.set('token','');showSettings()}};
 }
 
