@@ -18334,7 +18334,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-21_jEp95oEFqu_115048_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798288339/coupang-autopost/w4l6z5gwuxqj5d5wxkpk.mp4",
+        "account": 5,
+        "at": "2026-12-26T21:32:20"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12211140296b1b-115654.mp4",
+      "script": {
+        "title": "하이뮨 프로틴 밸런스 액티브 오리지널",
+        "lines": [
+          "단백질 챙기고 싶으세요?",
+          "한 병에 단백질 20g이 들어 있어요",
+          "BCAA도 4,500mg 함유예요",
+          "저당, 저지방으로 설계됐어요",
+          "근데 진짜 포인트는 간편함이에요",
+          "250ml 혼합음료라 간편하게 마셔요",
+          "18개 구성이라 넉넉하게 두고 마실 수 있어요",
+          "단백질을 간편하게 챙기고 싶은 분께 딱이에요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "18142953094651288",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-26T21:36:18"
+    },
+    "persona": "대상 직격형",
+    "account": 5
   },
   "상품:키루에투명수납함분리형칸막이다용도정리함,4개": {
     "name": "키루에 투명 수납함 분리형 칸막이 다용도 정리함, 4개",
