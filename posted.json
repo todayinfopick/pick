@@ -18974,7 +18974,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-21_jEsxWPZ4j6_120805_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798292837/coupang-autopost/pxswfac3ym1zetjspiio.mp4",
+        "account": 3,
+        "at": "2026-12-26T22:47:18"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12211050590813-115332.mp4",
+      "script": {
+        "title": "클리덴트 치아교정기 세정폼",
+        "lines": [
+          "교정기 틈새, 닦기 번거롭죠?",
+          "거품 세정폼이라 틈새까지 닿아요",
+          "5분쯤 두었다가 물로 헹구면 돼요",
+          "구강 세균 4종 살균을 내세워요",
+          "근데 진짜 포인트는 성분이에요",
+          "걱정 성분 17가지가 무첨가예요",
+          "민트 향이라 산뜻하게 쓰기 좋아요",
+          "교정기 관리가 번거로운 분께 추천해요"
+        ]
+      }
+    },
+    "threads": {
+      "id": "17988345552135821",
+      "kind": "carousel",
+      "manual": true,
+      "at": "2026-12-26T22:51:12"
+    },
+    "persona": "궁금증 독백형",
+    "account": 3
   },
   "상품:코멧사선컷팅테이프클리너3단핸들+거치대+리필4개": {
     "name": "코멧 사선컷팅 테이프 클리너 3단 핸들 + 거치대 + 리필 4개",
