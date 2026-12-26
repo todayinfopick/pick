@@ -18247,10 +18247,16 @@
         "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798282939/coupang-autopost/bkx18vwnqci3sx4wrjq0.mp4",
         "account": 1,
         "at": "2026-12-26T20:02:20"
+      },
+      {
+        "kind": "ig",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798283832/coupang-autopost/eycmla87j2ccwscgg0pd.mp4",
+        "account": 1,
+        "at": "2026-12-26T20:17:12"
       }
     ],
     "reel_voice": {
-      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12101024594109-114916.mp4",
+      "file": "/home/runner/work/pick/pick/manual/vid/20261226-12101024594109i-115015.mp4",
       "script": {
         "title": "아이닉 UV살균 자동 습도조절 퓨어 올 케어 복합식 가습기",
         "lines": [
@@ -18272,7 +18278,13 @@
     },
     "persona": "무심한 추천형",
     "account": 1,
-    "no": 157
+    "no": 157,
+    "instagram": {
+      "id": "18131956087674530",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-26T20:17:47"
+    }
   },
   "상품:하이뮨프로틴밸런스액티브오리지널,250ml,18개": {
     "name": "하이뮨 프로틴 밸런스 액티브 오리지널, 250ml, 18개",
