@@ -4870,7 +4870,15 @@
    "57f6ad19ca844450ed58c62fb15cd9b6",
    "3452792f73b265b829dfcda5dbaea63b",
    "b93535138ed62870f55155e012806b0f",
-   "2ee1a9a085b1ac5e8765741f3b02b790"
+   "2ee1a9a085b1ac5e8765741f3b02b790",
+   "ae7bdfaaac61db23631ccb0dfc74d006",
+   "67863864762be27da55ff1d63687a75e",
+   "ea7a4542579c2af491e6ce031c6785b4",
+   "4cc24de382a327fdf363b62d227beafd",
+   "6c7e703e6106f997e752652029e75870",
+   "8097f7d354c48a8bd338a3c0b225aa9a",
+   "2024663ed6cbe193a383f446492bf9b0",
+   "84261e44ff0c870131301b2968353fc8"
   ],
   "drop": []
  },
@@ -4950,5 +4958,74 @@
    "fc1648d1ee5b1186b0ad231d20909542"
   ],
   "drop": []
+ },
+ "해통령 더 간편한 육수명장": {
+  "seen": [
+   "c133742d7a77da6deef36e97988aaf58",
+   "c6952a1aedb3acd4a823b53e4943699c",
+   "c23bf86a20e404ea1deab8d0b247796f",
+   "d10a195da6c6a00641667a37d3898674",
+   "6ea08df46d82a83e40239b596c3dc0a1",
+   "f06d20f55ff5cb70033f44504071337c",
+   "b73edc97f1608148a14af1ea4c0671e6",
+   "0c55212111c561ca0c49e28d74034a62",
+   "535cc0fb892f713dd460871073472372",
+   "b974d0d144282830a078b879b3a1c4f5"
+  ],
+  "drop": [
+   "b73edc97f1608148a14af1ea4c0671e6"
+  ]
+ },
+ "CONA 마일드로스트 원두커피스틱": {
+  "seen": [
+   "e5217e4ab3a801c3d78845541dcb6db4",
+   "4ad257d04b98d9bffc7a81a8ca3b6083",
+   "7a837b95dac6c34fcb4b593354b1e1fd",
+   "ecc873a96919ad343afe936a894414ae",
+   "a1ae1aa3d61728a97a52e979694da8be"
+  ],
+  "drop": []
+ },
+ "려 흑운 모근강화 볼륨케어 샴푸": {
+  "seen": [
+   "2fb18b12be3707e710309403dd91bf79",
+   "e4f994803fd9fa955aad852934e23f0d"
+  ],
+  "drop": []
+ },
+ "헤드앤숄더 두피 토탈 솔루션 애플 프레쉬 샴푸": {
+  "seen": [
+   "54b88e095b37acfb7b0eea14412e1af0",
+   "c99db67cdbb5b7d72277e460506bade1",
+   "a47585882b19ae3f1bbacbf828adb0f4",
+   "ffa9d1e2f7c1e693080cf020bf798d4b",
+   "d84146c9b7e17a8b3dfcc2c1dda0f62f",
+   "6541dfd2bb59f7d9930167db300e087f",
+   "d5269ac3ceab9e8df361e149579e736f",
+   "cf70fa970d5ce6c79efc1d2e034e6a08"
+  ],
+  "drop": [
+   "c99db67cdbb5b7d72277e460506bade1"
+  ]
+ },
+ "샘표 밸런스죽 동지 찹쌀통팥죽": {
+  "seen": [
+   "86cdedddbd264cb66b84f3e48e7dded6",
+   "259d197454bb12d8bfb44a9738d12514",
+   "842f1cc852e9d84fa4ed4833541ae770",
+   "df311ae9ab86b2169e31561f75c38fd7",
+   "01ccfe176d8496d23b2293217eb3c61d",
+   "5e0b9643f16b6167a43e6bcce7e3f665",
+   "ed2aedd36227cbc4b7d9abdd7d518cf4",
+   "0ee3e2a542a1d507ba4e46c291accaf0",
+   "12d0df420575d56a04d810d51face0eb",
+   "a5e724e5c5ffe14415ed566de7984a1d",
+   "9a630f15a7095977969722d7efc81419",
+   "99b0d1de9000f4a9b5ce2ac3ad463b32"
+  ],
+  "drop": [
+   "5e0b9643f16b6167a43e6bcce7e3f665",
+   "0ee3e2a542a1d507ba4e46c291accaf0"
+  ]
  }
 }
