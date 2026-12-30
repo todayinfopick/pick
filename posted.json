@@ -19131,7 +19131,39 @@
         "url": "https://github.com/todayinfopick/pick/releases/download/shorts/shorts_2026-12-21_jEsOBcoiJw_121101_thumb.jpg"
       },
       "thumb_v": 3
-    }
+    },
+    "videos": [
+      {
+        "kind": "base",
+        "url": "https://res.cloudinary.com/jka7y06m/video/upload/v1798641164/coupang-autopost/dpl1kd1yq1libwz0vr9a.mp4",
+        "account": 4,
+        "at": "2026-12-30T23:32:45"
+      }
+    ],
+    "reel_voice": {
+      "file": "/home/runner/work/pick/pick/manual/vid/20261230-1221110926e98c-205249.mp4",
+      "script": {
+        "title": "코멧 사선컷팅 테이프 클리너 3단 핸들 + 거치대 + 리필 4개",
+        "lines": [
+          "돌돌이 떼기 귀찮으셨죠?",
+          "코멧 돌돌이는 테이프가 사선으로 잘려 있어요.",
+          "한 장씩 깔끔하게 떼어낼 수 있어요.",
+          "3단 핸들이라 길이를 조절할 수 있어요.",
+          "손잡이를 늘리면 바닥 청소가 편해요.",
+          "근데 진짜 포인트는 구성이에요.",
+          "전용 거치대에 교체용 리필 4개가 들어 있어요.",
+          "머리카락 때문에 자주 청소하는 분께 추천해요."
+        ]
+      }
+    },
+    "threads": {
+      "id": "18086250584372516",
+      "kind": "video",
+      "manual": true,
+      "at": "2026-12-30T23:36:30"
+    },
+    "persona": "현실 공감형",
+    "account": 4
   },
   "상품:투쿨포스쿨아트클래스바이로댕쉐딩9.5g+듀얼컨투어브러쉬,클래식,1개": {
     "name": "투쿨포스쿨 아트클래스 바이로댕 쉐딩 9.5g + 듀얼 컨투어 브러쉬, 클래식, 1개",
