@@ -225,15 +225,6 @@
   },
   "_general": [
     {
-      "topic": "국내 K-뷰티 수출 61.7% 급증",
-      "id": "18148849810573713",
-      "ig_id": null,
-      "photo_id": "pixabay:5893480",
-      "account": 1,
-      "manual": true,
-      "at": "2026-11-24T09:53:43"
-    },
-    {
       "topic": "김혜수 MAMA 인어공주 스타일링",
       "id": null,
       "ig_id": "18501652381103479",
@@ -1371,6 +1362,16 @@
       "manual": true,
       "at": "2026-12-31T23:46:44",
       "persona": "이슈 직격형"
+    },
+    {
+      "topic": "2027 CES 출격하는 K-뷰티 맞춤형 기술",
+      "id": "18008480571052765",
+      "ig_id": null,
+      "photo_id": null,
+      "account": 1,
+      "manual": true,
+      "at": "2027-01-01T08:51:10",
+      "persona": "소신 발언형"
     }
   ],
   "상품:솔루시안pdrn+egf리바이탈라이징크림": {
