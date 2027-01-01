@@ -226,15 +226,6 @@
   "_general": [
     {
       "topic": "삼권분립 흔드는 초유의 사법 탄핵 사설",
-      "id": "18134235151837978",
-      "ig_id": null,
-      "photo_id": "pixabay:599474",
-      "account": 2,
-      "manual": true,
-      "at": "2026-11-25T11:01:52"
-    },
-    {
-      "topic": "삼권분립 흔드는 초유의 사법 탄핵 사설",
       "id": null,
       "ig_id": "18100804400114008",
       "photo_id": "pixabay:63193",
@@ -1381,6 +1372,16 @@
       "manual": true,
       "at": "2027-01-01T12:02:31",
       "persona": "공감 유머형"
+    },
+    {
+      "topic": "김인석 갑상선암 투병 고백",
+      "id": "17923133391263830",
+      "ig_id": null,
+      "photo_id": null,
+      "account": 1,
+      "manual": true,
+      "at": "2027-01-01T21:48:09",
+      "persona": "놀라움 발견형"
     }
   ],
   "상품:솔루시안pdrn+egf리바이탈라이징크림": {
