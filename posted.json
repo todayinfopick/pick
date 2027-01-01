@@ -225,15 +225,6 @@
   },
   "_general": [
     {
-      "topic": "김혜수 MAMA 인어공주 스타일링",
-      "id": null,
-      "ig_id": "18206525809328926",
-      "photo_id": "pixabay:4742749",
-      "account": 1,
-      "manual": true,
-      "at": "2026-11-24T18:03:40"
-    },
-    {
       "topic": "음주운전 고경표 경찰 출석 조사",
       "id": "18020523512968131",
       "ig_id": null,
@@ -1375,6 +1366,16 @@
       "account": 5,
       "manual": true,
       "at": "2027-01-01T10:02:10",
+      "persona": "숫자 임팩트형"
+    },
+    {
+      "topic": "50세 이상 60% 골감소증, 새해 뼈 관리",
+      "id": "18034515623924054",
+      "ig_id": null,
+      "photo_id": null,
+      "account": 1,
+      "manual": true,
+      "at": "2027-01-01T10:54:43",
       "persona": "숫자 임팩트형"
     }
   ],
