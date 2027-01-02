@@ -1,0 +1,180 @@
+{
+ "schemaVersion": 1,
+ "platform": "tistory",
+ "blogName": "오늘의 자동차",
+ "category": "유지·정비",
+ "title": "\"주행 중 갑자기 시동이 꺼진다고?\".. 연료 필터와 인젝터 교체 주기 및 관리법",
+ "tags": [
+  "연료 필터와 인젝터",
+  "연료필터 교체주기",
+  "인젝터 클리닝",
+  "시동 꺼짐 예방",
+  "자동차 소모품",
+  "자동차 정비",
+  "연료 계통 점검"
+ ],
+ "blocks": [
+  {
+   "id": "b001",
+   "type": "PARAGRAPH",
+   "text": "차를 몰다 보면 언젠가 한 번쯤 겪게 되는 아찔한 순간인 주행 중 시동 꺼짐을 예방하려면, 엔진으로 가는 생명줄인 연료 필터와 인젝터의 주기적인 점검이 필수적입니다. 지난 편에서 다룬 자동차 퓨즈와 릴레이 점검법에 이어, 이번에는 엔진으로 가는 생명줄을 책임지는 부품을 살펴볼 차례입니다. 이와 같은 연료 공급 불량과 시동 꺼짐 예방을 위해서는 연료 필터와 인젝터의 상태를 주기적으로 확인하는 것이 무엇보다 중요합니다. 많은 운전자들이 엔진 오일이나 타이어 교체 같은 눈에 띄는 소모품만 신경 쓰고 이 부분을 놓치기 쉽습니다. 막상 문제가 터지면 견인 수리비가 크게 나올 수 있어서 미리미리 점검하는 습관이 필요합니다. 연료 계통의 문제는 단순히 차가 멈추는 것을 넘어 안전과 직결되므로 더욱 세심한 주의를 기울여야 합니다.",
+   "marks": [
+    "연료 필터와 인젝터"
+   ]
+  },
+  {
+   "id": "b002",
+   "type": "H2",
+   "text": "연료 필터 교체 시기를 놓치면 생기는 일"
+  },
+  {
+   "id": "b003",
+   "type": "PARAGRAPH",
+   "text": "연료 필터는 연료탱크 속 불순물이나 수분이 엔진 내부로 흘러들어가지 않도록 걸러주는 핵심 소모품입니다. 만약 이 필터를 너무 오래 쓰면 내부 여과지에 이물질이 겹겹이 쌓여 연료가 원활하게 흐르지 못합니다. 결국 연료 공급 불량으로 이어져 가속할 때 차가 꿀렁이거나 고속 주행 중 시동이 꺼지는 아찔한 현상이 발생합니다.",
+   "marks": [
+    "연료 공급 불량"
+   ]
+  },
+  {
+   "id": "b004",
+   "type": "PARAGRAPH",
+   "text": "가솔린 차량과 디젤 차량에 따라 관리 방식에 차이가 있는데, 특히 수분에 취약한 디젤차는 더욱 주의를 기울여야 합니다. 디젤 연료는 가솔린에 비해 수분 흡수 성질이 강하고 고압을 다루기 때문에 수분 분리 기능을 하는 필터의 역할이 절대적입니다. 흔히 하는 실수는 \"차에 별다른 이상이 없으니 괜찮겠지\" 하며 교체 주기를 훌쩍 넘기는 것입니다. 보통 디젤은 3만~6만km 사이, 가솔린은 이보다 길지만 연료 모터 점검 시 함께 확인하는 것이 안전합니다. 시동을 걸 때 평소보다 엔진이 도는 시간이 길어지거나 엑셀을 밟아도 반응이 둔한가요? 이미 필터 수명이 다해간다는 신호로 볼 수 있습니다."
+  },
+  {
+   "id": "b005",
+   "type": "H2",
+   "text": "미세한 구멍으로 연료를 뿜어내는 인젝터의 정체"
+  },
+  {
+   "id": "b006",
+   "type": "PARAGRAPH",
+   "text": "필터를 통과한 연료를 엔진 연소실에 안개처럼 곱게 분사해 주는 부품이 바로 인젝터입니다. 이 인젝터 노즐 입구에 카본 때나 미세 찌꺼기가 고착되면 연료가 고르게 퍼지지 못하고 한쪽으로 쏠리거나 방울지게 분사됩니다."
+  },
+  {
+   "id": "b007",
+   "type": "PARAGRAPH",
+   "text": "이로 인해 엔진 출력이 떨어지고 공회전 시 차체가 심하게 떨리는 증상이 나타납니다. 구체적으로 어떤 신호들이 나타나는지 살펴볼까요?"
+  },
+  {
+   "id": "b008",
+   "type": "PARAGRAPH",
+   "text": "• 첫 번째, 아침에 시동을 걸 때 엔진이 덜덜 떨리며 불안정한 모습을 보이고 RPM이 안정되지 않는다."
+  },
+  {
+   "id": "b009",
+   "type": "PARAGRAPH",
+   "text": "• 두 번째, 신호 대기 등으로 정차 중일 때 RPM 바늘이 심하게 오르내리며 차체 전체로 미세한 진동이 전해진다."
+  },
+  {
+   "id": "b010",
+   "type": "PARAGRAPH",
+   "text": "• 세 번째, 예전에 비해 주유 후 주행 가능 거리가 눈에 띄게 짧아지며 연비가 나빠졌다."
+  },
+  {
+   "id": "b011",
+   "type": "PARAGRAPH",
+   "text": "이러한 증상이 느껴진다면 인젝터 클리닝이나 압축 압력을 유지해 주는 동고무 교환 같은 정비 시기가 되었다고 생각하면 편합니다. 부품이 완전히 망가진 뒤에 고가의 인젝터를 통째로 교체하려면 비용 부담이 상당합니다. 따라서 주기적인 연료 첨가제 사용이나 전문 장비를 통한 클리닝 작업으로 카본을 미리 관리하는 것이 좋은 방법입니다."
+  },
+  {
+   "id": "b012",
+   "type": "H2",
+   "text": "직접 눈으로 보고 실천하는 셀프 점검 루틴"
+  },
+  {
+   "id": "b013",
+   "type": "PARAGRAPH",
+   "text": "정비소에 방문하기 전에 내 차의 상태를 직접 가늠해 볼 수 있는 몇 가지 간단한 확인 방법이 있습니다. 먼저 계기판에 평소 보지 못했던 경고등이 들어오지 않는지 살피고, 평탄한 곳에 주차한 뒤 시동을 켜둔 채 보닛을 열어 엔진 쪽에서 불규칙한 소음이나 미세한 떨림이 올라오는지 귀를 기울여 보십시오. 이때 디젤 차량이라면 주기적으로 연료 필터 하단에 고인 수분을 배출해 주는 작업도 셀프 점검으로 실천할 수 있습니다."
+  },
+  {
+   "id": "b014",
+   "type": "HIGHLIGHT",
+   "text": "수분 감지 경고등이 계기판에 점등되거나 주행 중 출력이 급격히 저하되었다면 즉시 안전한 갓길에 차를 세우고 견인 서비스를 부르거나 점검을 받아야 합니다."
+  },
+  {
+   "id": "b015",
+   "type": "QUOTE",
+   "text": "연료 계통 소모품은 전기 장치와 달리 한 번 탈나면 길 한복판에서 견인 입고로 이어지는 경우가 많으니 교체 주기를 달력이나 스마트폰 정비 이력 앱에 꼭 적어두십시오."
+  },
+  {
+   "id": "b016",
+   "type": "TABLE",
+   "headers": [
+    "점검 부품",
+    "주요 역할",
+    "권장 주기 및 관리 팁"
+   ],
+   "rows": [
+    [
+     "연료 필터",
+     "수분 및 이물질 여과",
+     "디젤 3만~6만km / 수분 배출 수시 확인"
+    ],
+    [
+     "인젝터",
+     "연료를 연소실에 정밀 분사",
+     "떨림 발생 시 클리닝 및 동고무 점검"
+    ]
+   ]
+  },
+  {
+   "id": "b017",
+   "type": "PARAGRAPH",
+   "text": "소모품 비용 아끼려다가 큰 정비 빌로 이어지는 경우를 여럿 봐서, 이 계통만큼은 시기를 놓치지 않으려고 노력하는 편입니다. 여러분은 평소 주유할 때 주유소 관리 상태까지 신경 쓰시는 편인가요? 노후된 주유소의 경우 지하 탱크에 수분이 차서 그대로 차량에 유입될 수 있으니 믿을 수 있는 주유소를 이용하는 것도 작은 예방 팁입니다."
+  },
+  {
+   "id": "b018",
+   "type": "PARAGRAPH",
+   "text": "다음 편에서는 [디젤의 귀환 EP.2]나 가솔린 차 모두에서 출력 저하의 주범이 되는 점화 코일과 고압 케이블: 엔진 부조와 출력 저하 원인 해결에 대해 자세히 이어가겠습니다.",
+   "marks": [
+    "점화 코일과 고압 케이블: 엔진 부조와 출력 저하 원인 해결"
+   ]
+  },
+  {
+   "id": "b019",
+   "type": "PARAGRAPH",
+   "text": "오토헤럴드"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "\"주행 중 갑자기 시동이 꺼진다고?\".. 연료 필터와 인젝터 교체 주기 및 관리법",
+   "role": "COVER"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "소모품 관리 가이드",
+   "anchorBlockId": "b016",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "b001",
+   "position": "after_block",
+   "heading": "",
+   "near": "차를 몰다 보면 언젠가 한 번쯤 겪게 되는 아찔한 순간인 주행 중 시동 꺼짐을 예방하려면, 엔진으로 가는 생명줄인 연료 필터와 인젝터의 주기적인 점검이 필수적입니다. 지난 편에서 다룬 자동차 퓨즈와 릴레이 점검법에 ",
+   "alt": "자동차 엔진룸 내부 연료 필터와 인젝터 점검 모습",
+   "ko": "한국의 밝은 실내 자동차 정비소에서, 검은색 플라스틱 상단 커버와 금속 배관이 연결된 원통형의 은색 자동차 연료 필터가 엔진룸 안쪽에 장착되어 있다. 필터 표면에는 약간의 먼지와 사용감이 있으며, 주변으로 검은색 고무 호스와 은색 고정 클립이 함께 보인다. 카메라를 필터 정면 40cm 거리에서 접사하여 필터와 주변 배관이 화면 중앙을 채우도록 배치했다. 은은한 실내 형광등 빛이 금속 표면에 반사되어 부품의 질감이 선명하게 드러난다.",
+   "v": 2,
+   "subject": "자동차 엔진룸 내부의 연료 필터",
+   "en": "Inside a bright indoor auto repair shop in South Korea, a cylindrical silver automotive fuel filter with a black plastic top cover and connected metal pipes is mounted inside an engine bay. The filter surface shows slight dust and wear, with black rubber hoses and silver retaining clips visible nearby. The camera is positioned at a 40cm close-up distance facing the front of the filter, filling the center of the frame with the part and surrounding plumbing. Soft indoor fluorescent light reflects off the metal surface, clearly revealing the texture of the component."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "b004",
+   "position": "after_block",
+   "heading": "연료 필터 교체 시기를 놓치면 생기는 일",
+   "near": "가솔린 차량과 디젤 차량에 따라 관리 방식에 차이가 있는데, 특히 수분에 취약한 디젤차는 더욱 주의를 기울여야 합니다. 디젤 연료는 가솔린에 비해 수분 흡수 성질이 강하고 고압을 다루기 때문에 수분 분리 기능을 하는",
+   "alt": "자동차 연료 필터 탈거 및 교체 작업",
+   "ko": "어두운 작업대 위에서 그려진 디테일한 연필 스케치로, 원통형 자동차 연료 필터를 절단하여 노출된 내부의 주름진 여과지 단면을 보여준다. 하얗던 여과지 주름 사이마다 검은색 이물질과 카본 찌꺼기가 겹겹이 촘촘하게 쌓여 막혀 있는 모습이 세밀하게 묘사되어 있다. 종이 질감의 화면 중앙에 여과지 절단면이 크게 확대되어 있으며, 연필의 섬세한 선화로 종이 섬유와 오염 물질의 차이가 표현되었다. 측면에서 비추는 가상의 빛이 주름진 여과지의 입체적인 깊이감을 강조한다.",
+   "v": 2,
+   "subject": "자동차 연료 필터 내부의 오염된 여과지",
+   "style": "스케치",
+   "en": "A detailed pencil sketch drawn on a dark workbench, showing a cross-section of a cylindrical automotive fuel filter with its internal pleated filter paper exposed. The gaps between the folds of the once-white filter paper are densely packed and clogged layer upon layer with black foreign matter and carbon residue, depicted in fine detail. The cut section of the filter paper is heavily enlarged in the center of the paper-textured frame, with delicate pencil line work expressing the difference between the paper fibers and contaminants. Virtual light shining from the side emphasizes the three-dimensional depth of the pleated filter paper."
+  }
+ ]
+}

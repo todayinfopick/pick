@@ -1,0 +1,150 @@
+{
+ "schemaVersion": 1,
+ "platform": "tistory",
+ "blogName": "오늘의 돈 공부",
+ "category": "세금·연말정산",
+ "title": "종합소득세 단순경비율 기준경비율 차이, 내 수수료 적용 기준",
+ "tags": [
+  "종합소득세 단순경비율과 기준경비율의 이해",
+  "종합소득세",
+  "단순경비율",
+  "기준경비율",
+  "프리랜서세금",
+  "사업소득",
+  "종합소득세신고방법"
+ ],
+ "blocks": [
+  {
+   "id": "b001",
+   "type": "PARAGRAPH",
+   "text": "프리랜서로 일하거나 부업을 병행하다 보면 5월 종합소득세 신고 기간에 어떤 기준으로 세금을 계산해야 할지 막막해지곤 합니다. 장부를 따로 기장하지 않았을 때 적용되는 단순경비율과 기준경비율은 세금의 규모를 좌우하는 아주 중요한 열쇠가 되므로 개념을 정확히 이해하는 것이 필수적입니다."
+  },
+  {
+   "id": "b002",
+   "type": "H2",
+   "text": "종합소득세 단순경비율과 기준경비율의 이해, 내 수수료는 어디에 속할까"
+  },
+  {
+   "id": "b003",
+   "type": "PARAGRAPH",
+   "text": "종합소득세 단순경비율과 기준경비율의 이해를 돕기 위해 먼저 두 제도의 핵심 개념부터 짚어볼게요. 세금을 계산할 때 실제 쓴 비용을 증빙하기 어려우면 국가에서 정해둔 업종별 경비율을 대신 적용하게 되거든요. 여기서 단순경비율은 말 그대로 나라에서 인정해 주는 비용 비율이 꽤 높아서, 수입 중에서 일정 비율을 뺀 나머지만 이익으로 보고 세금을 매기는 방식입니다. 반면에 기준경비율은 주요 경비(재료비, 인건비, 임차료 등)는 실제 증빙을 하되, 나머지 부수적인 경비는 나라가 정한 기준율만큼만 인정해 주는 구조를 뜻해요.",
+   "marks": [
+    "업종별 경비율",
+    "단순경비율",
+    "기준경비율"
+   ]
+  },
+  {
+   "id": "b004",
+   "type": "PARAGRAPH",
+   "text": "이 두 제도의 가장 큰 차이는 바로 '비용을 인정받는 방식과 범위'에 있습니다. 단순경비율은 영수증이나 증빙 서류를 제대로 챙기지 못했어도 나라에서 정한 일정 비율만큼 비용으로 통 크게 인정해 주기 때문에 세금 부담을 대폭 덜 수 있죠. 하지만 기준경비율은 내가 실제로 쓴 주요 경비(인건비나 임차료, 매입비용 등)에 대한 증빙을 확실하게 갖추지 못하면, 세법상 인정받는 비용이 턱없이 부족해져 결국 소득이 크게 잡히고 세금 부담이 눈덩이처럼 불어날 수 있어요."
+  },
+  {
+   "id": "b005",
+   "type": "HIGHLIGHT",
+   "text": "수입 금액이 일정 기준을 넘어가면 단순경비율 대상에서 기준경비율 대상으로 바뀌므로 홈택스에서 미리 확인해야 해요"
+  },
+  {
+   "id": "b006",
+   "type": "H2",
+   "text": "내 수수료와 업종 코드는 도대체 어디에 해당할까"
+  },
+  {
+   "id": "b007",
+   "type": "PARAGRAPH",
+   "text": "수많은 프리랜서와 N잡러들이 가장 헷갈려 하는 부분이 바로 내 수수료가 어떤 경비율 적용을 받느냐는 점입니다. 홈택스에 로그인해 보면 국세청이 매년 업종별로 부여한 업종 코드가 적혀 있어요. 이 업종 코드와 해당 과세기간의 수입 금액 규모에 따라 내가 단순경비율 적용 대상인지, 아니면 기준경비율 적용 대상인지 갈리게 된답니다.",
+   "marks": [
+    "업종 코드"
+   ]
+  },
+  {
+   "id": "b008",
+   "type": "PARAGRAPH",
+   "text": "• 단순경비율 적용: 신규 사업자이거나 직전 과세기간의 수입 금액이 업종별 기준 미만일 때 주로 해당"
+  },
+  {
+   "id": "b009",
+   "type": "PARAGRAPH",
+   "text": "• 기준경비율 적용: 직전 과세기간 수입 금액이 일정 규모 이상인 장부 미기장 사업자에게 적용"
+  },
+  {
+   "id": "b010",
+   "type": "PARAGRAPH",
+   "text": "자신이 어떤 업종 코드에 속하는지는 홈택스의 '기준·단순경비율 조회' 메뉴에서 직접 검색해 볼 수 있어요. 같은 프리랜서라고 하더라도 디자이너, 작가, 프로그래머, 강사 등 세부 업종 코드에 따라 적용되는 경비율 숫자가 다르고, 직전 연도에 벌어들인 수입 총액에 따라 기준이 판이하게 달라지므로 면밀하게 대조해 봐야 합니다."
+  },
+  {
+   "id": "b011",
+   "type": "QUOTE",
+   "text": "수입이 적다고 해서 무조건 단순경비율이 적용되는 것은 아니며, 업종별 직전 연도 수입 기준을 철저히 따져봐야 해요."
+  },
+  {
+   "id": "b012",
+   "type": "H2",
+   "text": "경비율 선택 하나로 세금 부담이 확 달라지는 이유"
+  },
+  {
+   "id": "b013",
+   "type": "PARAGRAPH",
+   "text": "어떤 경비율이 적용되느냐에 따라 납부해야 할 세금 액수가 천차만별로 달라집니다. 단순경비율 대상자라면 장부를 안 썼어도 알아서 큰 비용을 인정받아 세금 부담이 크게 줄어들지만, 기준경비율 대상자가 장부도 안 쓰고 경비율마저 기준경비율로 적용받게 되면 인정받는 비용이 줄어들어 세금 폭탄을 맞을 수도 있어요. 그래서 주요 경비에 대한 증빙을 챙기지 못했다면 기준경비율 계산 시 적용되는 '배율' 때문에 예상보다 훨씬 많은 세금이 나올 수 있답니다.",
+   "marks": [
+    "세금 폭탄"
+   ]
+  },
+  {
+   "id": "b014",
+   "type": "PARAGRAPH",
+   "text": "실제로 종합소득세를 신고할 때 이 경비율 판단을 잘못하여 불필요한 세금을 더 내거나 가산세를 걱정하는 경우가 적지 않습니다. 따라서 N잡러나 프리랜서라면 매년 5월 신고 기간이 되기 전, 홈택스 사이트에 접속하여 본인의 직전 연도 수입 금액과 업종별 기준을 반드시 확인하는 습관을 들여야 해요. 만약 기준경비율 대상자에 해당한다면 지금부터라도 사업과 관련된 주요 경비 지출 내역과 영수증, 세금계산서 등을 꼼꼼히 모아두는 것이 좋습니다."
+  },
+  {
+   "id": "b015",
+   "type": "PARAGRAPH",
+   "text": "다음 편에서는 실제 홈택스에서 내 경비율을 조회하고 신고할 때 놓치기 쉬운 실전 요령을 이어 갈까요?"
+  },
+  {
+   "id": "b016",
+   "type": "PARAGRAPH",
+   "text": "국세청 홈택스 안내 및 소득세법 시행령 기준"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "종합소득세 단순경비율 기준경비율 차이, 내 수수료 적용 기준",
+   "role": "COVER"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "기준경비율은 주요 경비 증빙이 핵심",
+   "anchorBlockId": "b014",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "b001",
+   "position": "after_block",
+   "heading": "",
+   "near": "프리랜서로 일하거나 부업을 병행하다 보면 5월 종합소득세 신고 기간에 어떤 기준으로 세금을 계산해야 할지 막막해지곤 합니다. 장부를 따로 기장하지 않았을 때 적용되는 단순경비율과 기준경비율은 세금의 규모를 좌우하는 ",
+   "alt": "종합소득세 신고 서류를 검토하는 모습",
+   "ko": "5월의 따스한 봄 햇살이 창문으로 부드럽게 들어오는 한국의 어느 아파트 거실 책상 위에서, 프리랜서가 노트북을 앞에 두고 고민스러운 표정으로 앉아 있다. 노트북 화면에는 국세청 홈택스 메인 페이지가 띄워져 있으며 주변에는 깔끔한 수첩과 볼펜 한 자루가 놓여 있다. 전체적으로 차분하고 정돈된 분위기 속에서 종합소득세 신고를 앞둔 긴장감이 느껴지는 사실적인 생활 장면이다. 카메라 위치는 정면에서 약간 비스듬하게 책상 전체를 담았다.",
+   "v": 2,
+   "subject": "5월 햇살이 드는 한국의 깔끔한 홈오피스 책상 위에 놓인 노트북 화면",
+   "en": "A freelance worker sits with a worried expression in front of a laptop on a clean desk in a Korean apartment living room, where warm spring sunlight streams softly through the window in May. The laptop screen displays the National Tax Service Hometax main page, and a neat notebook with a single ballpoint pen rests beside it. In a calm and organized atmosphere, the realistic scene captures the tension ahead of the comprehensive income tax reporting period. The camera angle is slightly angled from the front, capturing the entire desk setup."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "b005",
+   "position": "after_block",
+   "heading": "종합소득세 단순경비율과 기준경비율의 이해, 내 수수료는 어디에 속할까",
+   "near": "수입 금액이 일정 기준을 넘어가면 단순경비율 대상에서 기준경비율 대상으로 바뀌므로 홈택스에서 미리 확인해야 해요",
+   "alt": "노트북으로 세금 계산을 확인하는 모습",
+   "ko": "늦은 오후의 은은한 실내 조명이 비치는 한국의 서재 책상 위에서, 세금 신고 서류와 다양한 업종별 안내문 출력물이 복잡하게 흩어져 있다. 화면 중앙에는 하얀색 A4 용지에 인쇄된 종합소득세 신고 안내문 1장과 그 옆에 영수증 2장이 나란히 놓여 있어 장부 미기장에 따른 복잡한 상황을 보여준다. 함께 보이는 것은 검은색 만년필 한 자루와 계산기 1대뿐이며, 주변은 정리되지 않은 듯한 현실적인 세금 신고 현장의 분위기를 띤다. 카메라 위치는 책상 위 수직 45도 각도에서 아래를 내려다보듯 촬영했다.",
+   "v": 2,
+   "subject": "종합소득세 신고 안내문과 영수증들이 어지럽게 놓인 책상",
+   "en": "On a study desk in Korea illuminated by soft late afternoon indoor lighting, tax return documents and various industry-specific guide printouts are scattered complexly. In the center of the frame, a single sheet of comprehensive income tax reporting guide printed on white A4 paper and two receipts placed side by side illustrate the complicated situation of keeping no books. The only other items visible are a black fountain pen and a calculator, conveying the realistic, cluttered atmosphere of a tax preparation desk. The camera is positioned at a 45-degree vertical angle looking down at the desk."
+  }
+ ]
+}

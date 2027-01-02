@@ -1,0 +1,198 @@
+{
+ "schemaVersion": 1,
+ "platform": "naver",
+ "blogName": "쓸모있는 오늘",
+ "category": "살림·인테리어",
+ "title": "원룸 좁은 방 인테리어 바닥 비우고 수직 공간 채우는 배치 팁 5가지",
+ "tags": [
+  "원룸 좁은 방 인테리어",
+  "원룸 가구 배치",
+  "좁은 방 인테리어",
+  "수직 공간 활용",
+  "수납 선반",
+  "원룸 꾸미기",
+  "작은 방 인테리어"
+ ],
+ "blocks": [
+  {
+   "id": "n001",
+   "type": "PARAGRAPH",
+   "text": "좁은 방에서 살다 보면 가구 몇 개만 들여놓아도 발 디딜 틈이 없어지기 마련이에요. 침대 하나 놓고 나면 옷장과 책상이 부딪히기 일쑤고 짐을 둘 곳이 없어 바닥에 박스가 쌓여가는 모습을 보면 한숨이 나오죠. 이럴 때 무조건 짐을 버리거나 큰 집으로 이사하는 것만이 답은 아니랍니다. 방 안의 구조를 꼼꼼히 살펴보면 우리가 놓치고 있던 숨은 틈새와 여백이 생각보다 많이 숨어 있어요."
+  },
+  {
+   "id": "n002",
+   "type": "PARAGRAPH",
+   "text": "바닥 면적을 넓히는 가구 배치와 수납 선반 활용법으로 좁은 공간을 효율적으로 넓게 쓰는 방법의 핵심은 시선을 위로 돌리는 데 있어요. 바닥에 닿는 가구 면적을 최소화하고 벽면의 빈틈을 파고드는 수직 공간 활용이 답이랍니다. 누구나 쉽게 따라 할 수 있는 구체적인 요령들을 하나씩 짚어볼게요. 실제로 가구를 재배치하기 전에 방 전체의 가로와 세로 길이를 대략적으로 가늠해보고, 꼭 필요한 동선이 어디인지 종이에 가볍게 그려보는 과정을 거치면 훨씬 수월해요.",
+   "marks": [
+    "수직 공간 활용"
+   ]
+  },
+  {
+   "id": "n003",
+   "type": "H2",
+   "text": "바닥 면적을 넓히는 첫 번째 가구 배치 원칙"
+  },
+  {
+   "id": "n004",
+   "type": "PARAGRAPH",
+   "text": "가장 먼저 살펴볼 부분은 방에 들어서자마자 눈에 닿는 시선과 동선이에요. 덩치 큰 침대나 책상을 바닥에 그대로 붙여 배치하면 실제보다 방이 훨씬 좁아 보인답니다. 방의 넓이에 비해 지나치게 큰 가구는 시각적인 무게감을 높여 방을 답답하게 만들어요."
+  },
+  {
+   "id": "n005",
+   "type": "PARAGRAPH",
+   "text": "• 침대 아래 빈 공간이 있는 프레임이나 수납형 침대를 골라 바닥에 쌓이는 짐을 없애기"
+  },
+  {
+   "id": "n006",
+   "type": "PARAGRAPH",
+   "text": "• 책상과 화장대 기능을 동시에 하는 슬림한 가구를 골라 가구 가짓수 줄이기"
+  },
+  {
+   "id": "n007",
+   "type": "PARAGRAPH",
+   "text": "• 키 큰 가구는 방의 코너나 문 뒤쪽으로 몰아서 시야가 트이게 배치하기"
+  },
+  {
+   "id": "n008",
+   "type": "PARAGRAPH",
+   "text": "• 방에 들어설 때 시선이 가장 먼저 닿는 정면 벽에는 덩치 큰 가구를 두지 않고 최대한 비워두기"
+  },
+  {
+   "id": "n009",
+   "type": "QUOTE",
+   "text": "덩치 큰 가구는 바닥 면적을 차지하는 주범이므로 다리가 높고 슬림한 가구를 골라 시각적인 답답함을 지워야 해요. 침대를 고를 때도 헤드가 너무 두껍거나 투박한 디자인보다는 프레임 자체의 두께가 얇고 하단이 뻥 뚫린 형태를 선택하는 것이 바닥 면적을 넓게 보이게 만드는 요령이랍니다."
+  },
+  {
+   "id": "n010",
+   "type": "H2",
+   "text": "벽면을 도화지처럼 쓰는 수납 선반 활용법"
+  },
+  {
+   "id": "n011",
+   "type": "PARAGRAPH",
+   "text": "바닥에 둘 자리가 없다면 눈을 들어 벽을 바라봐야죠. 못을 박기 어렵다면 꼭꼬핀이나 점착식 선반을 활용해 무게가 가벼운 물건부터 차곡차곡 올려두는 것이 요령이에요. 벽면을 활용할 때는 한 번에 너무 많은 곳에 선반을 설치하기보다, 자주 손이 가는 위치를 먼저 파악한 뒤 최소한의 개수만 부착하는 것이 깔끔해요."
+  },
+  {
+   "id": "n012",
+   "type": "TABLE",
+   "headers": [
+    "수납 도구 종류",
+    "적합한 물건",
+    "배치 요령"
+   ],
+   "rows": [
+    [
+     "무지주 벽선반",
+     "책, 자주 쓰는 소품",
+     "시선이 닿는 눈높이 아래에 설치"
+    ],
+    [
+     "타공판(펀보드)",
+     "액세서리, 문구류",
+     "책상 바로 위 벽면에 고정"
+    ],
+    [
+     "압축봉 수납",
+     "가방, 모자, 외투",
+     "문 앞 자투리 복도 공간 활용"
+    ]
+   ]
+  },
+  {
+   "id": "n013",
+   "type": "HIGHLIGHT",
+   "text": "벽면에 선반을 달 때는 너무 높거나 낮은 곳보다는 서서 손을 뻗었을 때 편하게 닿는 위치가 안전해요. 특히 무거운 물건을 올릴 경우에는 벽면의 재질이 석고보드인지 콘크리트인지 반드시 확인하고, 그에 맞는 단단한 고정 부속품을 사용해야 낙하 사고를 예방할 수 있답니다."
+  },
+  {
+   "id": "n014",
+   "type": "PARAGRAPH",
+   "text": "수납 선반을 쓸 때 가장 중요한 기준은 방 전체 색상과 맞추는 거예요. 벽지와 비슷한 계열의 선반을 고르면 물건을 많이 올려두어도 공간이 산만해지지 않고 정돈되어 보인답니다. 선반 위에 올리는 물건들도 색상 톤을 두 가지 정도로 통일해주면 시각적으로 훨씬 안정된 느낌을 받을 수 있어요.",
+   "marks": [
+    "가장 중요한 기준"
+   ]
+  },
+  {
+   "id": "n015",
+   "type": "H2",
+   "text": "답답함을 없애는 시각적 여백의 기술"
+  },
+  {
+   "id": "n016",
+   "type": "PARAGRAPH",
+   "text": "가구와 선반을 아무리 효율적으로 배치해도 색상이나 높낮이가 제각각이면 방이 좁아 보여요. 가구의 높낮이를 계단식으로 낮추거나, 방 안의 주조색을 두 가지 이하로 맞추는 것이 인테리어의 완성도를 높이는 비결이랍니다. 방의 전체적인 부피감을 줄이려면 시선을 가로막는 요소들을 과감하게 덜어내야 해요."
+  },
+  {
+   "id": "n017",
+   "type": "PARAGRAPH",
+   "text": "• 시야를 가로막는 높은 가구는 창가나 문 바로 옆을 피해서 배치하기"
+  },
+  {
+   "id": "n018",
+   "type": "PARAGRAPH",
+   "text": "• 자주 쓰지 않는 계절 짐은 투명 수납함에 넣어 침대 밑이나 구석에 숨기기"
+  },
+  {
+   "id": "n019",
+   "type": "PARAGRAPH",
+   "text": "• 거울을 창문 반대편 벽에 달아 빛이 반사되도록 연출하기"
+  },
+  {
+   "id": "n020",
+   "type": "PARAGRAPH",
+   "text": "• 창문을 가리는 큰 가구를 피하고 채광을 최대한 살려 방 안이 밝고 넓어 보이게 유지하기"
+  },
+  {
+   "id": "n021",
+   "type": "PARAGRAPH",
+   "text": "이런 작은 배치 변화만으로도 방의 체감 면적이 확 달라지는 것을 느낄 수 있을 거예요. 공간은 한정되어 있지만 내 손으로 숨은 틈새를 찾아내는 재미도 쏠쏠하답니다. 오늘 알려드린 수직 공간 활용과 바닥 비우기 요령을 차근차근 따라 해 보면서 나만의 아늑하고 넓어진 방을 만들어보세요. 여러분은 좁은 방을 넓힐 때 가장 먼저 비우고 싶은 가구가 있으신가요?"
+  },
+  {
+   "id": "n022",
+   "type": "PARAGRAPH",
+   "text": "출처: 공간 디자인 가이드 및 인테리어 수납 지침",
+   "size": "small"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "원룸 좁은 방 인테리어 바닥 비우고 수직 공간 채우는 배치 팁 5가지",
+   "role": "COVER"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "원룸 인테리어 가구 배치",
+   "anchorBlockId": "n014",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "n001",
+   "position": "after_block",
+   "heading": "",
+   "near": "좁은 방에서 살다 보면 가구 몇 개만 들여놓아도 발 디딜 틈이 없어지기 마련이에요. 침대 하나 놓고 나면 옷장과 책상이 부딪히기 일쑤고 짐을 둘 곳이 없어 바닥에 박스가 쌓여가는 모습을 보면 한숨이 나오죠. 이럴 때",
+   "alt": "좁은 방 원룸의 수직 공간을 활용한 가구 배치 예시",
+   "ko": "모눈종이 위에 연필로 그린 원룸 평면도와 가구 배치 스케치입니다. 종이 하단에 침대와 책상의 위치가 네모난 선으로 간략하게 그려져 있고, 이동하는 동선이 화살표로 표시되어 있습니다. 책상 옆에는 얇은 샤프심으로 그려진 가로와 세로 치수선이 뻗어 있습니다. 밝은 주백색 책상 위에서 회색 0.5mm 샤프가 종이를 향해 살짝 비스듬하게 놓여 있는 모습입니다. 위에서 내려다본 45도 각도의 근접 촬영으로, 종이 질감과 연필 선이 화면 중앙을 선명하게 채우고 있습니다.",
+   "v": 2,
+   "subject": "가구 재배치를 구상하기 위해 방의 전체 구조와 동선을 대략적으로 스케치한 종이 도면",
+   "style": "스케치",
+   "en": "A detailed pencil sketch of a studio apartment floor plan and furniture arrangement on grid paper. At the bottom of the paper, the positions of a bed and desk are simply drawn with square outlines, and movement paths are indicated by arrows. Next to the desk, dimension lines for width and length are drawn with a thin mechanical pencil lead. A gray 0.5mm mechanical pencil rests slightly diagonally toward the paper on a bright warm white desk. A close-up shot at a 45-degree angle from above, with the paper texture and pencil lines clearly filling the center of the screen."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "n008",
+   "position": "after_block",
+   "heading": "바닥 면적을 넓히는 첫 번째 가구 배치 원칙",
+   "near": "덩치 큰 가구는 바닥 면적을 차지하는 주범이므로 다리가 높고 슬림한 가구를 골라 시각적인 답답함을 지워야 해요. 침대를 고를 때도 헤드가 너무 두껍거나 투박한 디자인보다는 프레임 자체의 두께가 얇고 하단이 뻥 뚫린 ",
+   "alt": "벽면 선반과 수직 수납 가구를 활용한 인테리어",
+   "ko": "원룸의 밝은 원목 마루 바닥에 놓인 다리가 길고 슬림한 밝은 회색 패브릭 침대 프레임입니다. 침대 하단이 완전히 비어 있어 바닥이 훤히 들여다보이며, 프레임 두께가 얇고 간결한 직육면체 디자인입니다. 낮 시간대의 부드러운 자연광이 창문을 통해 들어와 침대 다리 밑 바닥에 은은한 그림자를 드리우고 있습니다. 주변에는 다른 짐 없이 깨끗하게 비워진 바닥과 하얀 벽면이 맑고 넓은 분위기를 자아냅니다. 침대 측면에서 바라본 수평 구도로, 프레임의 빈 하단 공간이 화면 중앙을 넓게 차지하고 있습니다.",
+   "v": 2,
+   "subject": "바닥 면적을 넓히기 위해 하단이 뻥 뚫리고 다리가 높은 슬림한 원룸 침대 프레임",
+   "en": "A light gray fabric bed frame with long, slim legs placed on the bright wooden flooring of a studio apartment. The lower part of the bed is completely empty, making the floor clearly visible, and the frame has a thin, simple rectangular design. Soft natural light from the daytime enters through a window, casting subtle shadows on the floor beneath the bed legs. Around it, a cleanly emptied floor without any other luggage and white walls create a clear and spacious atmosphere. A horizontal view from the side of the bed, with the empty lower space of the frame taking up a wide center of the screen."
+  }
+ ]
+}

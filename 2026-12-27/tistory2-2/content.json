@@ -1,0 +1,171 @@
+{
+ "schemaVersion": 1,
+ "platform": "tistory",
+ "blogName": "오늘의 돈 공부",
+ "category": "바뀌는 제도",
+ "title": "고용보험실업급여조건 해고와 자진 퇴사 차이, 지급 기간 계산법",
+ "tags": [
+  "고용보험실업급여조건",
+  "실업급여지급기간",
+  "권고사직실업급여",
+  "자진퇴사실업급여",
+  "실업급여신청방법",
+  "구직급여조건",
+  "실업급여계산법"
+ ],
+ "blocks": [
+  {
+   "id": "b001",
+   "type": "PARAGRAPH",
+   "text": "직장을 그만두게 되었을 때 가장 먼저 떠올리는 안전망이 바로 구직급여입니다. 하지만 막상 신청하려고 하면 내가 과연 수급 자격에 해당되는지, 기간은 얼마나 되는지 헷갈리는 부분이 많죠. 특히 해고와 자진 퇴사에 따라 적용되는 기준이 완전히 다르기 때문에 사전에 정확하게 파악하는 것이 중요합니다. 주변에서도 생각보다 요건을 채우지 못해 발을 구르는 경우를 쉽게 볼 수 있는데요. 과연 나도 제때 지원금을 받을 수 있을지, 구체적인 산정 기준과 기간 계산법을 자세히 짚어보겠습니다."
+  },
+  {
+   "id": "b002",
+   "type": "H2",
+   "text": "고용보험실업급여조건 충족하려면 꼭 알아야 할 해고와 자진 퇴사의 차이"
+  },
+  {
+   "id": "b003",
+   "type": "PARAGRAPH",
+   "text": "가장 먼저 궁금해하시는 부분은 역시 '내가 받은 퇴사 통보가 수급 자격에 맞나' 하는 점일 겁니다. 원칙적으로 구직급여는 비자발적인 사유로 일터를 떠났을 때만 주어집니다. 회사의 경영 악화로 인한 권고사직이나 해고, 혹은 계약 기간 만료로 더 이상 다닐 수 없게 된 경우가 대표적인 비자발적 퇴사 사유에 해당합니다."
+  },
+  {
+   "id": "b004",
+   "type": "PARAGRAPH",
+   "text": "반대로 개인적인 사유나 단순 변심으로 인한 자진 퇴사는 원칙적으로 대상에서 제외됩니다. 하지만 자진 퇴사라 하더라도 임금이 체불되었거나 최저임금 이하의 대우를 받은 경우, 혹은 주 52시간을 초과하는 과도한 연장 근로가 지속되었다면 예외적으로 수급 자격이 인정될 수 있습니다."
+  },
+  {
+   "id": "b005",
+   "type": "PARAGRAPH",
+   "text": "상용근로자의 경우 이직일 이전 18개월 동안 고용보험 가입 기간(피보험 단위기간)이 통산하여 180일 이상이어야 합니다. 여기서 180일은 실제 일한 날이 아니라 유급 주휴일을 포함한 날수를 뜻하므로 본인의 가입 이력을 꼼꼼히 따져봐야 합니다."
+  },
+  {
+   "id": "b006",
+   "type": "TABLE",
+   "headers": [
+    "구분",
+    "해고 및 권고사직 (비자발적)",
+    "자진 퇴사 (원칙적 제외)",
+    "예외 인정 자진 퇴사"
+   ],
+   "rows": [
+    [
+     "수급 자격",
+     "즉시 인정 가능",
+     "대상 아님",
+     "임금체불·근로조건 위반 시 인정"
+    ],
+    [
+     "필요 가입 기간",
+     "18개월 내 180일 이상",
+     "해당 없음",
+     "18개월 내 180일 이상"
+    ],
+    [
+     "주요 사유",
+     "경영상 해고, 계약 만료",
+     "개인 사유, 이직",
+     "질병, 주 52시간 초과 등"
+    ]
+   ]
+  },
+  {
+   "id": "b007",
+   "type": "HIGHLIGHT",
+   "text": "퇴직 사유가 자진 퇴사로 처리되면 나중에 번복하기 어려우니 회사와 협의할 때 이직확인서 내용을 반드시 확인하세요."
+  },
+  {
+   "id": "b008",
+   "type": "H2",
+   "text": "고용보험실업급여조건 따져본 뒤 계산하는 구체적인 지급 기간과 일수"
+  },
+  {
+   "id": "b009",
+   "type": "PARAGRAPH",
+   "text": "수급 자격이 확인되었다면 그다음 궁금한 점은 '그래서 정확히 얼마 동안 돈을 받을 수 있나' 하는 것입니다. 지원받을 수 있는 기간인 소정급여일수는 퇴사 당시의 연령과 고용보험 가입 기간에 따라 최소 120일부터 최대 270일까지 다르게 적용됩니다."
+  },
+  {
+   "id": "b010",
+   "type": "PARAGRAPH",
+   "text": "연령은 만 50세를 기준으로 나뉘며, 고용보험 가입 기간이 길고 나이가 많을수록 수급 기간이 길어지는 구조입니다. 예를 들어 가입 기간이 1년 미만인 젊은 근로자라면 가장 짧은 일수부터 시작되지만, 장기 가입자의 경우 최대 270일까지 든든하게 지원받을 수 있습니다."
+  },
+  {
+   "id": "b011",
+   "type": "PARAGRAPH",
+   "text": "여기에 최근 제도가 개편되면서 주당 지급일 산정 방식과 상하한액 기준에도 변화가 생기고 있어 본인의 퇴사 시점에 따른 정확한 계산 방식을 대조해 보는 것이 안전합니다. 수급 기간은 퇴사한 다음 날부터 딱 1년까지만 유효하므로, 미루지 말고 곧바로 관할 고용센터에 신청을 진행해야 권리 날림 없이 모두 챙길 수 있습니다."
+  },
+  {
+   "id": "b012",
+   "type": "QUOTE",
+   "text": "구직급여는 남은 일수가 있더라도 퇴직 후 12개월이 지나면 소멸하므로 자격 인정 즉시 청구해야 합니다."
+  },
+  {
+   "id": "b013",
+   "type": "H2",
+   "text": "재취업 활동 중 반드시 지켜야 할 실업인정 절차와 주의할 점"
+  },
+  {
+   "id": "b014",
+   "type": "PARAGRAPH",
+   "text": "마지막으로 많은 분들이 놓치는 부분이 바로 돈을 받는 동안 지켜야 할 의무 사항입니다. 지원금을 받는 동안 집에만 가만히 있는 것이 아니라, 고용센터에서 지정한 날짜마다 출석하거나 워크넷 등을 통해 적극적인 구직활동을 증명해야 합니다."
+  },
+  {
+   "id": "b015",
+   "type": "PARAGRAPH",
+   "text": "간혹 구직활동을 형식적으로 하거나 면접에 불참하는 일이 반복되면 경고 없이 지급이 중단될 수 있으니 주의가 필요합니다. 또한 수급 중에 소득이 발생하거나 아르바이트를 하게 되었다면 반드시 사전에 신고해야 부정수급으로 인한 불이익을 피할 수 있습니다."
+  },
+  {
+   "id": "b016",
+   "type": "PARAGRAPH",
+   "text": "개인 사유로 구직활동이 어려울 때는 상병급여 등으로 변경을 신청할 수 있는 예외 조항도 있으니 상황에 맞춰 유연하게 대처하는 지혜가 필요합니다. 주변의 카더라 통신만 믿기보다 개개인의 근로 형태와 가입 이력에 따라 결과가 달라지므로, 실무적인 기준을 차분히 검토하고 준비하는 태도가 가장 중요합니다."
+  },
+  {
+   "id": "b017",
+   "type": "PARAGRAPH",
+   "text": "출처: 고용노동부, 고용보험법 시행령",
+   "size": "small"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "고용보험실업급여조건 해고와 자진 퇴사 차이, 지급 기간 계산법",
+   "role": "COVER"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "실업급여 수급 핵심 체크포인트",
+   "anchorBlockId": "b016",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "b002",
+   "position": "after_block",
+   "heading": "고용보험실업급여조건 충족하려면 꼭 알아야 할 해고와 자진 퇴사의 차이",
+   "near": "고용보험실업급여조건 충족하려면 꼭 알아야 할 해고와 자진 퇴사의 차이",
+   "alt": "office worker looking at document",
+   "ko": "은색 니켈 재질의 100원 동전 한 개가 책상 위에 놓여 있으며, 표면에 새겨진 갓 쓴 이순신 초상이 정면을 향해 선명하게 보인다. 동전의 지름은 약 2.4cm이며, 그 옆에는 인쇄된 종이 서류의 줄 글씨가 흐릿하게 배경으로 깔려 있다. 밝은 주백색 실내등 빛이 동전의 테두리에 부드러운 하이라이트를 만들고 있다. 카메라 위치는 동전 바로 위 20cm 거리에서 아래를 내려다보는 수직 접사 각도이다.",
+   "v": 2,
+   "subject": "100원 동전",
+   "style": "스케치",
+   "en": "A single silver nickel 100-won coin lies flat on a desk, with the engraved portrait of Admiral Yi Sun-sin wearing a gat clearly facing upward. The coin has a diameter of about 2.4 cm, with printed text on a paper document softly blurred in the background. Bright neutral indoor lighting creates a soft highlight along the rim of the coin. The camera is positioned at a vertical macro angle 20 cm directly above, looking straight down at the coin."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "b008",
+   "position": "after_block",
+   "heading": "고용보험실업급여조건 따져본 뒤 계산하는 구체적인 지급 기간과 일수",
+   "near": "고용보험실업급여조건 따져본 뒤 계산하는 구체적인 지급 기간과 일수",
+   "alt": "person reviewing calendar for unemployment benefit duration",
+   "ko": "단정한 회색 탁상용 달력이 펼쳐져 있는 한국 직장인의 깔끔한 나무 책상 위 모습이다. 달력의 숫자 판 옆에는 검은색 볼펜 한 자루와 메모장이 나란히 놓여 있고, 창밖으로 은은한 주간 자연광이 들어온다. 주변은 차분하고 정돈된 사무실 분위기이며 불필요한 물건은 없다. 카메라 위치는 책상 정면 1미터 거리에서 눈높이로 바라보는 구도이다.",
+   "v": 2,
+   "subject": "달력이 놓인 책상",
+   "en": "A neat wooden desk of a Korean office worker features an open gray desktop calendar. Next to the calendar's grid, a single black ballpoint pen and a notepad are neatly placed side by side, illuminated by soft daytime natural light coming from a nearby window. The surrounding office atmosphere is calm and tidy with no unnecessary items. The camera position is at eye level from a distance of one meter facing straight at the desk."
+  }
+ ]
+}

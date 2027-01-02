@@ -1,0 +1,190 @@
+{
+ "schemaVersion": 1,
+ "platform": "tistory",
+ "blogName": "오늘의 자격증",
+ "category": "국가자격증",
+ "title": "정보처리기사 SQL 작성법 오류 잡는 법.. JOIN과 GROUP BY 핵심 팁",
+ "tags": [
+  "정보처리기사 SQL 작성법",
+  "정보처리기사실기",
+  "SQL 작성법",
+  "JOIN",
+  "GROUP BY",
+  "데이터베이스",
+  "국가자격증"
+ ],
+ "blocks": [
+  {
+   "id": "b001",
+   "type": "PARAGRAPH",
+   "text": "정보처리기사 SQL 작성법 시험에서 JOIN과 GROUP BY를 함께 쓸 때 왜 자꾸 엉뚱한 결과가 나오거나 문법 오류가 발생하는지 궁금하셨나요? 지난 편 기계가공조작기능사 G코드 M코드 CNC 선반 명령어 10선에 이어, 이번에는 수험생들이 까다로워하는 데이터베이스 파트를 짚어봅니다."
+  },
+  {
+   "id": "b002",
+   "type": "PARAGRAPH",
+   "text": "실기 주관식 코딩을 마주하면 조인 조건과 그룹화 기준을 어디에 두어야 할지 막막하기 마련입니다. 조인과 GROUP BY를 동시에 쓸 때의 올바른 순서와 흔히 저지르는 실수를 차근차근 풀어드릴게요."
+  },
+  {
+   "id": "b003",
+   "type": "H2",
+   "text": "조인과 그룹 바이를 한 번에 쓸 때 지켜야 할 작성 순서"
+  },
+  {
+   "id": "b004",
+   "type": "PARAGRAPH",
+   "text": "두 개 이상의 테이블을 연결하는 정보처리기사 SQL 작성법의 핵심은 데이터 집합을 먼저 연결한 뒤 그룹핑을 거치는 구조를 이해하는 것입니다. 데이터베이스 내부적으로는 FROM과 JOIN이 먼저 수행되어 임시 결과 집합을 만들고, 그 뒤에 WHERE 필터링과 GROUP BY 집계가 이루어집니다.",
+   "marks": [
+    "정보처리기사 SQL 작성법"
+   ]
+  },
+  {
+   "id": "b005",
+   "type": "PARAGRAPH",
+   "text": "수험생들이 가장 많이 하는 실수는 WHERE 절에 들어가야 할 필터링 조건과 GROUP BY 이후의 집계 조건을 혼동하는 데 있습니다. 이 순서가 꼬이면 문법 오류가 나거나 전혀 의도하지 않은 행 개수가 출력되어 오답 처리되기 십상입니다."
+  },
+  {
+   "id": "b006",
+   "type": "PARAGRAPH",
+   "text": "• FROM 절 다음에 INNER JOIN이나 LEFT JOIN을 통해 기준 테이블과 대상 테이블을 연결합니다. 주·보조 테이블 위치를 잘못 지정하면 LEFT JOIN에서 원하지 않는 NULL 값이 대량 발생할 수 있으니 주의하세요."
+  },
+  {
+   "id": "b007",
+   "type": "PARAGRAPH",
+   "text": "• ON 절에 두 테이블을 묶어줄 공통 컬럼(외래키) 조건을 적어줍니다. 복합키는 AND 연산자로 묶어주어야 합니다."
+  },
+  {
+   "id": "b008",
+   "type": "PARAGRAPH",
+   "text": "• 특정 데이터만 먼저 걸러내고 싶다면 GROUP BY 이전에 WHERE 절을 배치해 연산 속도를 높여야 합니다."
+  },
+  {
+   "id": "b009",
+   "type": "QUOTE",
+   "text": "조인과 GROUP BY를 함께 쓸 때는 데이터를 먼저 합친 뒤 그룹화한다는 흐름을 머릿속에 그려야 쿼리가 흔들리지 않습니다."
+  },
+  {
+   "id": "b010",
+   "type": "H2",
+   "text": "SELECT 절에 아무 컬럼이나 넣었다가 에러가 나는 이유"
+  },
+  {
+   "id": "b011",
+   "type": "PARAGRAPH",
+   "text": "그룹 함수를 쓰면서 GROUP BY에 포함되지 않은 컬럼을 SELECT 절에 무심코 적었다가 낭패를 보는 경우가 많습니다. 채점관들이 가장 엄격하게 보는 채점 포인트 중 하나이기도 하지요."
+  },
+  {
+   "id": "b012",
+   "type": "PARAGRAPH",
+   "text": "집계 함수와 쓰이는 쿼리에서는 그룹화 기준 컬럼 외에는 개별 행 데이터를 그대로 가져올 수 없다는 규칙이 있습니다. 데이터베이스는 하나의 그룹 안에 여러 값이 존재할 때 어떤 값을 대표로 보여주어야 할지 판단할 수 없기 때문입니다."
+  },
+  {
+   "id": "b013",
+   "type": "HIGHLIGHT",
+   "text": "GROUP BY 절에 명시된 컬럼이나 집계 함수를 거친 컬럼만 SELECT 절에 올 수 있다는 점을 기억해 두세요."
+  },
+  {
+   "id": "b014",
+   "type": "PARAGRAPH",
+   "text": "• 부서별로 그룹을 묶었다면 SELECT 절에는 부서 번호와 부서별 집계 결과만 올 수 있습니다. 다른 컬럼을 넣으려면 GROUP BY 절에 추가해야 합니다."
+  },
+  {
+   "id": "b015",
+   "type": "PARAGRAPH",
+   "text": "• 개별 사원 이름을 보고 싶다면 집계가 아닌 단순 조인 쿼리로 풀어야 합니다."
+  },
+  {
+   "id": "b016",
+   "type": "PARAGRAPH",
+   "text": "• 집계 함수를 쓸 때 COUNT(*)와 특정 컬럼 지정 방식의 차이도 주의해야 합니다. COUNT(컬럼명)은 NULL을 제외하고, COUNT(*)는 행 전체를 셉니다."
+  },
+  {
+   "id": "b017",
+   "type": "H2",
+   "text": "WHERE와 HAVING의 자리를 바꿔서 적는 치명적인 실수"
+  },
+  {
+   "id": "b018",
+   "type": "PARAGRAPH",
+   "text": "조인 결과에서 조건을 걸 때 쿼리 작성 단계에서 WHERE와 HAVING의 역할을 헷갈리면 아까운 점수를 잃기 쉽습니다."
+  },
+  {
+   "id": "b019",
+   "type": "PARAGRAPH",
+   "text": "데이터를 그룹화하기 전에 행을 걸러낼 때는 반드시 WHERE를 써야 하고, 그룹화된 결과에 대해 조건을 걸 때는 HAVING을 써야 합니다. 시험에서 집계 함수를 엉뚱하게 WHERE 절에 써버리면 곧바로 문법 오류 처리됩니다."
+  },
+  {
+   "id": "b020",
+   "type": "PARAGRAPH",
+   "text": "• 집계 전 데이터 필터링은 GROUP BY보다 앞서서 WHERE로 처리합니다."
+  },
+  {
+   "id": "b021",
+   "type": "PARAGRAPH",
+   "text": "• 집계가 끝난 후의 결과값에 대한 조건은 반드시 GROUP BY 뒤에 HAVING으로 붙여야 합니다."
+  },
+  {
+   "id": "b022",
+   "type": "PARAGRAPH",
+   "text": "• 문법 순서인 SELECT - FROM - WHERE - GROUP BY - HAVING - ORDER BY 큰 틀을 통째로 암기하는 것이 안전합니다."
+  },
+  {
+   "id": "b023",
+   "type": "QUOTE",
+   "text": "복잡해 보이는 쿼리도 결국 작은 조건들의 조립인데, 여러분은 이 순서 룰을 평소에 어떻게 정리하고 계시나요?"
+  },
+  {
+   "id": "b024",
+   "type": "PARAGRAPH",
+   "text": "출처: 정보처리기사 출제기준 및 데이터베이스 실기 지침",
+   "size": "small"
+  },
+  {
+   "id": "b025",
+   "type": "PARAGRAPH",
+   "text": "다음 편 예고: 직업상담사 실기 주관식 키워드: 채점관을 사로잡는 답안 작성법"
+  }
+ ],
+ "images": [
+  {
+   "id": "img1",
+   "file": "01-cover.jpg",
+   "alt": "정보처리기사 SQL 작성법 오류 잡는 법.. JOIN과 GROUP BY 핵심 팁",
+   "role": "COVER"
+  },
+  {
+   "id": "img2",
+   "file": "02-card.png",
+   "alt": "쿼리 오류 해결 가이드",
+   "anchorBlockId": "b016",
+   "position": "after_block"
+  }
+ ],
+ "imageNeeds": [
+  {
+   "id": "need1",
+   "anchorBlockId": "b008",
+   "position": "after_block",
+   "heading": "조인과 그룹 바이를 한 번에 쓸 때 지켜야 할 작성 순서",
+   "near": "• 특정 데이터만 먼저 걸러내고 싶다면 GROUP BY 이전에 WHERE 절을 배치해 연산 속도를 높여야 합니다.",
+   "alt": "SQL 쿼리 작성 화면 및 오류 검토",
+   "ko": "하얀 모눈종이 노트 위에 검은색 볼펜으로 'FROM - JOIN - WHERE - GROUP BY' 작성 순서와 화살표 흐름도가 꼼꼼하게 필기되어 있다. 노트는 밝은 목재 책상 위에 펼쳐져 있으며, 옆에는 은은한 빛을 내는 스탠드가 놓여 있다. 카메라 위에서 아래로 45도 각도로 내려다본 구도로 노트가 화면의 중심을 채운다. 부드러운 실내 자연광이 노트 위를 비추어 펜글씨가 선명하게 보인다.",
+   "v": 2,
+   "subject": "SQL 쿼리 작성 순서가 적힌 공책 페이지",
+   "style": "스케치",
+   "en": "A detailed handwritten flow chart of SQL query execution order, including FROM, JOIN, WHERE, and GROUP BY, written with a black ballpoint pen on a white grid notebook page. The open notebook lies on a bright wooden desk next to a warm desk lamp. The camera angle is a 45-degree top-down view focusing on the center of the notebook. Soft indoor natural light illuminates the page, making the handwriting crisp and clear."
+  },
+  {
+   "id": "need2",
+   "anchorBlockId": "b016",
+   "position": "after_block",
+   "heading": "SELECT 절에 아무 컬럼이나 넣었다가 에러가 나는 이유",
+   "near": "• 집계 함수를 쓸 때 COUNT(*)와 특정 컬럼 지정 방식의 차이도 주의해야 합니다. COUNT(컬럼명)은 NULL을 제외하고, COUNT(*)는 행 전체를 셉니다.",
+   "alt": "데이터베이스 쿼리 결과창",
+   "ko": "컴퓨터 모니터 화면 속 데이터베이스 관리 툴에서 'SELECT DEPT_ID, COUNT(*) FROM EMPLOYEE GROUP BY DEPT_ID;' 라는 SQL 쿼리문이 코드 에디터 창에 입력되어 있다. 에디터 창 하단 결과 탭에는 부서 번호와 인원수가 담긴 깔끔한 테이블 형태의 출력 결과가 나타나 있다. 카메라 정면에서 모니터 화면 전체를 꽉 차게 담은 구도이다. 화면 속 코드 글씨와 표의 행·열이 선명하게 보인다.",
+   "v": 2,
+   "subject": "데이터베이스 관리 프로그램의 SQL 에디터 화면",
+   "style": "화면",
+   "en": "One photorealistic scene, 3:2 landscape, set in Korea, no text, no letters, no logos, not a collage, illustrating: SELECT 절에 아무 컬럼이나 넣었다가 에러가 나는 이유"
+  }
+ ]
+}
