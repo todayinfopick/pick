@@ -226,15 +226,6 @@
   "_general": [
     {
       "topic": "아마존 스킨케어 톱10 휩쓴 K뷰티",
-      "id": "18103221818431335",
-      "ig_id": null,
-      "photo_id": "pixabay:1146038",
-      "account": 1,
-      "manual": true,
-      "at": "2026-11-26T09:58:51"
-    },
-    {
-      "topic": "아마존 스킨케어 톱10 휩쓴 K뷰티",
       "id": null,
       "ig_id": "18025557224939881",
       "photo_id": "pixabay:4726516",
@@ -1387,6 +1378,16 @@
       "manual": true,
       "at": "2027-01-02T09:20:35",
       "persona": "선택 비교형"
+    },
+    {
+      "topic": "서울 자동차세 연납 신청 정보",
+      "id": "18088196603437836",
+      "ig_id": null,
+      "photo_id": null,
+      "account": 2,
+      "manual": true,
+      "at": "2027-01-02T09:37:52",
+      "persona": "놀라움 발견형"
     }
   ],
   "상품:솔루시안pdrn+egf리바이탈라이징크림": {
