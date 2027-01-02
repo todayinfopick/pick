@@ -226,15 +226,6 @@
   "_general": [
     {
       "topic": "한화 김승연 회장 아워홈 방문과 식품안전",
-      "id": "18446603560183325",
-      "ig_id": null,
-      "photo_id": "pixabay:6893072",
-      "account": 1,
-      "manual": true,
-      "at": "2026-11-26T18:01:19"
-    },
-    {
-      "topic": "한화 김승연 회장 아워홈 방문과 식품안전",
       "id": null,
       "ig_id": "18106483622362681",
       "photo_id": "pixabay:10183371",
@@ -1391,6 +1382,16 @@
       "manual": true,
       "at": "2027-01-02T10:31:53",
       "persona": "손해 방지형"
+    },
+    {
+      "topic": "AI가 만드는 K-뷰티 신기술",
+      "id": "18103532693411766",
+      "ig_id": null,
+      "photo_id": null,
+      "account": 1,
+      "manual": true,
+      "at": "2027-01-02T11:19:45",
+      "persona": "찬반 토론형"
     }
   ],
   "상품:솔루시안pdrn+egf리바이탈라이징크림": {
