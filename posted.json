@@ -226,15 +226,6 @@
   "_general": [
     {
       "topic": "아틀레티코 이강인 챔스 선발 활약",
-      "id": "18082933721452269",
-      "ig_id": null,
-      "photo_id": "pixabay:1527227",
-      "account": 2,
-      "manual": true,
-      "at": "2026-11-26T10:16:38"
-    },
-    {
-      "topic": "아틀레티코 이강인 챔스 선발 활약",
       "id": null,
       "ig_id": "18121119136795596",
       "photo_id": "pixabay:2879511",
@@ -1389,6 +1380,16 @@
       "manual": true,
       "at": "2027-01-02T09:56:08",
       "persona": "궁금증 독백형"
+    },
+    {
+      "topic": "서울 자동차세 연납 신청 정보",
+      "id": "18131892352903350",
+      "ig_id": null,
+      "photo_id": null,
+      "account": 4,
+      "manual": true,
+      "at": "2027-01-02T10:13:51",
+      "persona": "공감 유머형"
     }
   ],
   "상품:솔루시안pdrn+egf리바이탈라이징크림": {
